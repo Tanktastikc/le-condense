@@ -63,6 +63,17 @@ button.active-btn{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .concept-badge{font:700 10px/1 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--bg);background:var(--acc);padding:3px 8px;border-radius:99px}
 .concept-head b{font:700 1.05em/1.2 var(--font);color:var(--ink)}
 .concept-box p{margin:0;font-size:.94em;line-height:1.45;color:var(--ink)}
+.tone-pill{font:600 11.5px/1 system-ui,sans-serif;color:var(--acc);background:var(--card);border:1px solid var(--acc);padding:4px 9px;border-radius:99px}
+
+.quote-box{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--ink);border-radius:12px;padding:13px 16px;margin:10px 0 12px}
+.quote-tag{display:block;font:700 10px/1 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);margin-bottom:6px}
+.quote-box blockquote{margin:0 0 6px;font:italic 1.05em/1.4 var(--font);color:var(--ink)}
+.quote-box cite{font:600 12px/1.3 system-ui,sans-serif;font-style:normal;color:var(--acc)}
+
+.radar-box{background:var(--card);border:1px dashed var(--acc);border-radius:12px;padding:12px 15px;margin:10px 0 12px}
+.radar-tag{display:inline-block;font:700 10px/1 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);margin-bottom:5px}
+.radar-box b{display:block;font:700 1.02em/1.25 var(--font);margin-bottom:4px}
+.radar-box p{margin:0;font-size:.93em;line-height:1.45;color:var(--ink)}
 
 /* Dossiers suivis */
 .watch-box{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:10px;padding:10px 14px;margin-bottom:12px;font-family:system-ui,sans-serif;font-size:13px}
@@ -185,6 +196,7 @@ footer{font:12px system-ui,sans-serif;color:var(--mute);margin-top:24px;border-t
   <div class="top">
     <div class="meta-top">
       <div class="date" id="date">Chargement...</div>
+      <div class="tone-pill" id="tonePill" hidden></div>
       <div class="pill-stat" id="readTime" hidden></div>
       <div class="pill-stat" id="readCounter" hidden></div>
     </div>
@@ -205,6 +217,8 @@ footer{font:12px system-ui,sans-serif;color:var(--mute);margin-top:24px;border-t
 <div id="uneBox"></div>
 <div class="bar" id="bar"></div>
 <div id="conceptBox"></div>
+<div id="quoteBox"></div>
+<div id="radarBox"></div>
 
 <div class="watch-box" id="watchBox">
   <div class="watch-head">
@@ -236,6 +250,7 @@ footer{font:12px system-ui,sans-serif;color:var(--mute);margin-top:24px;border-t
     <button id="favViewBtn" title="Mes favoris et notes">★ Favoris (<span id="favCount">0</span>)</button>
     <button id="profileBtn" title="Mes statistiques de lecture">📊 Profil</button>
     <button id="randomBtn" title="Sujet au hasard">🎲</button>
+    <button id="cardImgBtn" title="Générer la Une en image PNG">🖼️</button>
     <button id="prefBtn" title="Choisir mes rubriques">⚙️</button>
     <button id="expressBtn" title="Mode 30 secondes (raccourci : E)">⚡ 30s</button>
     <button id="all">Tout déplier</button>
@@ -602,6 +617,20 @@ function render() {
   $('conceptBox').innerHTML = (e.concept && e.concept.terme)
     ? '<div class="concept-box"><div class="concept-head"><span class="concept-badge">💡 Mot du jour • ' + esc(e.concept.domaine || 'Actu') + '</span><b>' + esc(e.concept.terme) + '</b></div><p>' + esc(e.concept.definition) + '</p></div>'
     : '';
+  if (e.tonalite) {
+  $('tonePill').textContent = e.tonalite;
+  $('tonePill').hidden = false;
+} else {
+  $('tonePill').hidden = true;
+}
+
+$('quoteBox').innerHTML = (e.citation && e.citation.texte)
+  ? '<div class="quote-box"><span class="quote-tag">💬 Phrase choc du jour</span><blockquote>« ' + esc(e.citation.texte) + ' »</blockquote><cite>— ' + esc(e.citation.auteur || '') + (e.citation.contexte ? ' (' + esc(e.citation.contexte) + ')' : '') + '</cite></div>'
+  : '';
+
+$('radarBox').innerHTML = (e.a_surveiller && e.a_surveiller.titre)
+  ? '<div class="radar-box"><span class="radar-tag">🔭 Signal faible • À surveiller</span><b>' + esc(e.a_surveiller.titre) + '</b><p>' + esc(e.a_surveiller.detail) + '</p></div>'
+  : '';  
 
   $('sum').hidden = false;
   $('sum').innerHTML = '<div class="sum-head"><h2>Les 3 infos à retenir</h2><button class="btn-mini" id="shareBtn">📋 Partager l’essentiel</button></div><ol>' + (e.top || []).map(function(t) {
@@ -1003,6 +1032,101 @@ fetch('editions.json?v=' + Date.now())
       setTimeout(function() { carte.style.outline = ''; }, 2500);
     }, true);
   })();  
+
+  $('cardImgBtn').onclick = function() {
+  var e = E[cur];
+  if (!e) return;
+  var c = document.createElement('canvas');
+  c.width = 1080;
+  c.height = 1080;
+  var ctx = c.getContext('2d');
+
+  // Fond papier journal
+  ctx.fillStyle = '#faf8f4';
+  ctx.fillRect(0, 0, 1080, 1080);
+
+  // Bordure et filet éditorial
+  ctx.strokeStyle = '#1d1b18';
+  ctx.lineWidth = 6;
+  ctx.strokeRect(42, 42, 996, 996);
+
+  // En-tête : Date + Tonalité
+  ctx.fillStyle = '#c8401e';
+  ctx.font = 'bold 26px system-ui, sans-serif';
+  ctx.fillText((e.date || '').toUpperCase(), 84, 118);
+
+  if (e.tonalite) {
+    ctx.textAlign = 'right';
+    ctx.fillText(e.tonalite, 996, 118);
+    ctx.textAlign = 'left';
+  }
+
+  // Logo Le Condensé
+  ctx.fillStyle = '#1d1b18';
+  ctx.font = 'bold 74px Georgia, serif';
+  ctx.fillText('Le Condensé', 84, 205);
+
+  ctx.beginPath();
+  ctx.moveTo(84, 232);
+  ctx.lineTo(996, 232);
+  ctx.lineWidth = 4;
+  ctx.stroke();
+
+  // Titre de Une (retour à la ligne automatique)
+  ctx.fillStyle = '#c8401e';
+  ctx.font = 'bold 24px system-ui, sans-serif';
+  ctx.fillText('À LA UNE', 84, 295);
+
+  ctx.fillStyle = '#1d1b18';
+  ctx.font = 'bold 54px Georgia, serif';
+  var uneTxt = e.une || (e.top && e.top[0] ? e.top[0][1] : "L'essentiel de l'actualité");
+  var words = uneTxt.split(' '), line = '', y = 365;
+  for (var i = 0; i < words.length; i++) {
+    var test = line + words[i] + ' ';
+    if (ctx.measureText(test).width > 900 && i > 0) {
+      ctx.fillText(line.trim(), 84, y);
+      line = words[i] + ' ';
+      y += 66;
+    } else {
+      line = test;
+    }
+  }
+  ctx.fillText(line.trim(), 84, y);
+
+  // Les 3 chiffres clés en cartes
+  var figs = (e.figures || []).slice(0, 3);
+  figs.forEach(function(f, idx) {
+    var x = 84 + idx * 312;
+    var boxY = 670;
+    ctx.fillStyle = '#ffffff';
+    ctx.fillRect(x, boxY, 288, 175);
+    ctx.strokeStyle = '#e6e0d6';
+    ctx.lineWidth = 3;
+    ctx.strokeRect(x, boxY, 288, 175);
+
+    ctx.fillStyle = '#c8401e';
+    ctx.fillRect(x, boxY, 288, 8);
+
+    ctx.fillStyle = '#6b665e';
+    ctx.font = 'bold 20px system-ui, sans-serif';
+    ctx.fillText(String(f.l || '').toUpperCase().slice(0, 18), x + 20, boxY + 52);
+
+    ctx.fillStyle = '#1d1b18';
+    ctx.font = 'bold 42px system-ui, sans-serif';
+    ctx.fillText(String(f.v || '').slice(0, 12), x + 20, boxY + 125);
+  });
+
+  // Pied de carte
+  ctx.fillStyle = '#6b665e';
+  ctx.font = '24px system-ui, sans-serif';
+  ctx.fillText('L’essentiel de l’actualité quotidienne • Édition ' + (e.id || ''), 84, 985);
+
+  // Téléchargement PNG
+  var a = document.createElement('a');
+  a.download = 'le-condense-' + (e.id || 'une') + '.png';
+  a.href = c.toDataURL('image/png');
+  a.click();
+};
 </script>
 </body>
 </html>
