@@ -663,12 +663,17 @@ $('radarBox').innerHTML = (e.a_surveiller && e.a_surveiller.titre)
           return '<div class="' + (s ? s.cls : '') + '">' + renderArticleCard(f.edId, f.edDate, f.secId, f.item, idx, true) + '</div>';
         }).join('');
   } else if (q) {
+    var norm = function(str) {
+      return String(str || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    };
+    var nq = norm(q);
     var matches = [];
     E.forEach(function(ed) {
       S.forEach(function(s) {
-        (ed.items[s.id] || []).forEach(function(item, origIdx) {
-          var hay = (item[0] + ' ' + item[1] + ' ' + item[2] + ' ' + item[4] + ' ' + (item[5] || '')).toLowerCase();
-          if (hay.indexOf(q) !== -1) matches.push({ ed: ed, sec: s, item: item, origIdx: origIdx });
+        (ed.items && ed.items[s.id] || []).forEach(function(item, origIdx) {
+          if (!Array.isArray(item)) return;
+          var hay = norm(item.join(' '));
+          if (hay.indexOf(nq) !== -1) matches.push({ ed: ed, sec: s, item: item, origIdx: origIdx });
         });
       });
     });
