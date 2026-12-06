@@ -311,7 +311,10 @@ def construire_secours(bruts):
 def generer_avec_ia(bruts, date_str):
     token = os.environ.get("GITHUB_TOKEN")
     if not token:
+        print("⚠️ Aucun GITHUB_TOKEN trouvé -> bascule en mode RSS de secours.")
         return construire_secours(bruts)
+
+    # 1. Filtrage des doublons des 7 derniers jours et entre médias avant envoi à l'IA
     liens_vus, titres_vus = charger_historique_editions()
     bruts_filtres = {}
     for rub, arts in bruts.items():
@@ -324,28 +327,28 @@ def generer_avec_ia(bruts, date_str):
             liens_vus.add(lien)
             titres_vus.append(titre)
             frais.append(a)
-        # Si une rubrique manque d'articles neufs, on complète avec les anciens pour garder 6 éléments
         bruts_filtres[rub] = frais if len(frais) >= 6 else (frais + [a for a in arts if a not in frais])
-      
+
     condense = {
         rub: [{"t": a["titre"], "r": a["resume"][:140], "u": a["lien"], "s": a["source"]} for a in arts[:6]]
         for rub, arts in bruts_filtres.items()
     }
+
     prompt = (
         f"Tu es rédacteur en chef du journal quotidien 'Le Condensé' ({date_str}). "
         "À partir des brèves RSS fournies, produis UNIQUEMENT un JSON valide avec les clés :\n"
         "- 'top': liste de 3 éléments [id_section, phrase_accroche]\n"
         "- 'figures': liste de 3 objets {'l': label_court, 'v': valeur_choc, 'c': 'fin'|'intl'|'tech'}\n"
         "- 'summary': dict {id_section: resume_en_1_ligne}\n"
-        "Génère EXACTEMENT 6 éléments par rubrique d'actualité (dont maximum 3 sur le football en priorité pour 'sport', complétés par 3 sur le basket, le rugby ou un événement mondial majeur), et 1 seul élément pour 'retro'.\n"
-        "Pour la section 'retro' (absente des brèves RSS), génère 1 seul élément relatant un événement historique important survenu en France à cette même date (ou période) impérativement avant 1970 : "
-        "['Rétro', 'Année — Titre', 'Résumé détaillé en 3 phrases.', 'https://fr.wikipedia.org/wiki/Histoire_de_France', 'Wikipédia / Archives', 'Pourquoi cet événement a marqué l’histoire'].\n"
+        "Génère EXACTEMENT 6 éléments par rubrique d'actualité (dont maximum 3 sur le football en priorité pour 'sport', complétés par 3 sur le basket, le rugby ou un événement mondial majeur). "
         "- 'items': dict {id_section: [[tag, titre_clair, resume_2_phrases, url, source, pourquoi_ca_compte], ...]}. "
         "Si un sujet apparaît dans plusieurs sources, commence son tag par '🔥 Sujet majeur • '.\n"
-        "RÈGLE ANTI-DOUBLON STRICTE : chaque sujet ou actualité ne doit apparaître que dans UNE SEULE rubrique et UNE SEULE FOIS dans toute l'édition. Si plusieurs médias parlent du même événement ou sujet (même avec un angle différent), n'en garde qu'un seul et passe à un autre sujet.\n"
+        "RÈGLE ANTI-DOUBLON STRICTE : chaque sujet ou actualité ne doit apparaître que dans UNE SEULE rubrique et UNE SEULE FOIS dans toute l'édition. Si plusieurs médias parlent du même événement (même sous un angle différent), n'en garde qu'un seul.\n"
         f"IDs valides : {list(LABEL_TO_ID.values())}.\n"
         f"Données : {json.dumps(condense, ensure_ascii=False)}"
     )
+
+    rep = None
     try:
         rep = requests.post(
             "https://models.github.ai/inference/chat/completions",
@@ -354,19 +357,29 @@ def generer_avec_ia(bruts, date_str):
                 "model": "openai/gpt-4o-mini",
                 "messages": [{"role": "user", "content": prompt}],
                 "response_format": {"type": "json_object"},
-                "temperature": 0.3,
+                "max_tokens": 4096,
+                "temperature": 0.4,
             },
-            timeout=55,
+            timeout=100,
         )
         rep.raise_for_status()
-        data = json.loads(rep.json()["choices"][0]["message"]["content"])
+        contenu = rep.json()["choices"][0]["message"]["content"]
+        data = json.loads(contenu)
+
+        # Garantie du fait historique majeur avec lien Wikipédia surligné
         if "items" in data:
             data["items"]["retro"] = chercher_retro_wikipedia()
-            
+        if "summary" in data:
+            data["summary"]["retro"] = "Éphéméride historique."
+
+        print("✅ Édition générée avec succès par l'IA !")
         return data
-    except Exception as err:
-        print("Repli RSS suite à erreur IA :", err)
-    return construire_secours(bruts)
+
+    except Exception as e:
+        print(f"⚠️ ERREUR IA : {e}")
+        if rep is not None:
+            print(f"STATUT HTTP : {rep.status_code} | REPONSE : {rep.text[:400]}")
+        return construire_secours(bruts)
 
 def generer_bilan_hebdo(editions, date_id, date_label):
     semaine = editions[-7:]
