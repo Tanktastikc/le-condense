@@ -429,9 +429,13 @@ def ecrire_feed_rss(editions):
     for ed in reversed(editions[-5:]):
         for sid, arts in ed.get("items", {}).items():
             for a in arts[:2]:
-                titre = sax.escape(f"[{ed.get('id', '')}] {a[1]}")
-                desc = sax.escape(a[2])
-                lien = sax.escape(a[3] if str(a[3]).startswith("http") else "https://github.com")
+                titre_txt = " ".join(str(x) for x in a[1]) if isinstance(a[1], list) else str(a[1])
+                resume_txt = " ".join(str(x) for x in a[2]) if isinstance(a[2], list) else str(a[2])
+                url_txt = str(a[3][0]) if isinstance(a[3], list) else str(a[3])
+
+                titre = sax.escape(f"[{ed.get('id', '')}] {titre_txt}")
+                desc = sax.escape(resume_txt)
+                lien = sax.escape(url_txt if url_txt.startswith("http") else "https://github.com")
                 lignes.append(f"<item><title>{titre}</title><description>{desc}</description><link>{lien}</link></item>")
     lignes.append("</channel></rss>")
     with open("feed.xml", "w", encoding="utf-8") as f:
