@@ -20,7 +20,7 @@ jobs:
       - run: pip install feedparser requests
       - name: Generer l edition du jour
         env:
-          GITHUB_TOKEN: ${{ secrets.MODELS_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GEMINI_API_KEY }}
         run: python update_news.py
       - name: Publier editions.json et feed.xml
         run: |
