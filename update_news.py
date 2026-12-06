@@ -189,9 +189,64 @@ def chercher_retro_wikipedia():
         ["Rétro", "1889 — Inauguration de la tour Eiffel", "La tour Eiffel est inaugurée à Paris à l'occasion de l'Exposition universelle de 1889, marquant le centenaire de la Révolution française.", "https://fr.wikipedia.org/wiki/Tour_Eiffel#:~:text=Exposition%20universelle%20de%201889", "Wikipédia", "Symbole majeur de l'ingénierie et de l'histoire de France."]
     ]
 
+def est_meme_sujet(titre1, titre2):
+    """Détecte si deux titres parlent du même événement même avec une formulation différente."""
+    stop_words = {
+        "dans", "pour", "avec", "sans", "sous", "vers", "chez", "entre",
+        "mais", "donc", "or", "ni", "car", "que", "qui", "quoi", "dont",
+        "cette", "ces", "son", "ses", "leur", "leurs", "notre", "votre",
+        "plus", "moins", "très", "tout", "tous", "toute", "toutes",
+        "fait", "faire", "dit", "dire", "être", "avoir", "après", "avant",
+        "contre", "selon", "comment", "pourquoi", "quand", "france", "paris"
+    }
+    
+    def extraire_mots(t):
+        # Garde uniquement les mots de 4 lettres et plus qui ne sont pas des mots vides
+        mots = re.findall(r"[a-zàâäéèêëîïôöùûüç]{4,}", t.lower())
+        return {m for m in mots if m not in stop_words}
+
+    mots1 = extraire_mots(titre1)
+    mots2 = extraire_mots(titre2)
+    
+    if not mots1 or not mots2:
+        return False
+        
+    communs = mots1.intersection(mots2)
+    # Si au moins 2 mots forts sont identiques (ex: "loup" + "intermarché"), c'est le même sujet
+    return len(communs) >= 2
+
+def charger_historique_editions():
+    """Récupère les liens et titres complets des 2 dernières éditions."""
+    liens_vus = set()
+    titres_vus = []
+    try:
+        if os.path.exists("editions.json"):
+            with open("editions.json", "r", encoding="utf-8") as f:
+                data = json.load(f)
+            for edition in data.get("editions", [])[:14]:
+                for sid, articles in edition.get("items", {}).items():
+                    if sid == "retro":
+                        continue
+                    for art in articles:
+                        if len(art) >= 4:
+                            liens_vus.add(art[3].strip().lower())
+                            titres_vus.append(art[1])
+    except Exception:
+        pass
+    return liens_vus, titres_vus
+
 def construire_secours(bruts):
     items, summary, top = {}, {}, []
-    deja_vus = set()
+    liens_vus, titres_vus = charger_historique_editions()
+
+    def deja_traite(article):
+        lien = article["lien"].strip().lower()
+        titre = article["titre"]
+        if lien in liens_vus:
+            return True
+        if any(est_meme_sujet(titre, t_ancien) for t_ancien in titres_vus):
+            return True
+        return False
 
     for rub, arts in bruts.items():
         sid = LABEL_TO_ID.get(rub, rub.lower())
@@ -201,41 +256,38 @@ def construire_secours(bruts):
             # 1. D'abord max 3 articles de Foot (priorité n°1)
             foot_sources = ("l'équipe", "foot mercato")
             for a in arts:
-                cle_lien = a["lien"].strip().lower()
-                cle_titre = re.sub(r"\W+", "", a["titre"].lower())[:50]
-                if cle_lien in deja_vus or cle_titre in deja_vus:
+                if deja_traite(a):
                     continue
                 is_foot = any(s in a["source"].lower() for s in foot_sources) and not any(
                     k in a["titre"].lower() for k in ("basket", "nba", "rugby", "top 14", "xv de france")
                 )
                 if is_foot and len(selection) < 3:
-                    deja_vus.add(cle_lien)
-                    deja_vus.add(cle_titre)
+                    liens_vus.add(a["lien"].strip().lower())
+                    titres_vus.append(a["titre"])
                     selection.append([rub, a["titre"], a["resume"] or a["titre"], a["lien"], a["source"], ""])
 
-        # 2. Complète jusqu'à 6 articles pour chaque rubrique (Basket, Rugby, etc. pour le Sport)
+        # 2. Complète jusqu'à 6 articles pour chaque rubrique
         for a in arts:
             if len(selection) >= 6:
                 break
-            cle_lien = a["lien"].strip().lower()
-            cle_titre = re.sub(r"\W+", "", a["titre"].lower())[:50]
-            if cle_lien in deja_vus or cle_titre in deja_vus:
+            if deja_traite(a):
                 continue
             if rub == "Sport":
                 is_foot_extra = "foot" in a["source"].lower() or "foot" in a["lien"].lower()
                 if is_foot_extra:
                     continue
-            deja_vus.add(cle_lien)
-            deja_vus.add(cle_titre)
+            liens_vus.add(a["lien"].strip().lower())
+            titres_vus.append(a["titre"])
             selection.append([rub, a["titre"], a["resume"] or a["titre"], a["lien"], a["source"], ""])
 
-        # 3. Filet de sécurité pour garantir toujours 6 articles uniques par rubrique
+        # 3. Filet de sécurité si une rubrique manque d'articles neufs
         if len(selection) < 6:
             for a in arts:
                 if len(selection) >= 6:
                     break
                 if not any(x[3] == a["lien"] for x in selection):
                     selection.append([rub, a["titre"], a["resume"] or a["titre"], a["lien"], a["source"], ""])
+
         items[sid] = selection
         summary[sid] = f"{len(items[sid])} actualités sélectionnées."
         if selection and len(top) < 3:
@@ -245,7 +297,6 @@ def construire_secours(bruts):
     summary["retro"] = "Éphéméride historique."
 
     return {
-
         "top": top,
         "summary": summary,
         "items": items,
@@ -261,10 +312,24 @@ def generer_avec_ia(bruts, date_str):
     token = os.environ.get("GITHUB_TOKEN")
     if not token:
         return construire_secours(bruts)
-
+    liens_vus, titres_vus = charger_historique_editions()
+    bruts_filtres = {}
+    for rub, arts in bruts.items():
+        frais = []
+        for a in arts:
+            lien = a["lien"].strip().lower()
+            titre = a["titre"]
+            if lien in liens_vus or any(est_meme_sujet(titre, t) for t in titres_vus):
+                continue
+            liens_vus.add(lien)
+            titres_vus.append(titre)
+            frais.append(a)
+        # Si une rubrique manque d'articles neufs, on complète avec les anciens pour garder 6 éléments
+        bruts_filtres[rub] = frais if len(frais) >= 6 else (frais + [a for a in arts if a not in frais])
+      
     condense = {
         rub: [{"t": a["titre"], "r": a["resume"][:140], "u": a["lien"], "s": a["source"]} for a in arts[:6]]
-        for rub, arts in bruts.items()
+        for rub, arts in bruts_filtres.items()
     }
     prompt = (
         f"Tu es rédacteur en chef du journal quotidien 'Le Condensé' ({date_str}). "
@@ -277,7 +342,7 @@ def generer_avec_ia(bruts, date_str):
         "['Rétro', 'Année — Titre', 'Résumé détaillé en 3 phrases.', 'https://fr.wikipedia.org/wiki/Histoire_de_France', 'Wikipédia / Archives', 'Pourquoi cet événement a marqué l’histoire'].\n"
         "- 'items': dict {id_section: [[tag, titre_clair, resume_2_phrases, url, source, pourquoi_ca_compte], ...]}. "
         "Si un sujet apparaît dans plusieurs sources, commence son tag par '🔥 Sujet majeur • '.\n"
-        "RÈGLE ANTI-DOUBLON STRICTE : chaque événement ou sujet ne doit apparaître que dans UNE SEULE rubrique (la plus pertinente). Ne répète jamais la même info ou le même lien dans deux rubriques différentes.\n"
+        "RÈGLE ANTI-DOUBLON STRICTE : chaque sujet ou actualité ne doit apparaître que dans UNE SEULE rubrique et UNE SEULE FOIS dans toute l'édition. Si plusieurs médias parlent du même événement ou sujet (même avec un angle différent), n'en garde qu'un seul et passe à un autre sujet.\n"
         f"IDs valides : {list(LABEL_TO_ID.values())}.\n"
         f"Données : {json.dumps(condense, ensure_ascii=False)}"
     )
