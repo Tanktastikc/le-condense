@@ -47,7 +47,7 @@ FLUX_RSS = {
         "https://dwh.lequipe.fr/api/edito/rss?path=/Basket",
         "https://www.basketusa.com/feed/",
         "https://dwh.lequipe.fr/api/edito/rss?path=/Rugby",
-        "https://www.rugbyrama.fr/rss.xml"
+        "https://www.rugbyrama.fr/rss.xml",
         "https://www.footmercato.net/flux-rss",
     ],
     "Économie": [
@@ -97,11 +97,12 @@ def collecter_articles():
     for rubrique, urls in FLUX_RSS.items():
         articles = []
         vus = set()
+        limite_par_flux = 3 if rubrique == "Sport" else 12
         for url in urls:
             try:
                 flux = feedparser.parse(url)
                 source = nettoyer_html(flux.feed.get("title", "")) or url.split("/")[2]
-                for entry in flux.entries[:12]:
+                for entry in flux.entries[:limite_par_flux]:
                     titre = nettoyer_html(entry.get("title", ""))
                     if not titre or titre.lower() in vus:
                         continue
@@ -308,7 +309,7 @@ def construire_secours(bruts):
         },
         "top": top,
         "figures": [
-            {"l": "Flux vérifiés", "v": str(total_articles), "c": "intl"},
+            {"l": "Flux vérifiés", "v": str(sum(len(v) for v in bruts.values())), "c": "intl"},
             {"l": "Rubriques", "v": "10", "c": "tech"},
             {"l": "Synthèse IA", "v": "Secours", "c": "fin"},
         ],
@@ -339,11 +340,10 @@ def generer_avec_ia(bruts, date_str):
     condense = {
         rub: [
             {"t": a["titre"], "r": a["resume"][:80], "u": a["lien"], "s": a["source"]}
-            for a in arts[:(12 if rub == "sport" else 6)]
+            for a in arts[:(14 if rub == "Sport" else 6)]
         ]
         for rub, arts in bruts_filtres.items()
     }
-
     prompt = (
        f"Tu es rédacteur en chef du journal quotidien 'Le Condensé' ({date_str}). "
         "STYLE ÉDITORIAL IMPÉRATIF : écriture journalistique directe, factuelle et incisive. Phrases courtes (15 à 20 mots max), voix active, chiffres et noms précis. "
