@@ -74,12 +74,12 @@ SECTIONS_META = [
     {"id": "monde", "label": "Monde", "icon": "🌍", "cls": "intl"},
     {"id": "france", "label": "France", "icon": "🇫🇷", "cls": "pol"},
     {"id": "economie", "label": "Économie", "icon": "💶", "cls": "fin"},
+    {"id": "sport", "label": "Sport", "icon": "⚽", "cls": "foot"},
     {"id": "tech", "label": "Tech", "icon": "💻", "cls": "tech"},
     {"id": "ia", "label": "Intelligence Artificielle", "icon": "🤖", "cls": "tech"},
     {"id": "sciences", "label": "Sciences & Espace", "icon": "🚀", "cls": "sci"},
     {"id": "jv", "label": "Jeux Vidéo & Pop Culture", "icon": "🎮", "cls": "cult"},
     {"id": "musique", "label": "Musique & Sorties", "icon": "🎵", "cls": "cult"},
-    {"id": "sport", "label": "Sport", "icon": "⚽", "cls": "foot"},
     {"id": "culture", "label": "Culture", "icon": "🎭", "cls": "soc"},
     {"id": "retro", "label": "Rétro", "icon": "🕰️", "cls": "soc"},
 ]
