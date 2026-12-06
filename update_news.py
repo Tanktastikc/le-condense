@@ -316,8 +316,8 @@ def construire_secours(bruts):
         "summary": summary,
         "items": items,
     }
-
-  def generer_avec_ia(bruts, date_str):
+    
+def generer_avec_ia(bruts, date_str):
     token = os.environ.get("GEMINI_API_KEY")
     if not token:
         print("⚠️ Aucun GEMINI_API_KEY trouvé -> bascule en mode RSS de secours.")
