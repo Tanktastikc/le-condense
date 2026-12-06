@@ -351,19 +351,29 @@ def generer_avec_ia(bruts, date_str):
     rep = None
     try:
         rep = requests.post(
-            "https://models.github.ai/inference/chat/completions",
-            headers={"Authorization": f"Bearer {token}", "Content-Type": "application/json"},
+            "https://models.inference.ai.azure.com/chat/completions",
+            headers={
+                "Authorization": f"Bearer {token}",
+                "Content-Type": "application/json",
+            },
             json={
-                "model": "openai/gpt-4o-mini",
-                "messages": [{"role": "user", "content": prompt}],
-                "response_format": {"type": "json_object"},
+                "model": "gpt-4o-mini",
+                "messages": [
+                    {"role": "system", "content": "Tu réponds uniquement avec un objet JSON valide, sans texte ni balise markdown autour."},
+                    {"role": "user", "content": prompt}
+                ],
                 "max_tokens": 4096,
                 "temperature": 0.4,
             },
             timeout=100,
         )
         rep.raise_for_status()
-        contenu = rep.json()["choices"][0]["message"]["content"]
+        contenu = rep.json()["choices"][0]["message"]["content"].strip()
+
+        # Nettoyage au cas où l'IA entoure le JSON de ```json ... ```
+        if contenu.startswith("```"):
+            contenu = re.sub(r"^```(?:json)?\s*|\s*```$", "", contenu, flags=re.DOTALL).strip()
+
         data = json.loads(contenu)
 
         # Garantie du fait historique majeur avec lien Wikipédia surligné
@@ -380,7 +390,6 @@ def generer_avec_ia(bruts, date_str):
         if rep is not None:
             print(f"STATUT HTTP : {rep.status_code} | REPONSE : {rep.text[:400]}")
         return construire_secours(bruts)
-
 def generer_bilan_hebdo(editions, date_id, date_label):
     semaine = editions[-7:]
     if not semaine:
