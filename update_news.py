@@ -307,14 +307,12 @@ def construire_secours(bruts):
         ],
     }
 
-
 def generer_avec_ia(bruts, date_str):
     token = os.environ.get("GITHUB_TOKEN")
     if not token:
         print("⚠️ Aucun GITHUB_TOKEN trouvé -> bascule en mode RSS de secours.")
         return construire_secours(bruts)
 
-    # 1. Filtrage des doublons des 7 derniers jours et entre médias avant envoi à l'IA
     liens_vus, titres_vus = charger_historique_editions()
     bruts_filtres = {}
     for rub, arts in bruts.items():
@@ -329,8 +327,9 @@ def generer_avec_ia(bruts, date_str):
             frais.append(a)
         bruts_filtres[rub] = frais if len(frais) >= 6 else (frais + [a for a in arts if a not in frais])
 
+    # On garde 6 articles max avec un résumé court (80 car.) pour rester sous la limite gratuite de 8000 tokens
     condense = {
-        rub: [{"t": a["titre"], "r": a["resume"][:140], "u": a["lien"], "s": a["source"]} for a in arts[:6]]
+        rub: [{"t": a["titre"], "r": a["resume"][:80], "u": a["lien"], "s": a["source"]} for a in arts[:6]]
         for rub, arts in bruts_filtres.items()
     }
 
@@ -343,7 +342,7 @@ def generer_avec_ia(bruts, date_str):
         "Génère EXACTEMENT 6 éléments par rubrique d'actualité (dont maximum 3 sur le football en priorité pour 'sport', complétés par 3 sur le basket, le rugby ou un événement mondial majeur). "
         "- 'items': dict {id_section: [[tag, titre_clair, resume_2_phrases, url, source, pourquoi_ca_compte], ...]}. "
         "Si un sujet apparaît dans plusieurs sources, commence son tag par '🔥 Sujet majeur • '.\n"
-        "RÈGLE ANTI-DOUBLON STRICTE : chaque sujet ou actualité ne doit apparaître que dans UNE SEULE rubrique et UNE SEULE FOIS dans toute l'édition. Si plusieurs médias parlent du même événement (même sous un angle différent), n'en garde qu'un seul.\n"
+        "RÈGLE ANTI-DOUBLON STRICTE : chaque sujet ne doit apparaître qu'UNE SEULE FOIS dans toute l'édition.\n"
         f"IDs valides : {list(LABEL_TO_ID.values())}.\n"
         f"Données : {json.dumps(condense, ensure_ascii=False)}"
     )
@@ -372,13 +371,11 @@ def generer_avec_ia(bruts, date_str):
         rep.raise_for_status()
         contenu = rep.json()["choices"][0]["message"]["content"].strip()
 
-        # Nettoyage au cas où l'IA entoure le JSON de ```json ... ```
         if contenu.startswith("```"):
             contenu = re.sub(r"^```(?:json)?\s*|\s*```$", "", contenu, flags=re.DOTALL).strip()
 
         data = json.loads(contenu)
 
-        # Garantie du fait historique majeur avec lien Wikipédia surligné
         if "items" in data:
             data["items"]["retro"] = chercher_retro_wikipedia()
         if "summary" in data:
@@ -390,8 +387,9 @@ def generer_avec_ia(bruts, date_str):
     except Exception as e:
         print(f"⚠️ ERREUR IA : {e}")
         if rep is not None:
-            print(f"STATUT HTTP : {rep.status_code} | REPONSE : {rep.text[:400]}")
+            print(f"STATUT : {rep.status_code} | TAILLE : {len(rep.text)} | BRUT : {repr(rep.text[:400])}")
         return construire_secours(bruts)
+
 def generer_bilan_hebdo(editions, date_id, date_label):
     semaine = editions[-7:]
     if not semaine:
