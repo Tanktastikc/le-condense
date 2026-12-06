@@ -351,13 +351,15 @@ def generer_avec_ia(bruts, date_str):
     rep = None
     try:
         rep = requests.post(
-            "https://models.inference.ai.azure.com/chat/completions",
+            "https://models.github.ai/inference/chat/completions",
             headers={
                 "Authorization": f"Bearer {token}",
+                "Accept": "application/vnd.github+json",
+                "X-GitHub-Api-Version": "2022-11-28",
                 "Content-Type": "application/json",
             },
             json={
-                "model": "gpt-4o-mini",
+                "model": "openai/gpt-4o-mini",
                 "messages": [
                     {"role": "system", "content": "Tu réponds uniquement avec un objet JSON valide, sans texte ni balise markdown autour."},
                     {"role": "user", "content": prompt}
