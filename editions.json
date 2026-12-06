@@ -1816,507 +1816,547 @@
       "date": "Édition du 06/12/2026",
       "figures": [
         {
-          "l": "Investissements IA",
-          "v": "99 Md€",
-          "c": "fin"
+          "l": "Données volées",
+          "v": "650 Go",
+          "c": "tech"
         },
         {
-          "l": "Tornades aux USA",
-          "v": "3 États",
+          "l": "Taux de recul des plaques artérielles",
+          "v": "90 %",
           "c": "intl"
         },
         {
-          "l": "Rappel de PDG",
-          "v": "11 jours",
-          "c": "tech"
+          "l": "Âge de disparition de Frania Eisenbach Haverland",
+          "v": "100 ans",
+          "c": "fin"
         }
       ],
       "top": [
         [
-          "monde",
-          "Gadi Eisenkot renverse l'ordre politique en Israël en formant un nouveau gouvernement"
+          "ia",
+          "Cloudflare et Solana basculent en urgence vers le post-quantique face aux menaces."
         ],
         [
           "economie",
-          "La bataille secrète de l'espionnage technologique s'intensifie entre Washington et Pékin"
+          "Vincent Bolloré est renvoyé en correctionnelle pour corruption d'agent public au Togo."
         ],
         [
-          "ia",
-          "Jensen Huang reprend d'urgence les rênes de Nvidia après une démission éclair"
+          "monde",
+          "Gadi Eisenkot revendique sa capacité à former un gouvernement en Israël."
         ]
       ],
       "summary": {
-        "monde": "Le front ukrainien se stabilise tandis qu'un séisme politique secoue Israël.",
-        "france": "La restitution des dépouilles amérindiennes en Guyane marque une étape mémorielle majeure.",
-        "economie": "Le rapprochement post-Brexit profite curieusement au foie gras français sur le marché britannique.",
-        "tech": "La cybersécurité et l'automobile électrique redessinent les stratégies industrielles.",
-        "ia": "Jensen Huang revient chez Nvidia et OpenAI débat des limites de vitesse des calculs.",
-        "sciences": "Des découvertes sur les dinosaures et les aqueducs romains éclairent le passé.",
-        "jv": "GTA 6 et les échos de Red Dead Redemption 2 dominent l'actualité vidéoludique.",
-        "musique": "Le festival des Transmusicales de Rennes célèbre les métissages culturels.",
-        "culture": "Les polémiques autour des vitraux de Notre-Dame relancent le débat sur l'art sacré.",
-        "sport": "Le derby breton tourne à l'avantage de Rennes face à Brest en Ligue 1.",
+        "ia": "La cybersécurité s'affole avec les cyberattaques contre Nvidia et la transition post-quantique.",
+        "tech": "Meta lance une application IRL pour pousser les utilisateurs hors des écrans.",
+        "sciences": "Une percée médicale majeure réduit les plaques artérielles chez neuf patients sur dix.",
+        "jv": "Sony fait face à la colère de milliers de joueurs concernant ses pratiques sur PS5.",
+        "musique": "Michel Polnareff annonce sa ultime tournée après soixante ans de carrière.",
+        "culture": "Paris commémore les quarante ans de la mort de Malik Oussekine.",
+        "sport": "Philippe Diallo officialise sa candidature à la présidence de la FIFA devant l'UEFA.",
+        "economie": "La grève des remorqueurs paralyse durablement les ports français.",
+        "france": "Trois cas de diphtérie détectés à Lille au sein d'une même famille.",
+        "monde": "Des tornades destructrices frappent plusieurs États américains dont l'Oklahoma.",
         "retro": "Éphéméride historique."
       },
       "items": {
-        "monde": [
+        "ia": [
           [
-            "monde",
-            "En Ukraine, le front \"stabilisé\", pas de raisons de faire de \"concessions\" à la Russie",
-            "L'offensive russe dans l'est de l'Ukraine connaît un net ralentissement tactique. Le commandement militaire exclut toute concession territoriale immédiate.",
-            "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-le-front-stabilise-pas-de-raisons-de-faire-de-concessions-a-la-russie-selon-le-chef-de-l-armee_8317440.html",
-            "franceinfo",
-            "Définit la ligne diplomatique et militaire ukrainienne face à Moscou."
+            "🔥 Sujet majeur • IA",
+            "Assistants d'IA et comptes bancaires",
+            "Les assistants dotés d'intelligence artificielle gèrent désormais les finances personnelles mais posent la question cruciale de la fiabilité des données. Les experts exigent des garde-fous stricts.",
+            "https://www.numerama.com/tech/2388561-with-ai-your-money-will-start-to-talk-who-will-guarantee-the-accuracy-of-its-data.html",
+            "Numerama",
+            "La gestion automatisée de l'argent par l'IA redéfinit la relation bancaire."
           ],
           [
-            "monde",
-            "Attaque de drone houthie sur la tour Al-Faisaliah à Riyad",
-            "L'emblématique gratte-ciel saoudien a subi des dégâts matériels suite à une frappe revendiquée depuis le Yémen. Cette action relance les tensions sécuritaires dans la péninsule arabique.",
-            "https://www.franceinfo.fr/monde/moyen-orient/en-arabie-saoudite-l-emblematique-tour-al-faisaliah-de-riyad-endommagee-par-une-attaque-de-drone-houthie_8317431.html",
-            "franceinfo",
-            "Confirme la persistance de la menace balistique au Moyen-Orient."
+            "🔥 Sujet majeur • Sécurité",
+            "Urgence post-quantique pour le chiffrement",
+            "Cloudflare et Solana avancent leur calendrier de migration pour parer aux menaces imminentes sur le chiffrement. La NSA pousse l'industrie à réagir immédiatement.",
+            "https://www.numerama.com/tech/2391309-le-chiffrement-en-ebullition-la-nsa-sonne-lalarme.html",
+            "Numerama",
+            "La sécurité des communications mondiales dépend de cette transition."
           ],
           [
-            "monde",
-            "Volodymyr Zelensky en visite officielle au Royaume-Uni",
-            "Le président ukrainien cherche à consolider l'aide militaire de Londres face au déficit de munitions. Les discussions portent sur de nouveaux contrats d'armement.",
-            "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/volodymyr-zelensky-annonce-etre-au-royaume-uni-pour-renforcer-la-cooperation-avec-londres_8317251.html",
-            "franceinfo",
-            "Mesure l'évolution du soutien bilatéral européen à Kiev."
+            "Tech",
+            "La France parie sur le FD-SOI",
+            "Le gouvernement déploie sa stratégie électronique pour imposer les puces françaises dans l'écosystème de l'IA. Cette technologie alternative doit affranchir l'Europe de sa dépendance asiatique.",
+            "https://www.numerama.com/tech/2390177-la-france-a-un-plan-pour-simposer-dans-les-puces-pour-ia.html",
+            "Numerama",
+            "Souveraineté industrielle et technologique européenne."
           ],
           [
-            "monde",
-            "Gadi Eisenkot forme un nouveau gouvernement en Israël",
-            "L'ancien chef d'état-major s'apprête à remplacer Benyamin Nétanyahou après un accord politique décisif. Le vote de confiance à la Knesset reste l'ultime étape.",
-            "https://www.lemonde.fr/international/article/2026/12/06/en-israel-gadi-eisenkot-reussit-a-former-un-gouvernement-remplacer-benyamin-netanyahou_6818857_3210.html",
-            "Le Monde",
-            "Redessine totalement le paysage politique israélien."
+            "Tech",
+            "Google modifie ses sources préférées",
+            "Le géant de la recherche met à jour ses critères d'affichage pour les médias. Les éditeurs doivent ajuster leurs pratiques pour maintenir leur visibilité.",
+            "https://www.numerama.com/tech/2390741-google-change-ses-reglages-le-geste-simple.html",
+            "Numerama",
+            "Impact direct sur le trafic des acteurs de l'information."
           ],
           [
-            "monde",
-            "Violentes tornades meurtrières dans le sud des États-Unis",
-            "L'Oklahoma, la Louisiane et l'Arkansas font face à des destructions massives provoquées par des intempéries exceptionnelles. Les services de secours rapportent une situation critique.",
-            "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tornades/c-est-une-situation-tres-serieuse-plusieurs-villes-des-etats-unis-balayees-par-de-tornades_8317458.html",
-            "franceinfo",
-            "Souligne la vulnérabilité accrue des infrastructures face aux aléas climatiques."
+            "Cybersécurité",
+            "Nvidia piraté par INC Ransom",
+            "Le groupe de hackers revendique le vol de 650 gigaoctets de données sensibles chez Nvidia. Des documents sur Vera Rubin figurent dans le lot dérobé.",
+            "https://www.actuia.com/actualite/inc-ransom-affirme-avoir-vole-650-go-a-nvidia/",
+            "ActuIA",
+            "Violation massive de secrets industriels majeurs."
           ],
           [
-            "monde",
-            "Des torrents de boue ravagent l'île de São Miguel aux Açores",
-            "Des précipitations diluviennes ont provoqué des coulées de boue spectaculaires qui ont emporté plusieurs véhicules. L'archipel portugais est en état d'alerte maximale.",
-            "https://www.franceinfo.fr/monde/des-torrents-de-boue-emportent-des-voitures-aux-acores_8317392.html",
-            "franceinfo",
-            "Illustre la recrudescence des catastrophes naturelles en Europe."
-          ]
-        ],
-        "france": [
-          [
-            "france",
-            "Le verlan s'impose comme un marqueur générationnel",
-            "Les usages linguistiques des jeunes générations interrogent la transmission des codes verbaux. Ce lexique historique est aujourd'hui perçu comme désuet par les adolescents.",
-            "https://www.franceinfo.fr/culture/le-verlan-est-il-devenu-un-langage-de-boomer_8315046.html",
-            "franceinfo",
-            "Témoigne de l'évolution rapide de l'argot urbain français."
-          ],
-          [
-            "france",
-            "La Guyane célèbre le retour des dépouilles amérindiennes",
-            "Les restes de victimes des anciens zoos humains parisiens ont été inhumés lors d'une cérémonie officielle. C'est une page douloureuse de l'histoire coloniale qui se referme.",
-            "https://www.franceinfo.fr/france/guyane-francaise/c-est-une-grande-fierte-pour-nous-la-guyane-celebre-le-retour-de-depouilles-amerindiennes_8316879.html",
-            "franceinfo",
-            "Marque une avancée mémorielle majeure pour les peuples autochtones."
-          ],
-          [
-            "france",
-            "La France insoumise mise sur les fêtes de fin d'année pour convaincre",
-            "Les militants lancent une vaste campagne de proximité familiale en vue de la présidentielle. L'objectif est de parasiter les repas de Noël pour diffuser le programme de Jean-Luc Mélenchon.",
-            "https://www.franceinfo.fr/elections/temoignages-un-grand-moment-de-mobilisation-les-jeunes-insoumis-determines-a-profiter-de-noel-pour-tenter-de-convaincre-leur-famille-de-voter-melenchon_8316552.html",
-            "franceinfo",
-            "Dévoile la stratégie de terrain de l'extrême gauche."
-          ],
-          [
-            "france",
-            "Rencontre au sommet entre Marine Le Pen et Giorgia Meloni",
-            "La dirigeante du Rassemblement national et la Première ministre italienne ont affiché une entente cordiale mais sans effusion excessive. Leurs visions européennes conservent des nuances stratégiques.",
-            "https://www.lemonde.fr/international/article/2026/12/06/entre-marine-le-pen-et-giorgia-meloni-un-rapprochement-sans-effusions_6818859_3210.html",
-            "Le Monde",
-            "Précise les alliances de la droite radicale en Europe."
-          ],
-          [
-            "france",
-            "Marine Le Pen domine les intentions de vote pour 2027",
-            "Les derniers sondages confirment l'ancrage de la candidate RN en tête des suffrages, y compris au sein des franges optimistes de la population. Le vote ne relève plus seulement du mécontentement.",
-            "https://www.lemonde.fr/politique/article/2026/12/06/presidentielle-2027-marine-le-pen-arrive-en-tete-des-intentions-de-vote-meme-chez-les-francais-heureux_6818851_823448.html",
-            "Le Monde",
-            "Valide la banalisation politique du vote nationaliste."
-          ],
-          [
-            "france",
-            "La restitution des ancêtres kali’nas ouvre un nouveau combat",
-            "Le déclassement muséal des dépouilles amérindiennes lance une bataille juridique et culturelle durable. Les associations exigent désormais une révision globale des collections publiques.",
-            "https://www.lemonde.fr/politique/article/2026/12/06/guyane-la-restitution-des-ancetres-kali-nas-et-arawaks-n-est-pas-la-fin-d-un-long-processus-mais-le-debut-d-un-combat-pour-la-reconnaissance-des-peuples-autochtones_6818838_823448.html",
-            "Le Monde",
-            "Pose les jalons de futures restitutions patrimoniales."
-          ]
-        ],
-        "economie": [
-          [
-            "economie",
-            "🔥 Sujet majeur • La cryptographie face à la menace des algorithmes quantiques",
-            "Les experts alertent sur la vulnérabilité future des protocoles de chiffrement face aux progrès de l'IA. La sécurité des transactions financières mondiales est directement en jeu.",
-            "https://www.franceinfo.fr/replay-radio/nouveau-monde/la-cryptographie-sur-un-fil-est-elle-menacee-par-l-ia_8272829.html",
-            "franceinfo",
-            "Anticipe la prochaine crise systémique de la cybersécurité bancaire."
-          ],
-          [
-            "economie",
-            "Le gouvernement retire le droit de veto des maires sur le logement social",
-            "Le ministre du Logement Vincent Jeanbrun amende son texte pour garantir son adoption au Parlement. Cette reculade vise à désamorcer les frondeurs locaux.",
-            "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/le-gouvernement-propose-de-retirer-du-projet-de-loi-sur-le-logement-social-le-droit-de-veto-des-maires_8316852.html",
-            "franceinfo",
-            "Modifie les équilibres de la politique urbaine en France."
-          ],
-          [
-            "economie",
-            "Quand l'intelligence artificielle fausse le marché immobilier",
-            "L'utilisation de photos générées par IA pour embellir des annonces locatives trompe les acheteurs. Les arnaques aux faux biens se multiplient sur les plateformes.",
-            "https://www.franceinfo.fr/economie/tourisme/des-appartements-trop-beaux-pour-etre-vrais_8316570.html",
-            "franceinfo",
-            "Révèle une dérive technologique sur le marché de la pierre."
-          ],
-          [
-            "economie",
-            "Le foie gras profite d'un dégel commercial post-Brexit",
-            "La levée progressive de certains contrôles douaniers entre Londres et Bruxelles relance les exportations françaises. Une embellie inattendue pour les producteurs tricolores.",
-            "https://www.lemonde.fr/economie/article/2026/12/06/le-foie-gras-beneficiaire-inattendu-du-degel-post-brexit-entre-le-royaume-uni-et-l-union-europeenne_6818837_3234.html",
-            "Le Monde",
-            "Illustre les micro-ajustements économiques du commerce transmanche."
-          ],
-          [
-            "economie",
-            "La guerre de l'espionnage technologique entre Washington et Pékin",
-            "L'affaire Nvidia met en lumière l'âpre compétition entre la CIA et les services de sécurité chinois. Les semi-conducteurs deviennent le nerf de la guerre froide numérique.",
-            "https://www.lemonde.fr/international/article/2026/12/06/derriere-l-affaire-nvidia-la-bataille-de-l-espionnage-s-accentue-entre-les-etats-unis-et-la-china_6818827_3210.html",
-            "Le Monde",
-            "Documente la conflictualité géopolitique autour des puces."
-          ],
-          [
-            "economie",
-            "La biscuiterie La Mère Poulard se diversifie dans l'apéritif",
-            "Reprise par l'ancien dirigeant de Têtes Brulées, la marque historique lance des sablés salés. Une stratégie audacieuse pour rajeunir sa clientèle.",
-            "https://www.lemonde.fr/economie/article/2026/12/06/la-biscuiterie-la-mere-poulard-se-met-aux-sables-aperitifs_6818818_3234.html",
-            "Le Monde",
-            "Signale le renouveau des marques patrimoniales françaises."
+            "Économie",
+            "L'Europe investit dans ses puces",
+            "Huit groupes industriels européens s'unissent pour financer la conception de semi-conducteurs souverains. L'annonce a été officialisée à l'Élysée.",
+            "https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/",
+            "ActuIA",
+            "Réponse concrète au duopole USA-Chine dans les composants critiques."
           ]
         ],
         "tech": [
           [
-            "tech",
-            "Google Chrome s'apprête à abandonner des certificats HTTPS obsolètes",
-            "Le géant du web renforce ses exigences cryptographiques pour contrer les attaques sophistiquées. Cette mise à jour pourrait impacter l'accès à certains sites anciens.",
-            "https://www.numerama.com/cyberguerre/2392331-des-cryptographes-devinent-ce-que-lia-aurait-casse-google-chrome-va-lacher-une-partie-des-certificats-https-et-une-faille-prend-le-controle-de-linux-sans-un-clic-on-vous-raconte-la-semaine-cyberg.html",
+            "Jeux",
+            "Xenoblade Chronicles sur Switch 2",
+            "Nintendo prépare l'arrivée de sa trilogie phare sur sa nouvelle console. Une stratégie forte pour occuper le terrain face à la concurrence.",
+            "https://www.numerama.com/pop-culture/2388239-pourquoi-vous-devez-jouer-a-la-trilogie-xenoblade-chronicles-sur-nintendo-switch-2.html",
             "Numerama",
-            "Redéfinit les standards de sécurité de la navigation web."
+            "Catalogue de lancement crucial pour le constructeur."
           ],
           [
-            "tech",
-            "Un organisme minuscule sans neurones intrigue les biologistes",
-            "L'étude du Trichoplax adhaerens remet en question nos certitudes sur l'évolution du mouvement animal. Cette créature plate se déplace sans système nerveux central.",
-            "https://www.numerama.com/sciences/2392485-cet-animal-minuscule-se-deplace-sans-neurones-ni-muscles-et-remet-en-question-ce-quon-sait-de-levolution.html",
-            "Numerama",
-            "Ouvre de nouvelles perspectives en biologie évolutive."
+            "Immobilier",
+            "L'IA génère de faux appartements",
+            "Les annonces immobilières intègrent massivement des visuels générés par intelligence artificielle. Cette tromperie visuelle complique les recherches des acheteurs.",
+            "https://www.franceinfo.fr/economie/tourisme/des-appartements-trop-beaux-pour-etre-vrais_8316570.html",
+            "franceinfo",
+            "Dérégulation du marché locatif et de la vente."
           ],
           [
-            "tech",
-            "Isar Aerospace dévoile le lanceur lourd Spectrum Super Heavy",
-            "La startup européenne frappe fort avec une fusée deux fois plus puissante qu'Ariane 6. L'Europe spatiale tente de combler son retard sur SpaceX.",
-            "https://www.numerama.com/sciences/2392475-une-fusee-europeenne-2-fois-plus-puissante-quariane-6-1-000-satellites-starlink-sacrifies-bug-de-bepicolombo-le-recap-sciences-de-la-semaine.html",
-            "Numerama",
-            "Accélère la compétition sur le marché des lanceurs spatiaux."
+            "Application",
+            "Meta lance IRL",
+            "La maison mère de Facebook déploie une nouvelle application pour encourager les interactions physiques. Le groupe cherche à redorer son blason social.",
+            "https://www.franceinfo.fr/replay-radio/nouveau-monde/avec-sa-nouvelle-appli-irl-meta-veut-nous-faire-sortir-de-chez-nous_8293163.html",
+            "franceinfo",
+            "Nouvelle tentative de captation de l'attention mobile."
           ],
           [
-            "tech",
-            "Test d'un radiateur miniature au design insolite",
-            "Un nouveau système de chauffage domestique compact surprend par son efficacité redoutable. Il promet de chauffer une pièce entière en quelques minutes malgré sa taille de lampe de chevet.",
-            "https://www.numerama.com/tech/2385151-on-a-teste-ce-petit-radiateur-qui-a-lair-dune-lampe-mais-qui-peut-chauffer-une-piece-en-quelques-minutes.html",
-            "Numerama",
-            "Propose une alternative innovante pour le chauffage d'appoint."
+            "Gadget",
+            "Lunettes connectées au travail",
+            "Les usages pros des lunettes connectées se multiplient à l'approche des fêtes. La frontière entre vie privée et espionnage professionnel s'amenuise.",
+            "https://www.franceinfo.fr/replay-radio/c-est-mon-boulot/peut-on-jouer-a-james-bond-au-travail-avec-des-lunettes-connectees_8272814.html",
+            "franceinfo",
+            "Mutation des conditions de travail et surveillance."
           ],
           [
-            "tech",
-            "L'essor des voitures électriques bouleverse la gestion urbaine",
-            "L'explosion du parc automobile propre génère des contraintes inédites sur le réseau électrique et le stationnement. Les municipalités doivent adapter d'urgence leurs infrastructures.",
-            "https://www.numerama.com/vroom/2392717-lexplosion-des-ventes-de-voitures-electriques-a-une-consequence-inattendue.html",
-            "Numerama",
-            "Met en lumière les défis logistiques de la transition automobile."
+            "Chiffrement",
+            "La cryptographie sous pression",
+            "Les experts redoutent l'utilisation offensive de l'IA pour casser les codes actuels. La sécurité numérique entre dans une zone de turbulences inédite.",
+            "https://www.franceinfo.fr/replay-radio/nouveau-monde/la-cryptographie-sur-un-fil-est-elle-menacee-par-l-ia_8272829.html",
+            "franceinfo",
+            "Vulnérabilité accrue des infrastructures critiques."
           ],
           [
-            "tech",
-            "Disney+ mise sur les classiques de Noël pour doper ses audiences",
-            "La plateforme déploie son catalogue de fin d'année pour fidéliser ses abonnés face à une concurrence accrue. Une stratégie marketing bien huilée.",
-            "https://www.numerama.com/pop-culture/2391343-disney-les-meilleurs-film-de-noel-sur-la-plateforme-avec-des-classiques-mais-pas-que.html",
-            "Numerama",
-            "Jauge la santé économique des services de streaming en fin d'année."
-          ]
-        ],
-        "ia": [
-          [
-            "ia",
-            "OpenAI fixe une limite mathématique au calcul des réseaux de neurones",
-            "L'entreprise affirme que l'exposant de la multiplication de matrices atteint exactement 9. Une découverte théorique qui pourrait optimiser la vitesse d'entraînement des modèles.",
-            "https://www.actuia.com/actualite/openai-revendique-une-limite-de-vitesse-pour-le-calcul-qui-fait-tourner-lia/",
-            "ActuIA",
-            "Repousse les barrières théoriques de l'optimisation matérielle."
-          ],
-          [
-            "ia",
-            "Le gouffre financier des investissements dans l'IA générative",
-            "Entre janvier et septembre 2026, les géants de la tech ont englouti 99 milliards de dollars. La question de la rentabilité de cette bulle spéculative devient centrale.",
-            "https://www.actuia.com/actualite/bulle-de-lia-qui-paiera-la-note-si-elle-eclate/",
-            "ActuIA",
-            "Interroge la soutenabilité financière de la ruée vers l'IA."
-          ],
-          [
-            "ia",
-            "Les projets d'infrastructure de Choose France datent de cet été",
-            "Bercy tente de valoriser 273 projets technologiques présentés en novembre, mais la réalité des trois milliards de centres de données remonte à juillet. La communication ministérielle est pointée du doigt.",
-            "https://www.actuia.com/actualite/a-choose-france-les-3-milliards-de-centres-de-donnees-datent-de-juillet/",
-            "ActuIA",
-            "Met en perspective la réalité des annonces industrielles gouvernementales."
-          ],
-          [
-            "ia",
-            "Jensen Huang revient à la tête de Nvidia onze jours après sa démission",
-            "Le conseil d'administration a voté à l'unanimité son rappel express à la direction générale. Un revirement spectaculaire pour le fabricant de puces graphiques.",
-            "https://www.actuia.com/actualite/nvidia-rappelle-jensen-huang-a-sa-tete-onze-jours-apres-sa-demission/",
-            "ActuIA",
-            "Stabilise la gouvernance du géant mondial des semi-conducteurs."
-          ],
-          [
-            "ia",
-            "Quand les agents d'OpenAI surveillent plus qu'ils ne développent",
-            "Un nouveau bilan d'OpenAI montre que les intelligences artificielles de code passent plus de temps à auditer les entraînements qu'à produire du logiciel brut.",
-            "https://www.actuia.com/actualite/les-agents-dopenai-surveillent-mieux-les-entrainements-quils-ne-codent/",
-            "ActuIA",
-            "Redéfinit l'usage réel des assistants de programmation."
-          ],
-          [
-            "ia",
-            "Comprendre la technologie des \"Mixture of Experts\"",
-            "Cette méthode d'architecture permet de faire tourner des modèles géants sans consumer des ressources excessives. Elle s'impose comme le standard incontournable de l'industrie.",
-            "https://www.numerama.com/tech/2392041-elle-fait-tourner-des-ia-geantes-sans-faire-exploser-la-facture-cest-quoi-une-mixture-of-experts.html",
-            "Numerama",
-            "Vulgarise l'innovation technique majeure des grands modèles."
+            "Sport",
+            "Ferveur chinoise en natation",
+            "Les Mondiaux en petit bassin à Pékin illustrent l'enthousiasme intense du public local. Une ambiance comparée à celle des fans de K-pop.",
+            "https://www.franceinfo.fr/sports/natation/championnats-du-monde/nous-sommes-un-peu-comme-des-fans-de-k-pop-la-ferveur-parfois-envahissante-du-public-chinois-aux-mondiaux-de-natation_8316363.html",
+            "franceinfo",
+            "Poids géopolitique et culturel des événements sportifs en Asie."
           ]
         ],
         "sciences": [
           [
-            "sciences",
-            "Théau Peronnin combat les erreurs des ordinateurs quantiques",
-            "À la tête d'Alice & Bob, ce jeune physicien développe une architecture supraconductrice pour fiabiliser le calcul quantique. Le défi de la correction d'erreurs reste le Graal de la discipline.",
-            "https://www.futura-sciences.com/sciences/actualites/ordinateur-quantique-theau-peronnin-physicien-veut-dompter-erreurs-ordinateur-quantique-138338/#xtor=RSS-8",
+            "Santé",
+            "Victoire contre le cholestérol",
+            "Un double traitement novateur fait reculer la plaque d'athérosclérose chez 9 patients sur 10 en 18 mois. Cette avancée clinique bouleverse la prise en charge cardiovasculaire.",
+            "https://www.futura-sciences.com/sante/actualites/cholesterol-cholesterol-ce-double-traitement-plaque-arteres-recule-chez-9-patients-10-18-mois-k8p9-139900/",
             "Futura Sciences",
-            "Trace la voie vers la suprématie quantique industrielle."
+            "Révolution thérapeutique pour les maladies coronariennes."
           ],
           [
-            "sciences",
-            "Thônis-Héracléion : plongée au cœur de la cité égyptienne engloutie",
-            "Les vestiges sous-marins de cette métropole antique révèlent de nouveaux secrets sur les échanges en Méditerranée. L'archéologie sous-marine renouvelle notre lecture de l'Histoire.",
-            "https://www.futura-sciences.com/sciences/actualites/archeologie-ces-cites-on-croyait-perdues-thonis-heracleion-cite-egyptienne-retrouvee-sous-mer-137584/#xtor=RSS-8",
+            "Géologie",
+            "Les secrets de l'œil de l'Afrique",
+            "Cette structure géométrique géante dans le Sahara serait liée à la naissance d'un ancien océan. Les analyses confirment son origine tectonique profonde.",
+            "https://www.futura-sciences.com/planete/actualites/desert-oeil-afrique-vient-livrer-nouveau-secret-cette-gigantesque-cicatrice-sahara-pourrait-etre-liee-ocean-naissant-139924/",
             "Futura Sciences",
-            "Enrichit le patrimoine archéologique subaquatique."
+            "Compréhension accrue de l'histoire géologique terrestre."
           ],
           [
-            "sciences",
-            "Le réensemencement en loups de Yellowstone change les rivières",
-            "L'expérience menée depuis 1989 dans le Montana démontre l'impact systémique de la réintroduction des prédateurs sur la géographie locale. La nature sauvage régule elle-même ses écosystèmes.",
-            "https://www.futura-sciences.com/planete/actualites/environnement-1989-ted-turner-retire-vaches-son-ranch-montana-puis-loups-yellowstone-y-installent-il-ordonne-quaucun-ne-soit-abattu-prf21-139657/#xtor=RSS-8",
+            "Astronomie",
+            "L'énigme des sursauts gamma",
+            "Détectés par des satellites espions en 1967, ces flashs cosmiques proviennent des confins de l'univers. Ils restent l'un des phénomènes les plus violents observés.",
+            "https://www.futura-sciences.com/sciences/actualites/satellite-1967-satellites-americains-charges-surveiller-essais-nucleaires-detectent-explosions-viennent-espace-lointain-139916/",
             "Futura Sciences",
-            "Valide les théories de la biologie de la conservation."
+            "Avancées sur l'astrophysique des hautes énergies."
           ],
           [
-            "sciences",
-            "Le secret hydraulique des aqueducs romains enfin percé",
-            "Des ingénieurs analysent comment l'Empire parvenait à acheminer l'eau sur de longues distances sans pompes mécaniques. Une maîtrise de la gravité et des pentes qui fascine toujours.",
-            "https://www.futura-sciences.com/sciences/actualites/romain-eau-ne-remonte-pas-seule-pourtant-romains-y-parvenaient-experts-expliquent-secret-leurs-aqueducs-k8p9-139896/#xtor=RSS-8",
+            "Énergie",
+            "Solaire dopé à l'or invisible",
+            "Des chercheurs à Séoul utilisent des nanoparticules d'or pour maximiser l'absorption lumineuse des panneaux solaires. Le rendement énergétique franchit un cap historique.",
+            "https://www.futura-sciences.com/tech/actualites/technologie-grace-billes-or-invisibles-oeil-nu-solaire-pourrait-franchir-cap-jamais-atteint-g6r7-139892/",
             "Futura Sciences",
-            "Rend hommage au génie civil de l'Antiquité."
+            "Gain majeur de performance pour les énergies renouvelables."
           ],
           [
-            "sciences",
-            "Des nanoparticules d'or pour révolutionner le solaire",
-            "Des chercheurs à Séoul intègrent des billes d'or invisibles dans les panneaux photovoltaïques pour décupler leur rendement. Un bond en avant technologique pour les énergies renouvelables.",
-            "https://www.futura-sciences.com/tech/actualites/technologie-grace-billes-or-invisibles-oeil-nu-solaire-pourrait-franchir-cap-jamais-atteint-g6r7-139892/#xtor=RSS-8",
+            "Climat",
+            "L'embrasement des Alpes",
+            "Le phénomène de l'heure dorée à Tignes enflamme les sommets rocheux pendant de brèves minutes. Une illusion optique spectaculaire due à la réfraction.",
+            "https://www.futura-sciences.com/planete/actualites/tresor-heure-doree-tignes-ces-quelques-minutes-montagne-change-completement-visage-138180/",
             "Futura Sciences",
-            "Promet des cellules solaires à haut rendement."
+            "Valorisation des phénomènes optiques alpins."
+          ],
+          [
+            "Cinéma",
+            "Ex Machina rattrapé par les faits",
+            "Le film de science-fiction de 2014 résonne désormais comme un documentaire prémonitoire. L'éthique de l'IA fait face à sa réalité concrète.",
+            "https://www.futura-sciences.com/tech/actualites/intelligence-artificielle-revoir-ex-machina-2026-experience-troublante-ce-film-science-fiction-fait-desormais-echo-notre-realite-139825/",
+            "Futura Sciences",
+            "Convergence entre la fiction futuriste et la tech actuelle."
           ]
         ],
         "jv": [
           [
-            "jv",
-            "L'ombre de Red Dead Redemption 2 plane sur le lancement de GTA 6",
-            "Le nouveau titre de Rockstar arrive sur les consoles avec l'ambition d'effacer la frustration historique de son aîné aux Game Awards. La barre est placée au plus haut niveau.",
-            "https://www.jeuxvideo.com/news/2117677/un-avertissement-pour-gta-6-quand-red-dead-redemption-2-echoua-a-etre-game-of-the-year.htm",
+            "GTA VI",
+            "Où trouver la Zombie Robber Torride",
+            "Les joueurs traquent la moto unique cachée dans le monde ouvert de GTA 6. Rockstar maintient sa tradition de secrets bien gardés.",
+            "https://www.jeuxvideo.com/news/2118959/zombie-robber-torride-gta-6-ou-trouver-cette-moto-unique.htm",
             "Jeuxvideo.com",
-            "Analyse les attentes colossales autour de la sortie de GTA VI."
+            "Engouement persistant autour des moindres détails du titre."
           ],
           [
-            "jv",
-            "Testez votre culture vidéoludique à travers les mini-maps",
-            "Reconnaître un jeu culte uniquement grâce à la cartographie de ses niveaux devient un défi viral. Les joueurs s'exercent à identifier des univers graphiques complexes.",
-            "https://www.jeuxvideo.com/news/2118444/seriez-vous-capable-de-deviner-ces-jeux-video-juste-grace-a-leur-mini-map.htm",
+            "Console",
+            "Colère noire des joueurs PS5",
+            "Sony applique des choix commerciaux contestés face aux pénuries persistantes de machines neuves. La communauté dénonce des hausses de tarifs déguisées.",
+            "https://www.jeuxvideo.com/news/2118810/ps5-des-milliers-de-joueurs-scandalises-par-la-nouvelle-pratique-commerciale-de-sony-avec-sa-console.htm",
             "Jeuxvideo.com",
-            "Propose un divertissement interactif pour passionnés."
+            "Tensions entre la marque et ses fidèles acheteurs."
           ],
           [
-            "jv",
-            "Ed Boon coupe court aux rumeurs de reboot pour Mortal Kombat",
-            "Le créateur de la franchise dément fermement un retour anticipé de la saga de combat. Les fans devront patienter avant de voir un renouveau complet de la licence.",
-            "https://fr.ign.com/mortal-kombat-1/94515/ed-boon-dement-les-rumeurs-dun-reboot-de-mortal-kombat",
-            "IGN France",
-            "Met fin aux spéculations de la communauté de joueurs."
+            "Rétro",
+            "Le pire du jeu vidéo en trente ans",
+            "Retour sur les pires productions ayant récolté la note historique de 01/20 sur les comparateurs. Une sélection nostalgique des pires plantages de l'industrie.",
+            "https://www.jeuxvideo.com/news/2118013/ces-jeux-ont-recu-la-note-de-01-20-sur-jeuxvideo-com-voici-le-pire-du-jeu-video-de-ces-30-dernieres-annees.htm",
+            "Jeuxvideo.com",
+            "Archéologie vidéoludique et humour caustique."
           ],
           [
-            "jv",
-            "Fortnite déploie son événement immersif \"Out of Time\"",
-            "Epic Games lève le voile sur les premières images des nouveautés temporelles du battle royale. Une mise à jour visuelle majeure pour clore la saison.",
-            "https://fr.ign.com/fortnite/94514/fortnite-out-of-time-event-screenshots",
-            "IGN France",
-            "Entretient l'engagement massif de la communauté Fortnite."
+            "Extension",
+            "Guide fleurs Disney Dreamlight Valley",
+            "Le DLC The Keepsake Sea complexifie la collecte de ressources botaniques. Les joueurs disposent d'un inventaire complet pour progresser.",
+            "https://www.jeuxvideo.com/news/2118890/disney-dreamlight-valley-dlc-the-keepsake-sea-tous-les-types-de-fleurs-et-comment-les-obtenir.htm",
+            "Jeuxvideo.com",
+            "Support aux communautés de joueurs actifs."
           ],
           [
-            "jv",
-            "Le groupe Justice signe la bande-son explosive de GTA 6",
-            "Le duo électro français a enflammé la scène lors d'un concert hommage lié à la sortie du jeu. Une collaboration artistique saluée par les critiques culturels.",
-            "https://fr.ign.com/grand-theft-auto-6/94517/on-a-assiste-au-concert-de-justice-x-gta-vi",
+            "Cadeaux",
+            "Que choisir pour un possesseur de PS5",
+            "Sélection d'accessoires indispensables pour Noël à destination des joueurs déjà équipés. Le marché de la revente et des périphériques explose.",
+            "https://www.jeuxvideo.com/news/2118876/quel-cadeau-offrir-a-quelqu-un-qui-possede-deja-une-playstation-5.htm",
+            "Jeuxvideo.com",
+            "Dynamique d'achat saisonnière."
+          ],
+          [
+            "Collaboration",
+            "Justice et GTA 6",
+            "Le groupe Justice signe une association visuelle et musicale percutante avec l'univers du jeu. Une alliance au sommet entre pop culture et French Touch.",
+            "https://fr.ign.com/grand-theft-auto-6/94530/justice-x-gtavi-flower-in-a-hurricane",
             "IGN France",
-            "Consacre le mariage entre musique électronique et culture gaming."
+            "Mariage réussi entre la musique électronique et le jeu vidéo."
           ]
         ],
         "musique": [
           [
-            "musique",
-            "L'odyssée planétaire du hip-hop décryptée sur France Info",
-            "Le magazine \"Mission info\" retrace la conquête culturelle menée par le mouvement rap à travers le monde. Une analyse sociologique de la domination musicale globale.",
-            "https://www.franceinfo.fr/culture/musique/rap/mission-info-comment-le-hip-hop-a-t-il-conquis-le-monde_8312694.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "Adieux",
+            "Michel Polnareff quitte la scène",
+            "Après soixante ans de carrière, l'artiste iconique annonce sa dernière tournée officielle. Un ultime tour de piste pour ses fidèles admirateurs.",
+            "https://www.franceinfo.fr/culture/musique/michel-polnareff/apres-60-ans-de-carriere-michel-polnareff-annonce-sa-derniere-tournee-et-prepare-ses-adieux-a-la-scene_8316573.html",
             "franceinfo",
-            "Retrace l'histoire politique et populaire du rap."
+            "Fin de parcours pour un pilier de la chanson française."
           ],
           [
-            "musique",
-            "Le mystère du tube viral \"Quem É Você ?\" sur les réseaux",
-            "Cette mélodie obsédante envahit les flux sociaux et met en joie des millions d'utilisateurs. Son origine mystérieuse continue d'alimenter les recherches des internautes.",
-            "https://www.franceinfo.fr/replay-radio/l-il-de-julie/quem-e-voce-d-ou-vient-cette-musique-qui-met-tout-le-monde-de-bonne-humeur-sur-les-reseaux_8272835.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "Retour",
+            "Les larmes de bonheur de Dorothée",
+            "L'animatrice et chanteuse emblématique signe son grand retour sur scène avec une émotion non dissimulée. Son public générationnel répond présent.",
+            "https://www.franceinfo.fr/culture/musique/il-y-a-parfois-des-larmes-de-bonheur-qui-coulent-c-est-un-enorme-bonheur-dorothee-se-confie-a-l-occasion-de-son-retour-sur-scene_8316207.html",
             "franceinfo",
-            "Décrypte la viralité musicale contemporaine."
+            "Nostalgie intergénérationnelle et succès populaire."
           ],
           [
-            "musique",
-            "Disparition de La Monte Young, pionnier de la musique minimale",
-            "Le compositeur américain, figure majeure de l'avant-garde musicale du XXe siècle, s'est éteint. Son influence sur la drone music et le minimalisme restera indélébile.",
-            "https://www.lemonde.fr/disparitions/article/2026/12/06/la-monte-young-compositeur-americain-pionnier-du-minimalisme-est-mort_6818821_3382.html",
-            "Le Monde",
-            "Salue la mémoire d'un géant de la création sonore moderne."
+            "Chanson",
+            "Camille Lellouche et ses racines",
+            "L'artiste se confie sur son parcours et dévoile ses influences profondes dans son nouveau single. Un texte introspectif ancré dans le réel.",
+            "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/camille-lellouche-raconte-ses-racines-musicales_8272817.html",
+            "franceinfo",
+            "Validation critique de ses choix artistiques."
           ],
           [
-            "musique",
-            "Les Transmusicales de Rennes célèbrent les traditions métissées",
-            "Le festival s'achève sur un vibrant hommage aux musiques bretonnes, basques et marocaines. L'événement confirme son rôle de laboratoire des tendances émergentes.",
-            "https://www.lemonde.fr/culture/article/2026/12/06/aux-transmusicales-de-rennes-les-traditions-bretonnes-basques-et-marocaines-s-offrent-une-nouvelle-jeunesse_6818815_3246.html",
-            "Le Monde",
-            "Confirme la vitalité des scènes musicales régionales et du monde."
+            "Icône",
+            "Mariah Carey, un talent sous-estimé",
+            "Avec plus de 230 millions d'albums, la diva conserve une immense part de mystère artistique. Son exigence vocale dépasse largement ses tubes de Noël.",
+            "https://www.franceinfo.fr/replay-radio/ces-destins-qui-font-l-info/mariah-carey-3-4-un-talent-sous-estime_8305605.html",
+            "franceinfo",
+            "Réhabilitation critique d'une star mondiale."
           ],
           [
-            "musique",
-            "Le groupe La Rumeur livre un album incisif et politique",
-            "Avec \"Vous allez adorer\", les rappeurs affirment leur regard critique sur les désordres de la société contemporaine. Un opus exigeant qui refuse la compromission.",
-            "https://www.lemonde.fr/culture/article/2026/12/05/la-rumeur-affronte-les-desordres-interieurs-et-exterieurs-dans-l-album-vous-allez-adorer-les-gens-ont-la-societe-qu-ils-meritent_6818568_3246.html",
+            "Classique",
+            "Emmanuelle Haïm compare vin et musique",
+            "La cheffe d'orchestre explore les parallèles subtils entre grande partition et dégustation de champagne. L'ouverture à l'inconnu reste son maître-mot.",
+            "https://www.lemonde.fr/m-styles/article/2026/12/06/emmanuelle-haim-cheffe-d-orchestre-le-vin-est-comme-la-musique_6818841_4497319.html",
             "Le Monde",
-            "Incarne la permanence du rap engagé en France."
+            "Dialogue entre art lyrique et art de vivre."
+          ],
+          [
+            "Création",
+            "Les secrets des Misérables",
+            "Immersion dans les coulisses de la célèbre comédie musicale jouée au Théâtre du Châtelet. La machinerie lourde de ce classique revisité.",
+            "https://www.lemonde.fr/culture/article/2026/12/06/la-face-cachee-des-miserables-la-comedie-musicale-jouee-au-theatre-du-chatelet-a-paris_6818879_3246.html",
+            "Le Monde",
+            "Succès durable du spectacle vivant à Paris."
           ]
         ],
         "culture": [
           [
-            "culture",
-            "Frédéric Vitoux célèbre les écrivains félins à l'Académie",
-            "L'académicien publie \"Les cinq chats de ma vie\" et analyse la liberté littéraire inspirée par ces animaux. Une réflexion sensible sur l'art de bifurquer dans l'écriture.",
-            "https://www.franceinfo.fr/replay-radio/l-invite-culture/frederic-vitoux-j-aime-les-ecrivains-chats-qui-peuvent-bifurquer-a-chaque-instant_8272838.html",
+            "Histoire",
+            "Hommage à Malik Oussekine",
+            "Paris commémore les quarante ans de la mort tragique de l'étudiant sous les coups de policiers. La mémoire de ce drame prend une dimension institutionnelle.",
+            "https://www.franceinfo.fr/culture/patrimoine/histoire/la-memoire-devient-aussi-officielle-un-hommage-a-malik-oussekine-tue-il-y-a-40-ans-sous-les-coups-de-policiers_8317119.html",
             "franceinfo",
-            "Explore le lien intime entre littérature et félinité."
+            "Devoir de mémoire et pacification mémorielle."
           ],
           [
-            "culture",
-            "Chanel et Dublin, Dior et Rome : la haute couture voyage",
-            "Les grandes maisons françaises exportent leurs savoir-faire artisanaux hors des frontières hexagonales. Ces défilés événementiels célèbrent l'excellence des métiers d'art.",
-            "https://www.franceinfo.fr/culture/mode/metiers-art/les-maisons-chanel-et-dior-mettent-en-lumiere-leurs-savoir-faire-artisanaux-a-travers-leurs-defiles-respectifs-a-rome-et-a-dublin_8313984.html",
+            "Polémique",
+            "Le faux marathon nord-coréen",
+            "La journaliste Anne-Isabelle Tollet est épinglée pour avoir inventé sa participation à une course à Pyongyang. Ses pairs dénoncent une imposture éditoriale.",
+            "https://www.franceinfo.fr/monde/coree-du-nord/ce-que-l-on-sait-des-accusations-contre-la-journaliste-anne-isabelle-tollet-soupconnee-d-avoir-invente-sa-participation-a-un-marathon-en-coree-du-nord_8316963.html",
             "franceinfo",
-            "Souligne le rayonnement international du luxe français."
+            "Crise de crédibilité dans le journalisme de reportage."
           ],
           [
-            "culture",
-            "Le bicentenaire de la photographie inspire les cadeaux de Noël",
-            "Une sélection d'ouvrages historiques retrace deux siècles d'images documentaires et artistiques. De quoi nourrir la curiosité des amateurs de patrimoine visuel.",
-            "https://www.franceinfo.fr/culture/arts-expos/photographie/bicentenaire-de-la-photographie-onze-ouvrages-d-images-historiques-documentaires-pour-vos-cadeaux-de-noel_8297355.html",
-            "franceinfo",
-            "Recommande les plus beaux livres patrimoniaux de fin d'année."
-          ],
-          [
-            "culture",
-            "Le débat s'enflamme autour des futurs vitraux de Notre-Dame",
-            "La polémique concernant l'intégration des œuvres de Claire Tabouret dans la cathédrale parisienne divise les historiens de l'art. Refuser la modernité serait un contresens historique.",
-            "https://www.lemonde.fr/idees/article/2026/12/06/vitraux-de-notre-dame-de-paris-reduire-la-culture-a-une-patrimonialisation-figee-est-un-contresens-terrible-fait-a-notre-histoire-culturelle_6818843_3232.html",
+            "Exposition",
+            "L'élite lettrée coréenne au Cernuschi",
+            "Le musée parisien expose des trésors historiques retraçant les mœurs de la Corée du XVIIe au XIXe siècle. Une plongée rare dans l'aristocratie lettrée.",
+            "https://www.lemonde.fr/culture/article/2026/12/06/au-musee-cernuschi-sur-les-traces-de-l-elite-lettree-coreenne-du-xvii-au-xix-siecle_6818793_3246.html",
             "Le Monde",
-            "Arbitre les tensions entre patrimoine figé et création contemporaine."
+            "Rayonnement de l'histoire asiatique dans les musées parisiens."
           ],
           [
-            "culture",
-            "Cédric Klapisch plonge dans l'univers de Monet sur France Inter",
-            "La biographie sonore \"Un hiver avec Monet\" invite les auditeurs à s'immerger dans la vie et l'époque du maître impressionniste. Une réalisation artistique intime et didactique.",
-            "https://www.lemonde.fr/culture/article/2026/12/06/un-hiver-avec-monet-sur-france-inter-cedric-klapisch-invite-a-entrer-dans-les-tableaux-et-dans-une-epoque_6818839_3246.html",
+            "Société",
+            "La conquête mondiale du hip-hop",
+            "Le magazine culturel décrypte l'ascension fulgurante du genre musical devenu dominant à l'échelle planétaire. Ses codes irriguent désormais toutes les industries.",
+            "https://www.franceinfo.fr/culture/musique/rap/mission-info-comment-le-hip-hop-a-t-il-conquis-le-monde_8312694.html",
+            "franceinfo",
+            "Hégémonie culturelle des musiques urbaines."
+          ],
+          [
+            "Musique",
+            "Camille Lellouche et ses racines",
+            "La chanteuse revient sur son parcours personnel dans son dernier titre marquant. Une expression brute de ses tourments passés.",
+            "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/camille-lellouche-raconte-ses-racines-musicales_8272817.html",
+            "franceinfo",
+            "Succès des formats confessionnels en chanson."
+          ],
+          [
+            "Théâtre",
+            "L'envers des Misérables",
+            "Le Théâtre du Châtelet lève le voile sur la logistique monumentale de sa comédie musicale. Un succès public qui demande une rigueur absolue.",
+            "https://www.lemonde.fr/culture/article/2026/12/06/la-face-cachee-des-miserables-la-comedie-musicale-jouee-au-theatre-du-chatelet-a-paris_6818779_3246.html",
             "Le Monde",
-            "Illustre la vitalité des fictions sonores radiophoniques."
+            "Vitalité du spectacle musical français."
           ]
         ],
         "sport": [
           [
-            "sport",
-            "Explosion offensive dans le derby breton entre Rennes et Brest",
-            "Les attaquants Estéban Lepaul et Ludovic Ajorque ont martyrisé les arrière-gardes lors d'un match spectaculaire achevé sur le score de 4-3. Rennes renoue enfin avec la victoire.",
-            "https://www.lequipe.fr/Football/Article/Les-notes-de-rennes-brest-lepaul-et-ajorque-ont-fait-des-ravages/1748941",
+            "Football",
+            "La Juventus se relance en Serie A",
+            "Le club turinois domine nettement l'Udinese et renoue enfin avec le succès en championnat. Une bouffée d'oxygène au classement.",
+            "https://www.lequipe.fr/Football/Actualites/La-juventus-turin-renoue-avec-la-victoire-en-serie-a-apres-sa-balade-face-a-udinese/1748946",
             "L'Équipe",
-            "Résumé d'un derby breton particulièrement prolifique en buts."
+            "Rebond tactique attendu pour les Bianconeri."
           ],
           [
-            "sport",
-            "Bruno Genesio reconduit son onze type pour OM-Nice",
-            "L'entraîneur marseillais fait confiance au groupe victorieux à Auxerre pour aborder ce choc de Ligue 1. La continuité tactique est de mise sur la Canebière.",
-            "https://www.lequipe.fr/Football/Actualites/Les-compositions-d-om-nice-bruno-genesio-ne-change-rien-apres-la-victoire-de-marseille-a-auxerre/1748934",
-            "L'Équipe",
-            "Donne les clés tactiques du choc de haut de tableau."
-          ],
-          [
-            "sport",
-            "Sébastien Tambouret vers une prolongation sur le banc de Rennes",
-            "L'entraîneur intérimaire tire profit du succès arraché face à Brest pour s'installer durablement. La direction étudie son maintien pour la suite de la saison.",
-            "https://www.lequipe.fr/Football/Actualites/L-entraineur-interimaire-de-rennes-sebastien-tambouret-pourrait-etre-maintenu-en-poste/1748932",
-            "L'Équipe",
-            "Précise l'avenir du staff technique rennais."
-          ],
-          [
-            "sport",
-            "L'Estac Troyes garde le moral malgré la défaite contre l'OL",
-            "Malgré un revers concédé face aux Lyonnais, les Troyens retiennent une seconde période conquérante. L'apprentissage se poursuit pour le club maginot.",
+            "Football",
+            "Troyes cède mais y croit face à l'OL",
+            "L'Estac s'incline de justesse face à Lyon malgré une fin de match conquérante. Les motifs d'espoir se multiplient pour le maintien.",
             "https://www.lequipe.fr/Football/Actualites/-on-franchit-les-etapes-une-par-une-battu-par-l-ol-troyes-trouve-des-motifs-d-espoir/1748922",
             "L'Équipe",
-            "Met en avant la résilience d'une équipe en construction."
+            "Dynamique positive malgré la défaite."
           ],
           [
-            "sport",
-            "L'équipe de France de football fixée pour l'Euro 2028",
-            "Les Bleus de Zinédine Zidane devront écarter la Pologne ou l'Irlande lors des barrages de mars prochain. Le chemin vers la qualification continentale se précise.",
-            "https://www.franceinfo.fr/sports/foot/equipe-de-france/la-pologne-ou-l-irlande-en-qualifications-a-l-euro-2028-pour-l-equipe-de-france_8317401",
+            "Football",
+            "Le mur Dominik Greif sauve l'OL",
+            "Le gardien lyonnais s'impose comme l'homme du match en fin de rencontre pour préserver la victoire. Une prestation majuscule saluée par la critique.",
+            "https://www.lequipe.fr/Football/Article/Les-notes-de-troyes-ol-nkada-invisible-greif-imperial/1748910",
+            "L'Équipe",
+            "Performance individuelle déterminante pour les Gones."
+          ],
+          [
+            "Football",
+            "Crise profonde au RC Lens",
+            "Le club artésien s'enfonce dans une crise sportive majeure sur fond de désolidarisation du groupe. Les supporters manifestent ouvertement leur colère.",
+            "https://www.lequipe.fr/Football/Article/Un-groupe-desolidarise-un-schema-de-jeu-inadapte-des-supporters-faches-lens-une-crise-qui-ne-s-arrete-plus-et-une-foule-de-questions/1748905",
+            "L'Équipe",
+            "Urgence absolue de remobilisation en interne."
+          ],
+          [
+            "Football",
+            "Philippe Diallo attaque la FIFA",
+            "Le président de la FFF lance sa campagne pour la présidence de l'instance suprême devant l'UEFA. Il fustige frontalement la gouvernance actuelle.",
+            "https://www.franceinfo.fr/sports/foot/la-confiance-a-ete-brisee-philippe-diallo-lance-sa-campagne-pour-la-presidence-de-la-fifa-devant-les-pays-membres-de-l-uefa_8317269.html",
             "franceinfo",
-            "Dessine le calendrier de qualification des Bleus."
+            "Bataille politique pour la tête du football mondial."
+          ],
+          [
+            "Football",
+            "Le football et l'intime",
+            "L'Équipe explore la question complexe des relations sentimentales dans le milieu du football professionnel. Une plongée dans les tabous du sport de haut niveau.",
+            "https://www.lequipe.fr/explore/video/foot-documentaire-foot-et-sexe-l-amour-impossible/20244705",
+            "L'Équipe",
+            "Étude sociologique sur les athlètes de haut niveau."
+          ]
+        ],
+        "economie": [
+          [
+            "Consommation",
+            "La truite menace le saumon",
+            "Moins chère de 20 pour cent, la truite s'impose massivement sur les tables de fêtes des Français. Une alternative économique qui séduit les ménages.",
+            "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-la-truite-n-est-plus-tres-loin-du-saumon-et-gagne-du-terrain-sur-les-tables-de-fetes-des-francais_8149700.html",
+            "franceinfo",
+            "Arbitrage budgétaire strict pour les fêtes de fin d'année."
+          ],
+          [
+            "Grève",
+            "Blocage persistant dans les ports",
+            "La grève des remorqueurs est reconduite dans les ports français, maintenant plusieurs navires commerciaux à l'arrêt. Les marins protestent contre de nouvelles directives européennes.",
+            "https://www.franceinfo.fr/economie/greve/la-greve-des-remorqueurs-est-reconduite-dans-les-ports-francais-des-navires-commerciaux-toujours-bloques_8316426.html",
+            "franceinfo",
+            "Risques de tensions logistiques à l'approche de Noël."
+          ],
+          [
+            "Philatélie",
+            "Le marché mondial du timbre en Suisse",
+            "David Feldman organise une grande vente aux enchères près de Genève avec des pièces rares françaises et autrichiennes. Le marché de collection résiste à la crise.",
+            "https://www.lemonde.fr/mondephilatelique/article/2026/12/06/marche-du-timbre-l-autriche-la-guyane-britannique-et-la-france-en-vedette-en-suisse_6818860_5470897.html",
+            "Le Monde",
+            "Santé financière des marchés de niche et de collection."
+          ],
+          [
+            "Justice",
+            "Vincent Bolloré renvoyé en correctionnelle",
+            "L'industriel français est renvoyé devant le tribunal pour corruption d'agent public étranger au Togo. La justice soupçonne des avantages indus sur des concessions portuaires.",
+            "https://www.lemonde.fr/societe/article/2026/12/06/pourquoi-vincent-bollore-est-renvoye-devant-le-tribunal-pour-corruption-d-agent-public-etranger-au-togo_6818834_3224.html",
+            "Le Monde",
+            "Affaire judiciaire majeure impliquant un grand patron français."
+          ],
+          [
+            "Géopolitique",
+            "Guerre invisible USA-Chine",
+            "L'affaire Nvidia met en lumière l'intensification de l'espionnage industriel entre Washington et Pékin. Les services secrets se positionnent sur les technologies critiques.",
+            "https://www.lemonde.fr/international/article/2026/12/06/derriere-l-affaire-nvidia-la-bataille-de-l-espionnage-s-accentue-entre-les-etats-unis-et-la-china_6818827_3210.html",
+            "Le Monde",
+            "Affrontement technologique et sécuritaire mondial."
+          ],
+          [
+            "Fiscalité",
+            "Débat sur la fortune des milliardaires",
+            "Des économistes appellent à réformer les règles systémiques plutôt qu'à pourchasser les seuls oligarques. La création des fortunes colossales est pointée du doigt.",
+            "https://www.lemonde.fr/idees/article/2026/12/06/plutot-que-de-pourchasser-les-oligarques-nous-devons-nous-demander-comment-ces-fortunes-colossales-se-constituent_6818814_3232.html",
+            "Le Monde",
+            "Débat structurel sur la répartition des richesses."
+          ]
+        ],
+        "france": [
+          [
+            "Solidarité",
+            "Distribution gratuite d'arbres de Noël",
+            "Le parc de la Narbonnaise offre des sapins aux habitants de l'Aude pour soulager leur budget. Une initiative saluée par les foyers modestes.",
+            "https://www.franceinfo.fr/france/occitanie/aude/ca-evite-d-en-acheter-et-ca-les-arrange-des-arbres-de-noel-distribues-gratuitement-dans-l-aude_8317128.html",
+            "franceinfo",
+            "Solidarité locale face à la cherté de la vie."
+          ],
+          [
+            "Santé",
+            "Alerte diphtérie à Lille",
+            "Trois cas de diphtérie ont été diagnostiqués au sein d'une même famille lilloise. Les autorités sanitaires surveillent la situation de près pour éviter toute propagation.",
+            "https://www.franceinfo.fr/sante/faut-il-s-inquieter-des-trois-cas-de-diphterie-detectes-dans-le-nord_8317101.html",
+            "franceinfo",
+            "Vigilance sanitaire sur des pathologies oubliées."
+          ],
+          [
+            "Société",
+            "Le verlan ringardisé",
+            "L'usage du verlan par les jeunes générations évolue et interroge son statut linguistique. Les plus jeunes le considèrent désormais comme un marqueur générationnel vieilli.",
+            "https://www.franceinfo.fr/culture/le-verlan-est-il-devenu-un-langage-de-boomer_8315046.html",
+            "franceinfo",
+            "Évolution rapide des codes langagiers urbains."
+          ],
+          [
+            "Politique",
+            "La France insoumise cible les repas de famille",
+            "Les jeunes insoumis comptent profiter des fêtes de Noël pour convaincre leurs proches de voter Jean-Luc Mélenchon. Une campagne de terrain ciblée et militante.",
+            "https://www.franceinfo.fr/elections/temoignages-un-grand-moment-de-mobilisation-les-jeunes-insoumis-determines-a-profiter-de-noel-pour-tenter-de-convaincre-leur-famille-de-voter-melenchon_8316552.html",
+            "franceinfo",
+            "Stratégie de conviction politique intime."
+          ],
+          [
+            "Faits divers",
+            "Blanchiment d'argent dans les laveries",
+            "La police découvre que des laveries automatiques de la métropole lilloise servent à blanchir l'argent de la drogue. Un réseau structuré a été démantelé.",
+            "https://www.franceinfo.fr/societe/drogue/drogues-quand-les-laveries-de-la-metropole-lilloise-blanchissent-l-argent-des-dealers_8316531.html",
+            "franceinfo",
+            "Mutation des méthodes de blanchiment des narco-trafiquants."
+          ],
+          [
+            "Politique",
+            "Glucksmann propose la proportionnelle",
+            "Raphaël Glucksmann pose ses conditions pour une dissolution de l'Assemblée nationale en cas de victoire à l'élection présidentielle. Il souhaite instaurer la proportionnelle intégrale.",
+            "https://www.lemonde.fr/politique/video/2026/12/06/video-presidentielle-2027-raphael-glucksmann-veut-instaurer-la-proportionnelle-avant-de-dissoudre-l-assemblee-nationale_6818850_823448.html",
+            "Le Monde",
+            "Premières propositions institutionnelles de campagne."
+          ]
+        ],
+        "monde": [
+          [
+            "Justice",
+            "Procès d'Abby Choi à Hongkong",
+            "Le meurtre de l'influenceuse connaît son dénouement judiciaire après cinquante-deux jours d'audience. L'affaire continue de fasciner et d'horrifier la population locale.",
+            "https://www.lemonde.fr/international/article/2026/12/06/a-hongkong-le-proces-du-meurtre-de-l-influenceuse-abby-choi-tin-fung-fascine-et-horrifie-la-population_6818847_3210.html",
+            "Le Monde",
+            "Impact psychologique d'un fait divers hors norme."
+          ],
+          [
+            "Disparition",
+            "Mort de Frania Eisenbach Haverland",
+            "L'une des dernières rescapées de la Shoah s'éteint à l'âge de 100 ans après une vie dédiée à la transmission mémorielle. Un hommage unanime lui est rendu.",
+            "https://www.lemonde.fr/disparitions/article/2026/12/06/frania-eisenbach-haverland-l-une-des-dernieres-rescapees-de-la-shoah-est-morte-a-l-age-de-100-ans_6818846_3382.html",
+            "Le Monde",
+            "Perte d'une voix historique majeure du XXe siècle."
+          ],
+          [
+            "Israël",
+            "Gadi Eisenkot défie Nétanyahou",
+            "Le rival centriste annonce être en mesure de coaliser une majorité pour remplacer l'actuel Premier ministre. La vie politique israélienne retient son souffle.",
+            "https://www.franceinfo.fr/monde/israel/en-israel-gadi-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement-pour-remplacer-benyamin-netanyahou_8317470.html",
+            "franceinfo",
+            "Instabilité chronique au sommet de l'État hébreu."
+          ],
+          [
+            "Météo",
+            "Tornades meurtrières aux États-Unis",
+            "Plusieurs villes de l'Oklahoma et de la Louisiane sont balayées par des intempéries d'une violence extrême. Les autorités locales déploient les secours en urgence.",
+            "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tornades/c-est-une-situation-tres-serieuse-plusieurs-villes-des-etats-unis-balayees-par-de-violentes-tornades_8317458.html",
+            "franceinfo",
+            "Répétition d'événements climatiques extrêmes."
+          ],
+          [
+            "Ukraine",
+            "Le front stabilisé selon l'armée",
+            "L'offensive russe dans l'est ralentit nettement, incitant Kyiv à refuser toute concession territoriale immédiate. Le commandement militaire confirme la résistance des positions.",
+            "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-le-front-stabilise-pas-de-raisons-de-faire-de-concessions-a-la-russie-selon-le-chef-de-l-armee_8317440.html",
+            "franceinfo",
+            "Impasse militaire et refus des compromis territoriaux."
+          ],
+          [
+            "Arabie saoudite",
+            "Attaque de drone à Riyad",
+            "La tour Al-Faisaliah est endommagée par une frappe revendiquée par les rebelles houthis du Yémen. La capitale saoudite subit une nouvelle attaque ciblée.",
+            "https://www.franceinfo.fr/monde/moyen-orient/en-arabie-saoudite-l-emblematique-tour-al-faisaliah-de-riyad-endommagee-par-une-attaque-de-drone-houthie_8317431.html",
+            "franceinfo",
+            "Extension des risques sécuritaires dans le Golfe."
           ]
         ],
         "retro": [
@@ -2330,7 +2370,7 @@
           ]
         ]
       },
-      "footer": "Généré automatiquement le 06/12/2026 à 19:29 UTC."
+      "footer": "Généré automatiquement le 06/12/2026 à 19:50 UTC."
     },
     {
       "id": "2026-12-06-hebdo",
@@ -2367,8 +2407,8 @@
           "INC Ransom affirme avoir volé 650 Go à Nvidia, dont des documents sur Vera Rubin"
         ],
         [
-          "monde",
-          "Gadi Eisenkot renverse l'ordre politique en Israël en formant un nouveau gouvernement"
+          "ia",
+          "Cloudflare et Solana basculent en urgence vers le post-quantique face aux menaces."
         ]
       ],
       "summary": {
@@ -2403,12 +2443,12 @@
             ""
           ],
           [
-            "📅 2026-12-06 • monde",
-            "En Ukraine, le front \"stabilisé\", pas de raisons de faire de \"concessions\" à la Russie",
-            "L'offensive russe dans l'est de l'Ukraine connaît un net ralentissement tactique. Le commandement militaire exclut toute concession territoriale immédiate.",
-            "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/en-ukraine-le-front-stabilise-pas-de-raisons-de-faire-de-concessions-a-la-russie-selon-le-chef-de-l-armee_8317440.html",
-            "franceinfo",
-            "Définit la ligne diplomatique et militaire ukrainienne face à Moscou."
+            "📅 2026-12-06 • Justice",
+            "Procès d'Abby Choi à Hongkong",
+            "Le meurtre de l'influenceuse connaît son dénouement judiciaire après cinquante-deux jours d'audience. L'affaire continue de fasciner et d'horrifier la population locale.",
+            "https://www.lemonde.fr/international/article/2026/12/06/a-hongkong-le-proces-du-meurtre-de-l-influenceuse-abby-choi-tin-fung-fascine-et-horrifie-la-population_6818847_3210.html",
+            "Le Monde",
+            "Impact psychologique d'un fait divers hors norme."
           ]
         ],
         "france": [
@@ -2429,12 +2469,12 @@
             ""
           ],
           [
-            "📅 2026-12-06 • france",
-            "Le verlan s'impose comme un marqueur générationnel",
-            "Les usages linguistiques des jeunes générations interrogent la transmission des codes verbaux. Ce lexique historique est aujourd'hui perçu comme désuet par les adolescents.",
-            "https://www.franceinfo.fr/culture/le-verlan-est-il-devenu-un-langage-de-boomer_8315046.html",
+            "📅 2026-12-06 • Solidarité",
+            "Distribution gratuite d'arbres de Noël",
+            "Le parc de la Narbonnaise offre des sapins aux habitants de l'Aude pour soulager leur budget. Une initiative saluée par les foyers modestes.",
+            "https://www.franceinfo.fr/france/occitanie/aude/ca-evite-d-en-acheter-et-ca-les-arrange-des-arbres-de-noel-distribues-gratuitement-dans-l-aude_8317128.html",
             "franceinfo",
-            "Témoigne de l'évolution rapide de l'argot urbain français."
+            "Solidarité locale face à la cherté de la vie."
           ]
         ],
         "economie": [
@@ -2455,12 +2495,12 @@
             ""
           ],
           [
-            "📅 2026-12-06 • economie",
-            "🔥 Sujet majeur • La cryptographie face à la menace des algorithmes quantiques",
-            "Les experts alertent sur la vulnérabilité future des protocoles de chiffrement face aux progrès de l'IA. La sécurité des transactions financières mondiales est directement en jeu.",
-            "https://www.franceinfo.fr/replay-radio/nouveau-monde/la-cryptographie-sur-un-fil-est-elle-menacee-par-l-ia_8272829.html",
+            "📅 2026-12-06 • Consommation",
+            "La truite menace le saumon",
+            "Moins chère de 20 pour cent, la truite s'impose massivement sur les tables de fêtes des Français. Une alternative économique qui séduit les ménages.",
+            "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-la-truite-n-est-plus-tres-loin-du-saumon-et-gagne-du-terrain-sur-les-tables-de-fetes-des-francais_8149700.html",
             "franceinfo",
-            "Anticipe la prochaine crise systémique de la cybersécurité bancaire."
+            "Arbitrage budgétaire strict pour les fêtes de fin d'année."
           ]
         ],
         "tech": [
@@ -2488,12 +2528,12 @@
             ""
           ],
           [
-            "📅 2026-12-06 • tech",
-            "Google Chrome s'apprête à abandonner des certificats HTTPS obsolètes",
-            "Le géant du web renforce ses exigences cryptographiques pour contrer les attaques sophistiquées. Cette mise à jour pourrait impacter l'accès à certains sites anciens.",
-            "https://www.numerama.com/cyberguerre/2392331-des-cryptographes-devinent-ce-que-lia-aurait-casse-google-chrome-va-lacher-une-partie-des-certificats-https-et-une-faille-prend-le-controle-de-linux-sans-un-clic-on-vous-raconte-la-semaine-cyberg.html",
+            "📅 2026-12-06 • Jeux",
+            "Xenoblade Chronicles sur Switch 2",
+            "Nintendo prépare l'arrivée de sa trilogie phare sur sa nouvelle console. Une stratégie forte pour occuper le terrain face à la concurrence.",
+            "https://www.numerama.com/pop-culture/2388239-pourquoi-vous-devez-jouer-a-la-trilogie-xenoblade-chronicles-sur-nintendo-switch-2.html",
             "Numerama",
-            "Redéfinit les standards de sécurité de la navigation web."
+            "Catalogue de lancement crucial pour le constructeur."
           ]
         ],
         "ia": [
@@ -2514,12 +2554,12 @@
             ""
           ],
           [
-            "📅 2026-12-06 • ia",
-            "OpenAI fixe une limite mathématique au calcul des réseaux de neurones",
-            "L'entreprise affirme que l'exposant de la multiplication de matrices atteint exactement 9. Une découverte théorique qui pourrait optimiser la vitesse d'entraînement des modèles.",
-            "https://www.actuia.com/actualite/openai-revendique-une-limite-de-vitesse-pour-le-calcul-qui-fait-tourner-lia/",
-            "ActuIA",
-            "Repousse les barrières théoriques de l'optimisation matérielle."
+            "📅 2026-12-06 • 🔥 Sujet majeur • IA",
+            "Assistants d'IA et comptes bancaires",
+            "Les assistants dotés d'intelligence artificielle gèrent désormais les finances personnelles mais posent la question cruciale de la fiabilité des données. Les experts exigent des garde-fous stricts.",
+            "https://www.numerama.com/tech/2388561-with-ai-your-money-will-start-to-talk-who-will-guarantee-the-accuracy-of-its-data.html",
+            "Numerama",
+            "La gestion automatisée de l'argent par l'IA redéfinit la relation bancaire."
           ]
         ],
         "sciences": [
@@ -2547,12 +2587,12 @@
             ""
           ],
           [
-            "📅 2026-12-06 • sciences",
-            "Théau Peronnin combat les erreurs des ordinateurs quantiques",
-            "À la tête d'Alice & Bob, ce jeune physicien développe une architecture supraconductrice pour fiabiliser le calcul quantique. Le défi de la correction d'erreurs reste le Graal de la discipline.",
-            "https://www.futura-sciences.com/sciences/actualites/ordinateur-quantique-theau-peronnin-physicien-veut-dompter-erreurs-ordinateur-quantique-138338/#xtor=RSS-8",
+            "📅 2026-12-06 • Santé",
+            "Victoire contre le cholestérol",
+            "Un double traitement novateur fait reculer la plaque d'athérosclérose chez 9 patients sur 10 en 18 mois. Cette avancée clinique bouleverse la prise en charge cardiovasculaire.",
+            "https://www.futura-sciences.com/sante/actualites/cholesterol-cholesterol-ce-double-traitement-plaque-arteres-recule-chez-9-patients-10-18-mois-k8p9-139900/",
             "Futura Sciences",
-            "Trace la voie vers la suprématie quantique industrielle."
+            "Révolution thérapeutique pour les maladies coronariennes."
           ]
         ],
         "jv": [
@@ -2573,12 +2613,12 @@
             ""
           ],
           [
-            "📅 2026-12-06 • jv",
-            "L'ombre de Red Dead Redemption 2 plane sur le lancement de GTA 6",
-            "Le nouveau titre de Rockstar arrive sur les consoles avec l'ambition d'effacer la frustration historique de son aîné aux Game Awards. La barre est placée au plus haut niveau.",
-            "https://www.jeuxvideo.com/news/2117677/un-avertissement-pour-gta-6-quand-red-dead-redemption-2-echoua-a-etre-game-of-the-year.htm",
+            "📅 2026-12-06 • GTA VI",
+            "Où trouver la Zombie Robber Torride",
+            "Les joueurs traquent la moto unique cachée dans le monde ouvert de GTA 6. Rockstar maintient sa tradition de secrets bien gardés.",
+            "https://www.jeuxvideo.com/news/2118959/zombie-robber-torride-gta-6-ou-trouver-cette-moto-unique.htm",
             "Jeuxvideo.com",
-            "Analyse les attentes colossales autour de la sortie de GTA VI."
+            "Engouement persistant autour des moindres détails du titre."
           ]
         ],
         "musique": [
@@ -2599,12 +2639,12 @@
             ""
           ],
           [
-            "📅 2026-12-06 • musique",
-            "L'odyssée planétaire du hip-hop décryptée sur France Info",
-            "Le magazine \"Mission info\" retrace la conquête culturelle menée par le mouvement rap à travers le monde. Une analyse sociologique de la domination musicale globale.",
-            "https://www.franceinfo.fr/culture/musique/rap/mission-info-comment-le-hip-hop-a-t-il-conquis-le-monde_8312694.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "📅 2026-12-06 • Adieux",
+            "Michel Polnareff quitte la scène",
+            "Après soixante ans de carrière, l'artiste iconique annonce sa dernière tournée officielle. Un ultime tour de piste pour ses fidèles admirateurs.",
+            "https://www.franceinfo.fr/culture/musique/michel-polnareff/apres-60-ans-de-carriere-michel-polnareff-annonce-sa-derniere-tournee-et-prepare-ses-adieux-a-la-scene_8316573.html",
             "franceinfo",
-            "Retrace l'histoire politique et populaire du rap."
+            "Fin de parcours pour un pilier de la chanson française."
           ]
         ],
         "sport": [
@@ -2625,12 +2665,12 @@
             ""
           ],
           [
-            "📅 2026-12-06 • sport",
-            "Explosion offensive dans le derby breton entre Rennes et Brest",
-            "Les attaquants Estéban Lepaul et Ludovic Ajorque ont martyrisé les arrière-gardes lors d'un match spectaculaire achevé sur le score de 4-3. Rennes renoue enfin avec la victoire.",
-            "https://www.lequipe.fr/Football/Article/Les-notes-de-rennes-brest-lepaul-et-ajorque-ont-fait-des-ravages/1748941",
+            "📅 2026-12-06 • Football",
+            "La Juventus se relance en Serie A",
+            "Le club turinois domine nettement l'Udinese et renoue enfin avec le succès en championnat. Une bouffée d'oxygène au classement.",
+            "https://www.lequipe.fr/Football/Actualites/La-juventus-turin-renoue-avec-la-victoire-en-serie-a-apres-sa-balade-face-a-udinese/1748946",
             "L'Équipe",
-            "Résumé d'un derby breton particulièrement prolifique en buts."
+            "Rebond tactique attendu pour les Bianconeri."
           ]
         ],
         "culture": [
@@ -2658,12 +2698,12 @@
             ""
           ],
           [
-            "📅 2026-12-06 • culture",
-            "Frédéric Vitoux célèbre les écrivains félins à l'Académie",
-            "L'académicien publie \"Les cinq chats de ma vie\" et analyse la liberté littéraire inspirée par ces animaux. Une réflexion sensible sur l'art de bifurquer dans l'écriture.",
-            "https://www.franceinfo.fr/replay-radio/l-invite-culture/frederic-vitoux-j-aime-les-ecrivains-chats-qui-peuvent-bifurquer-a-chaque-instant_8272838.html",
+            "📅 2026-12-06 • Histoire",
+            "Hommage à Malik Oussekine",
+            "Paris commémore les quarante ans de la mort tragique de l'étudiant sous les coups de policiers. La mémoire de ce drame prend une dimension institutionnelle.",
+            "https://www.franceinfo.fr/culture/patrimoine/histoire/la-memoire-devient-aussi-officielle-un-hommage-a-malik-oussekine-tue-il-y-a-40-ans-sous-les-coups-de-policiers_8317119.html",
             "franceinfo",
-            "Explore le lien intime entre littérature et félinité."
+            "Devoir de mémoire et pacification mémorielle."
           ]
         ],
         "retro": [
