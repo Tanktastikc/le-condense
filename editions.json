@@ -1810,6 +1810,930 @@
         ]
       },
       "footer": "Généré automatiquement le 05/12/2026 à 13:38 UTC."
+    },
+    {
+      "id": "2026-12-06",
+      "date": "Édition du 06/12/2026",
+      "figures": [
+        {
+          "l": "Rubriques",
+          "v": "11",
+          "c": "intl"
+        },
+        {
+          "l": "Articles",
+          "v": "61",
+          "c": "fin"
+        },
+        {
+          "l": "Mode",
+          "v": "Flux RSS",
+          "c": "tech"
+        }
+      ],
+      "top": [
+        [
+          "ia",
+          "INC Ransom affirme avoir volé 650 Go à Nvidia, dont des documents sur Vera Rubin"
+        ],
+        [
+          "tech",
+          "Comment précommander la peluche du louveteau d’Intermarché : prix, conditions et date de livraison"
+        ],
+        [
+          "sciences",
+          "Un détectoriste aperçoit du métal qui sort tout droit du sol d'une forêt près de Gdańsk. C'était une épée de bronze vieille de 2 700 ans"
+        ]
+      ],
+      "summary": {
+        "ia": "6 actualités sélectionnées.",
+        "tech": "6 actualités sélectionnées.",
+        "sciences": "6 actualités sélectionnées.",
+        "jv": "6 actualités sélectionnées.",
+        "musique": "6 actualités sélectionnées.",
+        "culture": "6 actualités sélectionnées.",
+        "sport": "6 actualités sélectionnées.",
+        "economie": "6 actualités sélectionnées.",
+        "france": "6 actualités sélectionnées.",
+        "monde": "6 actualités sélectionnées.",
+        "retro": "Éphéméride historique."
+      },
+      "items": {
+        "ia": [
+          [
+            "Intelligence Artificielle",
+            "INC Ransom affirme avoir volé 650 Go à Nvidia, dont des documents sur Vera Rubin",
+            "INC Ransom revendique 650 Go de données Nvidia (3 décembre 2026), après The Gentlemen (18 novembre). Nvidia n'a rien confirmé, aucun fichier n'est authentifié, et la liste d'INC ressemble à celle d'un fournisseur.",
+            "https://www.actuia.com/actualite/inc-ransom-affirme-avoir-vole-650-go-a-nvidia-dont-des-documents-sur-vera-rubin/",
+            "ActuIA",
+            ""
+          ],
+          [
+            "Intelligence Artificielle",
+            "Les industriels européens sont invités à financer la conception de leurs propres puces d'IA",
+            "Huit groupes européens ont annoncé à l'Élysée des projets communs dans les puces, le calcul et l'IA industrielle, sans montant de financement. L'Élysée en attend jusqu'à 150 milliards d'euros de PIB supplémentaire par an. Le rapport Snabe, endossé par le somme",
+            "https://www.actuia.com/actualite/les-industriels-europeens-sont-invites-a-financer-la-conception-de-leurs-propres-puces-dia/",
+            "ActuIA",
+            ""
+          ],
+          [
+            "Intelligence Artificielle",
+            "Le frein voulu par Anthropic et OpenAI touche déjà leurs clients",
+            "Claude Fable 5.2, qu'Anthropic vend à tous depuis le 9 novembre, a été limité dès l'entraînement dans certains domaines du développement d'IA. Ses requêtes bloquées en cybersécurité et en biologie sont confiées à des modèles plus anciens, et Mythos 5.2, le mêm",
+            "https://www.actuia.com/actualite/le-frein-voulu-par-anthropic-et-openai-touche-deja-leurs-clients/",
+            "ActuIA",
+            ""
+          ],
+          [
+            "Intelligence Artificielle",
+            "SAP ne dit pas si du code a été modifié sur son GitHub ni s'il a atteint ses clients",
+            "Le 26 novembre, Der Spiegel a révélé que des attaquants avaient utilisé des jetons d'authentification volés à des salariés de SAP pour copier et modifier du code source sur GitHub, peut-être avec l'aide d'agents d'IA. L'incident porte en interne le nom de Proj",
+            "https://www.actuia.com/actualite/sap-ne-dit-pas-si-du-code-a-ete-modifie-sur-son-github-ni-sil-a-atteint-ses-clients/",
+            "ActuIA",
+            ""
+          ],
+          [
+            "Intelligence Artificielle",
+            "SAP préparerait au moins 10 000 suppressions de postes en priorité dans le développement et la vente",
+            "D'après Bloomberg, SAP prépare la suppression d'au moins 10 000 postes, au moins 9 % de ses effectifs, en priorité dans le développement de produits, l'ingénierie et la vente. Le groupe dit n'avoir pris aucune décision sur d'autres mesures. En octobre, il fais",
+            "https://www.actuia.com/actualite/sap-preparerait-au-moins-10-000-suppressions-de-postes-en-priorite-dans-le-developpement-et-la-vente/",
+            "ActuIA",
+            ""
+          ],
+          [
+            "Intelligence Artificielle",
+            "L'IA moins chère peut-elle appauvrir tout le monde ?",
+            "L'IA ne fait pas que déplacer la richesse : elle peut en supprimer, quand elle produit ce que personne ne lit, efface un signal comme la lettre de motivation sur Freelancer.com, se vend sous son coût dans les forfaits ou pousse chacun à reconstruire son outil ",
+            "https://www.actuia.com/actualite/si-lia-produit-moins-cher-comment-peut-elle-detruire-de-la-valeur/",
+            "ActuIA",
+            ""
+          ]
+        ],
+        "tech": [
+          [
+            "Tech",
+            "Comment précommander la peluche du louveteau d’Intermarché : prix, conditions et date de livraison",
+            "Intermarché a ouvert ce samedi 5 décembre 2026 les précommandes de la peluche du louveteau, le nouveau personnage de sa publicité de Noël Le Mal-Aimé 2, à 19,90 €. Pour la peluche du grand loup, par contre, on ne peut que se préinscrire pour l'acheter.",
+            "https://www.numerama.com/pop-culture/2393095-comment-precommander-la-peluche-du-louveteau-dintermarche-prix-conditions-et-date-de-livraison.html",
+            "Numerama",
+            ""
+          ],
+          [
+            "Tech",
+            "Loup mal-aimé d’Intermarché : comment s’inscrire pour acheter la peluche officielle ?",
+            "Intermarché a enfin officialisé le retour de son loup « mal-aimé ». Une nouvelle publicité a été dévoilée ce samedi 5 décembre 2026. Quant à la peluche officielle du loup en taille standard, elle s'est laissée désirer. Retirée des rayons à cause d'une pièce dé",
+            "https://www.numerama.com/pop-culture/2384901-loup-mal-aime-dintermarche-comment-sinscrire-pour-acheter-la-peluche-officielle.html",
+            "Numerama",
+            ""
+          ],
+          [
+            "Tech",
+            "Le loup d’Intermarché fait son grand retour : où écouter la chanson de la nouvelle publicité ?",
+            "Intermarché a dévoilé ce samedi 5 décembre 2026 la suite de sa publicité de Noël avec le loup « mal-aimé ». Cette fois, c'est la chanson Toi et moi contre le monde entier de Claude François qui accompagne le court-métrage animé. Vous pouvez l'écouter sur les d",
+            "https://www.numerama.com/pop-culture/2393043-le-loup-intermarche-fait-son-grand-retour-ou-ecouter-la-chanson-de-la-nouvelle-publicite.html",
+            "Numerama",
+            ""
+          ],
+          [
+            "Tech",
+            "Vous avez raté la publicité Intermarché du loup pour Noël 2026 ? Voici comment et où la revoir",
+            "Intermarché a finalement dévoilé la suite de sa publicité de Noël avec le loup « mal-aimé », ce samedi 5 décembre 2026. Vous avez loupé la diffusion du spot publicitaire en exclusivité sur France 2 à 19h50 ? Vous pouvez encore la voir, voici où et quand.",
+            "https://www.numerama.com/politique/2392993-vous-avez-rate-la-publicite-intermarche-du-loup-pour-noel-2026-voici-comment-et-ou-la-revoir.html",
+            "Numerama",
+            ""
+          ],
+          [
+            "Tech",
+            "Peluche du loup mal-aimé, codes de triches de GTA 6, le recap Pop Culture de la semaine",
+            "De la peluche du loup mal-aimé d’Intermarché aux derniers secrets de&#160;GTA 6, l’actualité de la semaine a encore réservé son lot de surprises. Alors que l’enseigne française relance les précommandes officielles de sa mascotte dès ce 5 décembre, sans livrais",
+            "https://www.numerama.com/pop-culture/2392651-peluche-du-loup-mal-aime-codes-de-triches-de-gta-6-le-recap-pop-culture-de-la-semaine.html",
+            "Numerama",
+            ""
+          ],
+          [
+            "Tech",
+            "10 mangas à offrir pour Noël à quelqu’un qui n’en a jamais lu",
+            "Le manga occupe une place de choix dans les rayons des librairies. Mais face aux centaines de séries et de nouveautés qui paraissent chaque année, difficile de savoir par où commencer quand on n'en a jamais lu, ou que l'on veut faire découvrir le genre à quelq",
+            "https://www.numerama.com/pop-culture/2391113-10-mangas-a-offrir-pour-noel-a-quelquun-qui-nen-a-jamais-lu.html",
+            "Numerama",
+            ""
+          ]
+        ],
+        "sciences": [
+          [
+            "Sciences & Espace",
+            "Un détectoriste aperçoit du métal qui sort tout droit du sol d'une forêt près de Gdańsk. C'était une épée de bronze vieille de 2 700 ans",
+            "Il pensait peut-être déterrer une énième capsule de bière. Mais le détecteur de métaux de Marcin Wiśniewski lui a réservé une tout autre surprise : une épée en bronze vieille de 2 700 ans, fichée à la verticale dans le sol d'une forêt polonaise. Une position p",
+            "https://www.futura-sciences.com/sciences/actualites/histoire-detectoriste-apercoit-metal-sort-tout-droit-sol-foret-cetait-epee-bronze-vieille-2-700-ans-prf21-139623/#xtor%3DRSS-8",
+            "Les dernières actualités de Futu",
+            ""
+          ],
+          [
+            "Sciences & Espace",
+            "Il y a 1 000 ans, des scribes écrivent sur des peaux d'animaux : ils préservent sans le savoir les traces d'un virus mortel",
+            "Vieux d’environ mille ans, les Évangiles d’York ont conservé dans leurs pages les traces d’un virus qui frappait les troupeaux. En retrouvant des fragments de son ADN dans le parchemin, des chercheurs ont pu remonter le fil d’une maladie bien plus ancienne que",
+            "https://www.futura-sciences.com/sante/actualites/virus-il-y-1-000-ans-scribes-ecrivent-peaux-animaux-ils-preservent-savoir-traces-virus-mortel-139863/#xtor%3DRSS-8",
+            "Les dernières actualités de Futu",
+            ""
+          ],
+          [
+            "Sciences & Espace",
+            "Les tardigrades ont déjà survécu au vide spatial : sur Mars, ils pourraient résister plus de 1 000 ans, mais à une condition",
+            "Les tardigrades sont connus pour être des organismes particulièrement résistants, quel que soit leur environnement. Au point de pouvoir survivre aux conditions de vie extrêmement hostiles que l’on peut trouver sur Mars ?",
+            "https://www.futura-sciences.com/planete/actualites/tardigrade-tardigrades-ont-deja-survecu-vide-spatial-mars-ils-pourraient-resister-plus-1-000-ans-mais-condition-139897/#xtor%3DRSS-8",
+            "Les dernières actualités de Futu",
+            ""
+          ],
+          [
+            "Sciences & Espace",
+            "Il avale accidentellement un morceau d’os long, 15 ans plus tard, les médecins le retrouvent à un endroit inattendu",
+            "En Italie, un homme de 45 ans s’est rendu aux urgences pour une douleur aiguë dans le ventre. Les médecins n’ayant rien trouvé d’anormal, le patient est reparti chez lui. Mais huit mois plus tard, il souffrait toujours. Une radiographie a révélé un objet rond ",
+            "https://www.futura-sciences.com/sante/actualites/corps-humain-il-avale-accidentellement-morceau-os-long-15-ans-plus-tard-medecins-retrouvent-endroit-inattendu-139913/#xtor%3DRSS-8",
+            "Les dernières actualités de Futu",
+            ""
+          ],
+          [
+            "Sciences & Espace",
+            "Il refusait de confier ses dossiers au cloud : cet avocat a fabriqué sa propre IA avec 8 vieilles cartes graphiques",
+            "Un avocat américain a monté lui-même son serveur d'IA avec huit cartes graphiques Nvidia Tesla V100. Objectif : analyser ses dossiers confidentiels sans les confier à un service cloud. Une démarche aussi surprenante que révélatrice des enjeux de confidentialit",
+            "https://www.futura-sciences.com/tech/actualites/informatique-il-refusait-confier-dossiers-cloud-cet-avocat-fabrique-propre-ia-8-vieilles-cartes-graphiques-k8p9-139877/#xtor%3DRSS-8",
+            "Les dernières actualités de Futu",
+            ""
+          ],
+          [
+            "Sciences & Espace",
+            "En Russie, on peut désormais louer des pigeons cyborgs pilotés à distance pour des missions de surveillance aérienne",
+            "Après les insectes cyborgs, voici les pigeons ! Une startup russe a mis au point des oiseaux équipés d’implants cérébraux permettant de les guider à distance. Une technologie dérangeante, qui transforme des animaux vivants en véritables drones biologiques.",
+            "https://www.futura-sciences.com/tech/actualites/drone-russie-on-peut-desormais-louer-pigeons-cyborgs-pilotes-distance-missions-surveillance-aerienne-139905/#xtor%3DRSS-8",
+            "Les dernières actualités de Futu",
+            ""
+          ]
+        ],
+        "jv": [
+          [
+            "Jeux Vidéo & Pop Culture",
+            "Seriez-vous capable de deviner ces jeux vidéo juste grâce à leur mini-map ?",
+            "Et si vous deviez reconnaître vos jeux vidéo préférés sans voir un seul personnage ni paysage, mais uniquement leur mini-map ? Véritable boussole pour les joueurs depuis plus de vingt ans, la mini-map est devenue un élément incontournable de nos jeux.",
+            "https://www.jeuxvideo.com/news/2118444/seriez-vous-capable-de-deviner-ces-jeux-video-juste-grace-a-leur-mini-map.htm",
+            "JeuxVideo.com",
+            ""
+          ],
+          [
+            "Jeux Vidéo & Pop Culture",
+            "Yacht de Belpoint GTA 6 : Quel est le code du coffre ?",
+            "On se penche sur un nouveau secret de la carte de GTA VI, avec ce guide révélant le code du coffre qui se trouve à l'intérieur de l'épave de yacht, échouée sur la mystérieuse ile de Belpoint. De quoi mettre la main sur une nouvelle montre de collection.",
+            "https://www.jeuxvideo.com/news/2118951/yacht-de-belpoint-gta-6-quel-est-le-code-du-coffre.htm",
+            "JeuxVideo.com",
+            ""
+          ],
+          [
+            "Jeux Vidéo & Pop Culture",
+            "Disney Dreamlight Valley : ce personnage débarque enfin dans la prochaine mise à jour de Noël",
+            "Gameloft a donc décidé de ne pas nous laisser une minute de répit ! À peine le temps de finir le dernier DLC The Keepsake Sea qu’une nouvelle mise à jour gratuite débarque le 9 décembre prochain, avec plein de nouveautés, récompenses et l'arrivée d’un tout nou",
+            "https://www.jeuxvideo.com/news/2118788/disney-dreamlight-valley-ce-personnage-debarque-enfin-dans-la-prochaine-mise-a-jour-de-noel.htm",
+            "JeuxVideo.com",
+            ""
+          ],
+          [
+            "Jeux Vidéo & Pop Culture",
+            "GTA 6 sur PC : quelles sont les dates de sortie possibles ?",
+            "Alors que GTA 6 affole déjà les compteurs sur PS5 et Xbox Series X|S, les joueurs PC guettent le moindre signe de vie de leur propre édition. Entre rumeurs d'une sortie express début 2027, attente de 18 mois à l'image de GTA V et coup d'accélérateur lié à l'IA",
+            "https://www.jeuxvideo.com/news/2118675/gta-6-sur-pc-quelles-sont-les-dates-de-sortie-possibles.htm",
+            "JeuxVideo.com",
+            ""
+          ],
+          [
+            "Jeux Vidéo & Pop Culture",
+            "Censurée sur Switch 2, cette pépite de 2025 revient en force : pourquoi il faut jouer à Dispatch",
+            "Plongée dans une polémique inattendue lors de son arrivée chez Nintendo, l'une des plus belles surprises narratives de 2025 prépare une nouvelle offensive dès la semaine prochaine. Entre un correctif plein d'autodérision et un modèle économique rare sur smartp",
+            "https://www.jeuxvideo.com/news/2118840/censuree-sur-switch-2-cette-pepite-de-2025-revient-en-force-pourquoi-il-faut-jouer-a-dispatch.htm",
+            "JeuxVideo.com",
+            ""
+          ],
+          [
+            "Jeux Vidéo & Pop Culture",
+            "Un maître d'armes juge le réalisme des combats dans la saga The Witcher",
+            "Dans Mode Expert, la rédaction de Jeuxvideo.com invite des spécialistes à confronter les jeux vidéo à la réalité de leur métier. Pour ce nouvel épisode, un maître d'armes croise le fer avec le sorceleur de The Witcher 3… et ne s'arrête pas en si bon chemin, pu",
+            "https://www.jeuxvideo.com/news/2117857/un-maitre-d-armes-juge-le-realisme-des-combats-dans-la-saga-the-witcher.htm",
+            "JeuxVideo.com",
+            ""
+          ]
+        ],
+        "musique": [
+          [
+            "Musique & Sorties",
+            "Après 60 ans de carrière, Michel Polnareff annonce sa \"dernière tournée\" et prépare ses adieux à la scène",
+            "À l'occasion de la sortie de son nouvel album, Michel Polnareff prépare une nouvelle tournée qu'il présente comme la dernière. Depuis sa villa californienne, le chanteur revient sur ses 60 ans de carrière et sur le lien qui l'unit à son public.",
+            "https://www.franceinfo.fr/culture/musique/michel-polnareff/apres-60-ans-de-carriere-michel-polnareff-annonce-sa-derniere-tournee-et-prepare-ses-adieux-a-la-scene_8316573.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            ""
+          ],
+          [
+            "Musique & Sorties",
+            "Marine et d'atroces bijoux",
+            "Des rubis ? Des saphirs ? Des ecchymoses, en fait... Dans sa toute récente chanson \"Les Bijoux\", la chanteuse reprend et renverse une vieille métaphore qui, dans la culture populaire, a contribué à la banalisation des violences faites aux femmes.",
+            "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/marine-et-d-atroces-bijoux_8293187.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            ""
+          ],
+          [
+            "Musique & Sorties",
+            "\"Il y a parfois des larmes de bonheur qui coulent, c'est un énorme bonheur\" : Dorothée se confie à l'occasion de son retour sur scène",
+            "Des millions de Français ont grandi avec ses chansons et ses émissions cultes. Dorothée revient sur scène, et triomphe avec sa tournée à guichets fermés. Elle s'est prêtée à l'exercice du \"Tac au tac\".",
+            "https://www.franceinfo.fr/culture/musique/il-y-a-parfois-des-larmes-de-bonheur-qui-coulent-c-est-un-enorme-bonheur-dorothee-se-confie-a-l-occasion-de-son-retour-sur-scene_8316207.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            ""
+          ],
+          [
+            "Musique & Sorties",
+            "Emmanuel Macron rend hommage au chef d'orchestre Alain Lombard, mort le 2 décembre à l'âge de 86 ans",
+            "La voix du chef de l'Etat rejoint celles d'autres institutions qui saluent la mémoire du musicien décédé mercredi. Il avait dirigé les orchestres et opéras de Paris, Strasbourg ou encore Bordeaux et de prestigieuses formations à l'étranger.",
+            "https://www.franceinfo.fr/culture/musique/emmanuel-macron-rend-hommage-au-chef-d-orchestre-alain-lombard-mort-le-2-decembre-a-l-age-de-86-ans_8316123.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            ""
+          ],
+          [
+            "Musique & Sorties",
+            "Pour leur première participation à l'Eurovision, les Canadiens choisissent le chanteur TALK, un artiste qui revendique sa singularité et un côté théâtral",
+            "L'artiste de 30 ans, originaire de l'Ontario, maîtrise l'anglais et le français, langues officielles du Canada. Il sera le premier représentant d'un pays nord-américain à participer au concours.",
+            "https://www.franceinfo.fr/culture/musique/pour-leur-premiere-participation-a-l-eurovision-les-canadiens-choisissent-le-chanteur-talk-un-artiste-qui-revendique-sa-singularite-et-un-cote-theatral_8316045.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            ""
+          ],
+          [
+            "Musique & Sorties",
+            "Donald Trump accorde une grâce posthume à la chanteuse de jazz Billie Holiday et donne le nom de l'acteur John Wayne à une forêt",
+            "L'iconique interprète de \"Strange fruit\" avait été condamnée en 1947 à une peine de prison pour détention de stupéfiants. L'acteur est critiqué pour des propos racistes et sectaires tenus dans le passé.",
+            "https://www.franceinfo.fr/culture/musique/donald-trump-accorde-une-grace-posthume-a-la-chanteuse-de-jazz-billie-holiday-morte-en-1959-et-donne-le-nom-de-l-acteur-john-wayne-decede-en-1979-a-une-foret_8315952.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            ""
+          ]
+        ],
+        "culture": [
+          [
+            "Culture",
+            "\"Changer l'eau des fleurs\" : Jean-Pierre Jeunet de retour au cinéma avec une fable lumineuse sur le deuil, emmenée par Leïla Bekhti",
+            "Le réalisateur offre à l'actrice un magnifique rôle de gardienne de cimetière enfermée dans un passé tragique que seul l'amour pourra déverrouiller.",
+            "https://www.franceinfo.fr/culture/cinema/sorties-de-films/changer-l-eau-des-fleurs-jean-pierre-jeunet-de-retour-au-cinema-avec-une-fable-lumineuse-sur-le-deuil-emmenee-par-leila-bekhti_8303532.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
+            ""
+          ],
+          [
+            "Culture",
+            "Les quatorze romans étrangers 2026 à mettre sous le sapin",
+            "De \"Rue des Camélias\" de Mercè Rodoreda à \"Diables blancs\" de James Robert Baker, en passant par \"Baignade surveillée\" de Laura Kasischke ou encore \"Quand ils devinrent des hommes\" de Kan Yao-Ming, voici les coups de cœur 2026 de la rédaction.",
+            "https://www.franceinfo.fr/culture/livres/les-quatorze-romans-etrangers-2026-a-mettre-sous-le-sapin_8290022.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
+            ""
+          ],
+          [
+            "Culture",
+            "Le jeu vidéo GTA VI provoque-t-il des ruptures amoureuses, comme certains l'affirment sur TikTok ?",
+            "Depuis la sortie de GTA VI, le 19 novembre, des internautes affirment sur les réseaux sociaux que la relation amoureuse entre les deux personnages principaux du jeu serait à l'origine de séparations dans la vie réelle. En cause, Lucia, le personnage féminin qu",
+            "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux-junior/le-jeu-video-gta-vi-provoque-t-il-des-ruptures-amoureuses-comme-certains-l-affirment-sur-tiktok_8293181.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
+            ""
+          ],
+          [
+            "Culture",
+            "La Fête des Lumières à Lyon : quatre soirées pour s'en mettre plein les yeux avec 27 œuvres embrasant les principaux monuments de la capitale des Gaules",
+            "De nombreux habitants et des visiteurs venus tout spécialement ont assisté dès vendredi aux répétitions. Pour cette 27e édition, le réchauffement climatique et l'IA s'invitent à la fête.",
+            "https://www.franceinfo.fr/culture/la-fete-des-lumieres-a-lyon-quatre-soirees-pour-s-en-mettre-plein-les-yeux-avec-27-uvres-embrasant-les-principaux-monuments-de-la-capitale-des-gaules_8316321.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
+            ""
+          ],
+          [
+            "Culture",
+            "Quand Marine Le Pen est en visite à Rome, l'histoire n'est pas loin",
+            "Marine Le Pen se rend à Rome pour rencontrer Giorgia Meloni, et prononcer un discours à la fête de la jeunesse du parti de la Première ministre italienne.",
+            "https://www.franceinfo.fr/replay-radio/l-info-de-l-histoire/quand-marine-le-pen-est-en-visite-a-rome-l-histoire-n-est-pas-loin_8293193.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
+            ""
+          ],
+          [
+            "Culture",
+            "Les vingt romans français de 2026 à (s')offrir à Noël",
+            "De \"Minotaure\" de Boris Bergmann à \"Paris-Moscou\" de Paul Greveillac, en passant par \"À voix haute\" de Polina Panassenko ou encore \"Abdallah superstar\" d'Iman Ahmed, voici le choix de la rédaction de franceinfo Culture.",
+            "https://www.franceinfo.fr/culture/livres/les-vingt-romans-francais-de-2026-a-s-offrir-a-noel_8288543.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
+            ""
+          ]
+        ],
+        "sport": [
+          [
+            "Sport",
+            "Christophe Le Roux, responsable du recrutement du Stade Brestois : « Ce club et cette équipe sont attachants »",
+            "Quatre ans après avoir quitté la direction sportive du FC Lorient, Christophe Le Roux est devenu, cette saison, responsable du recrutement à Brest. Il raconte son plaisir de travailler dans un club « attachant », alors que se présente le derby à Rennes (17h15)",
+            "https://www.lequipe.fr/Football/Article/Christophe-le-roux-responsable-du-recrutement-du-stade-brestois-ce-club-et-cette-equipe-sont-attachants/1748660#at_medium=RSS_feeds",
+            "L'Équipe - L'actualité du sport ",
+            ""
+          ],
+          [
+            "Sport",
+            "À une semaine du derby contre le PSG, le Paris FC peine à assumer son nouveau statut de dauphin",
+            "Au terme d'un match quelconque, le Paris FC a concédé ce samedi le nul face au Mans (0-0), huit jours après sa défaite à Brest. Il laisse passer une bonne opportunité de conforter sa deuxième place au classement de Ligue 1 à une semaine du derby contre le PSG.",
+            "https://www.lequipe.fr/Football/Article/A-une-semaine-du-derby-contre-le-psg-le-paris-fc-peine-a-assumer-son-nouveau-statut-de-dauphin/1748789#at_medium=RSS_feeds",
+            "L'Équipe - L'actualité du sport ",
+            ""
+          ],
+          [
+            "Sport",
+            "Désamour du public, incertitude à tous les étages : Rennes a les doigts dans la crise avant d'affronter Brest dans le derby",
+            "Au point de bascule, le SRFC a un besoin absolu de se reprendre dans le derby contre Brest, ce dimanche (17h15). Avec en toile de fond, alors que l'entraîneur intérimaire Sébastien Tambouret sera à nouveau sur le banc, la réflexion sur l'arrivée imminente d'un",
+            "https://www.lequipe.fr/Football/Actualites/Desamour-du-public-incertitude-a-tous-les-etages-rennes-a-les-doigts-dans-la-crise-avant-d-affronter-brest-dans-le-derby/1748707#at_medium=RSS_feeds",
+            "L'Équipe - L'actualité du sport ",
+            ""
+          ],
+          [
+            "Sport",
+            "\"Je suis passé de 2h32 à 2h29\" : les baskets avec une plaque en carbone sont-elles vraiment bénéfiques aux marathoniens amateurs ?",
+            "D'abord réservée aux athlètes élites, cette technologie intégrée dans la semelle des chaussures s'est démocratisée chez les coureurs du dimanche. Mais leur usage impose quelques précautions.",
+            "https://www.franceinfo.fr/sports/athletisme/marathon/je-suis-passe-de-2h32-a-2h29-les-baskets-avec-une-plaque-en-carbone-sont-elles-vraiment-benefiques-aux-marathoniens-amateurs_8266136.html#xtor=RSS-3-%5Bsports%5D",
+            "franceinfo- Sports",
+            ""
+          ],
+          [
+            "Sport",
+            "Léon Marchand entre encore un peu plus dans l'histoire de la natation aux Mondiaux de natation à Pékin",
+            "Samedi 5 décembre, à Pékin, Léon Marchand a battu le record du monde en 400 m quatre nages. Avec trois titres individuels et quatre records, le Français réalise des championnats du monde en petit bassin exceptionnels.",
+            "https://www.franceinfo.fr/sports/natation/leon-marchand/leon-marchand-entre-encore-un-peu-plus-dans-l-histoire-de-la-natation-aux-mondiaux-de-natation-a-pekin_8316561.html#xtor=RSS-3-%5Bsports%5D",
+            "franceinfo- Sports",
+            ""
+          ],
+          [
+            "Sport",
+            "L'équipe de France de handball entre parfaitement dans son Euro en battant la Pologne",
+            "Les Bleues ont livré une partie sérieuse et pleine (30-17), augmentant leur avance au fil des 60 minutes, samedi, contre les Polonaises à domicile.",
+            "https://www.franceinfo.fr/sports/handball/l-equipe-de-france-de-handball-entre-parfaitement-dans-son-euro-en-battant-la-pologne_8316381.html#xtor=RSS-3-%5Bsports%5D",
+            "franceinfo- Sports",
+            ""
+          ]
+        ],
+        "economie": [
+          [
+            "Économie",
+            "Des appartements trop beaux pour être vrais",
+            "L’usage de l’intelligence artificielle dans l’immobilier soulève des interrogations juridiques. Jusqu’où les agences immobilières peuvent-elles aller dans l’utilisation de l’IA pour valoriser les biens qu’elles proposent à la vente ou à la location ?",
+            "https://www.franceinfo.fr/economie/tourisme/des-appartements-trop-beaux-pour-etre-vrais_8316570.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            ""
+          ],
+          [
+            "Économie",
+            "Poids lourds : le cauchemar des habitants",
+            "À quoi peut ressembler la vie d’un habitant d’une commune lorsqu'un camion traverse son village toutes les cinq minutes ? À Saint-Sulpice-sur-Lèze, en Haute-Garonne, ce sont 350 camions qui circulent chaque jour dans le centre-ville alors qu’un panneau leur in",
+            "https://www.franceinfo.fr/economie/transports/poids-lourds-le-cauchemar-des-habitants_8316567.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            ""
+          ],
+          [
+            "Économie",
+            "Affouage : dans ces communes, les habitants achètent du bois jusqu'à deux fois moins cher en forêt",
+            "Dans le Bas-Rhin et les Vosges, des communes proposent aux habitants d'acheter du bois directement en forêt, à des tarifs très inférieurs à ceux des professionnels. Une pratique appelée \"affouage\", qui permet à certains foyers d'économiser près de 1 000 par an",
+            "https://www.franceinfo.fr/economie/affouage-dans-ces-communes-les-habitants-achetent-du-bois-jusqu-a-deux-fois-moins-cher-en-foret_8316534.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            ""
+          ],
+          [
+            "Économie",
+            "\"Le Mal-Aimé 2\" : le loup d'Intermarché fait son retour dans une nouvelle publicité de Noël",
+            "Un an après le succès planétaire de son loup, Intermarché lance un deuxième épisode publicitaire dans lequel apparaît un louveteau. Entre produits dérivés et retombées commerciales, l'enseigne entend prolonger le phénomène qui a cumulé un milliard de vues dans",
+            "https://www.franceinfo.fr/economie/le-mal-aime-2-le-loup-d-intermarche-fait-son-retour-dans-une-nouvelle-publicite-de-noel_8316516.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            ""
+          ],
+          [
+            "Économie",
+            "La grève des remorqueurs est reconduite dans les ports français, des navires commerciaux toujours bloqués",
+            "Les marins contestent la procédure d'infraction de la Commission européenne demandant à la France, l'Italie et l'Espagne de se mettre en conformité avec la législation européenne, en mettant fin à l'obligation de battre le pavillon national pour les navires de",
+            "https://www.franceinfo.fr/economie/greve/la-greve-des-remorqueurs-est-reconduite-dans-les-ports-francais-des-navires-commerciaux-toujours-bloques_8316426.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            ""
+          ],
+          [
+            "Économie",
+            "Crédit immobilier : avec la hausse des taux, comment emprunter avec méthode ?",
+            "En ce début du mois de décembre, les taux de crédit remontent. Pour les emprunteurs, est-ce le moment de se lancer dans une acquisition ?",
+            "https://www.franceinfo.fr/replay-radio/info-immobilier/credit-immobilier-avec-la-hausse-des-taux-comment-emprunter-avec-methode_8293148.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            ""
+          ]
+        ],
+        "france": [
+          [
+            "France",
+            "Drogues : quand les laveries de la métropole lilloise blanchissent l'argent des dealers",
+            "Dans le cadre de l’enquête qui avait permis la saisie de cocaïne dans un conteneur dans le port de Dunkerque, plusieurs dockers soupçonnés d’être complices avaient été interpellés. Les profits de ce trafic faisaient l’objet d’un blanchiment d'argent, via des l",
+            "https://www.franceinfo.fr/societe/drogue/drogues-quand-les-laveries-de-la-metropole-lilloise-blanchissent-l-argent-des-dealers_8316531.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ],
+          [
+            "France",
+            "\"Le drame allait arriver à un moment ou à un autre\" : un \"feu de joie\" dégénère, un mort et quatre blessés à Marseille",
+            "Malgré les messages d’alerte des habitants du quartier de La Plaine, à Marseille, un nouveau feu illégal a tourné au drame, dans la soirée du vendredi 4 décembre. Une explosion a eu lieu, faisant un mort et quatre blessés.",
+            "https://www.franceinfo.fr/marseille/le-drame-allait-arriver-a-un-moment-ou-a-un-autre-un-feu-de-joie-degenere-un-mort-et-quatre-blesses-a-marseille_8316522.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ],
+          [
+            "France",
+            "\"Ça empêche parfois de s'endormir\" : qui sont les mystérieux corbeaux qui terrorisent les villages à coups de courriers anonymes ?",
+            "Ils peuvent régulièrement hanter la vie d’une commune ou d’une famille. Dans les Vosges, la réapparition de lettres anonymes, d’insultes et de menaces en 2020 avait résonné avec l’affaire Grégory. Que risquent ces corbeaux, et les affaires sont-elles prises au",
+            "https://www.franceinfo.fr/faits-divers/ca-empeche-parfois-de-s-endormir-qui-sont-les-mysterieux-corbeaux-qui-terrorisent-les-villages-a-coups-de-courriers-anonymes_8316507.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ],
+          [
+            "France",
+            "\"Je suis traumatisée\" : dans la banlieue lyonnaise, une grave collision entre un tramway et une voiture fait dix blessés",
+            "Dix personnes ont été blessées, dont une grièvement, dans la collision entre une voiture et un tramway à Vénissieux, près de Lyon, dans la soirée du vendredi 4 décembre. Celui-ci est sorti de ses rails avant de percuter un poteau. Une enquête a été ouverte afi",
+            "https://www.franceinfo.fr/faits-divers/accident/je-suis-traumatisee-dans-la-banlieue-lyonnaise-une-grave-collision-entre-un-tramway-et-une-voiture-fait-dix-blesses_8316504.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ],
+          [
+            "France",
+            "REPORTAGE. \"On a montré qu'on savait faire la fête en Bretagne\" : les opposants au Canon français ont manifesté dans le calme à Vannes",
+            "Une \"fête des solidarités\" était organisée par des partis de gauche, des syndicats et des associations pour dénoncer la tenue du banquet, dont le milliardaire ultraconservateur Pierre-Édouard Stérin est actionnaire, et à qui ils reprochent d'être un cheval de ",
+            "https://www.franceinfo.fr/societe/le-canon-francais/reportage-on-a-montre-qu-on-savait-faire-la-fete-en-bretagne-les-opposants-au-canon-francais-ont-manifeste-dans-le-calme-a-vannes_8316375.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ],
+          [
+            "France",
+            "Le syndicat mixte Gironde numérique visé par une cyberattaque, les pirates revendiquent le vol de plus de 200 000 fichiers",
+            "La direction du syndicat mixte explique que \"les investigations se poursuivent afin de déterminer précisément la nature et l'étendue des données concernées\", et que les utilisateurs concernés seront contactés individuellement.",
+            "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-syndicat-mixte-gironde-numerique-vise-par-une-cyberattaque-les-pirates-revendiquent-le-vol-de-plus-de-200-000-fichiers_8315394.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ]
+        ],
+        "monde": [
+          [
+            "Monde",
+            "Soutien à l'Ukraine, union des droites, politique migratoire... Marine Le Pen chez Giorgia Meloni, pour tenter de minimiser leurs divergences",
+            "La candidate RN à la présidentielle se rend à Rome dimanche, pour un déjeuner et la fête du parti Fratelli d'Italia.",
+            "https://www.franceinfo.fr/politique/front-national/soutien-a-l-ukraine-union-des-droites-politique-migratoire-marine-le-pen-chez-giorgia-meloni-pour-tenter-de-minimiser-leurs-divergences_8316525.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            ""
+          ],
+          [
+            "Monde",
+            "Derrière la rencontre entre Marine Le Pen et Giorgia Meloni à Rome, un rapprochement stratégique malgré des divergences politiques",
+            "Après des années de relations plutôt distantes, les deux figures d'extrême droite s'affichent à nouveau ensemble, dimanche, lors d'un événement organisé par le parti de la dirigeante italienne. Elles entendent mettre en scène leurs convergences sur l'Europe et",
+            "https://www.franceinfo.fr/politique/marine-le-pen/derriere-la-rencontre-entre-marine-le-pen-et-giorgia-meloni-a-rome-un-rapprochement-strategique-malgre-des-divergences-politiques_8313996.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            ""
+          ],
+          [
+            "Monde",
+            "Une frappe russe près d'un sapin de Noël",
+            "À Zaporijia, un drone russe a frappé des civils réunis près d’un sapin de Noël, faisant cinq blessés, dont deux enfants. Volodymyr Zelensky dénonce une attaque délibérée contre la population.",
+            "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/une-frappe-russe-pres-d-un-sapin-de-noel_8316579.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            ""
+          ],
+          [
+            "Monde",
+            "Nombreux blessés et voitures emportées au Portugal",
+            "Des pluies torrentielles ont provoqué des inondations et des glissements de terrain sur l’île de São Miguel, dans l’archipel portugais des Açores. Cinq personnes ont été blessées et plusieurs habitations et véhicules endommagés.",
+            "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/nombreux-blesses-et-voitures-emportees-au-portugal_8316576.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            ""
+          ],
+          [
+            "Monde",
+            "Le mensonge de Moscou pour déstabiliser la France",
+            "Paris et Londres évoquent une ingérence et une nouvelle tentative de manipulation, pointant un acte de propagande de Moscou : la diffusion d'un article et d'un faux document sur une conversation supposée entre le président de la République française, Emmanuel ",
+            "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/le-mensonge-de-moscou-pour-destabiliser-la-france_8316564.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            ""
+          ],
+          [
+            "Monde",
+            "\"Le prix des hôtels peut être multiplié par trois\" : au Japon, les couleurs de l'automne attirent des millions de touristes chaque année",
+            "Chaque automne, des millions de visiteurs se rendent au Japon pour admirer les érables aux feuilles rouges et dorées. Un spectacle éphémère qui fait aussi tourner l'économie locale : les hôtels sont plus chers, des trains panoramiques permettent de profiter du",
+            "https://www.franceinfo.fr/monde/japon/le-prix-des-hotels-peut-etre-multiplie-par-trois-au-japon-les-couleurs-de-l-automne-attirent-des-millions-de-touristes-chaque-annee_8316549.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            ""
+          ]
+        ],
+        "retro": [
+          [
+            "Rétro",
+            "1848 — Manuel Isidoro Belzu",
+            "Manuel Isidoro Belzu est un général et homme d'État bolivien",
+            "https://fr.wikipedia.org/wiki/Manuel_Isidoro_Belzu#:~:text=Manuel%20Isidoro%20Belzu%20devient%20pr%C3%A9sident%20de",
+            "Wikipédia",
+            "Manuel Isidoro Belzu devient président de la République de Bolivie."
+          ]
+        ]
+      },
+      "footer": "Généré automatiquement le 06/12/2026 à 06:19 UTC."
+    },
+    {
+      "id": "2026-12-06-hebdo",
+      "date": "Bilan de la semaine — Édition du 06/12/2026",
+      "figures": [
+        {
+          "l": "Période",
+          "v": "5 jours",
+          "c": "intl"
+        },
+        {
+          "l": "Temps fort",
+          "v": "Top 5",
+          "c": "fin"
+        },
+        {
+          "l": "Format",
+          "v": "Hebdo",
+          "c": "tech"
+        }
+      ],
+      "top": [
+        "Un incendie sur un site nucléaire en Russie",
+        [
+          "finance",
+          "Le bitcoin chute de 9 %, autour de 54 300 $, sur fond d'alerte cryptographique."
+        ],
+        [
+          "monde",
+          "Guerre en Ukraine : Moscou relaie une fausse conversation entre Emmanuel Macron et le Premier ministre britannique"
+        ],
+        [
+          "ia",
+          "INC Ransom affirme avoir volé 650 Go à Nvidia, dont des documents sur Vera Rubin"
+        ],
+        [
+          "ia",
+          "INC Ransom affirme avoir volé 650 Go à Nvidia, dont des documents sur Vera Rubin"
+        ]
+      ],
+      "summary": {
+        "monde": "3 faits marquants de la semaine.",
+        "france": "3 faits marquants de la semaine.",
+        "economie": "3 faits marquants de la semaine.",
+        "tech": "4 faits marquants de la semaine.",
+        "ia": "3 faits marquants de la semaine.",
+        "sciences": "4 faits marquants de la semaine.",
+        "jv": "3 faits marquants de la semaine.",
+        "musique": "3 faits marquants de la semaine.",
+        "sport": "3 faits marquants de la semaine.",
+        "culture": "4 faits marquants de la semaine.",
+        "retro": "3 faits marquants de la semaine."
+      },
+      "items": {
+        "monde": [
+          [
+            "📅 2026-12-04 • Monde",
+            "Guerre en Ukraine : Moscou relaie une fausse conversation entre Emmanuel Macron et le Premier ministre britannique",
+            "Des médias pros russes diffusent une prétendue conversation entre Emmanuel Macron et Andy Burnham, dans laquelle le président français souhaiterait prolonger la guerre en Ukraine. Paris et Londres dénoncent un faux document après la convocation de leurs représ",
+            "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/guerre-en-ukraine-moscou-relaie-une-fausse-conversation-entre-emmanuel-macron-et-le-premier-ministre-britannique_8315376.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            ""
+          ],
+          [
+            "📅 2026-12-05 • Monde",
+            "REPORTAGE. \"Ils nous survolent tout le temps\" : aux États-Unis, les drones de livraison d’Amazon dérangent et inquiètent les habitants",
+            "Déployés dans plusieurs villes américaines, ces drones livrent des colis jusqu’à deux kilos dans un rayon d’une dizaine de kilomètres. Mais leur présence au-dessus des habitations suscite des inquiétudes chez les riverains, notamment sur le bruit et le respect",
+            "https://www.franceinfo.fr/internet/drones/reportage-ils-nous-survolent-tout-le-temps-aux-etats-unis-les-drones-de-livraison-d-amazon-derangent-et-inquietent-les-habitants_8315919.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            ""
+          ],
+          [
+            "📅 2026-12-06 • Monde",
+            "Soutien à l'Ukraine, union des droites, politique migratoire... Marine Le Pen chez Giorgia Meloni, pour tenter de minimiser leurs divergences",
+            "La candidate RN à la présidentielle se rend à Rome dimanche, pour un déjeuner et la fête du parti Fratelli d'Italia.",
+            "https://www.franceinfo.fr/politique/front-national/soutien-a-l-ukraine-union-des-droites-politique-migratoire-marine-le-pen-chez-giorgia-meloni-pour-tenter-de-minimiser-leurs-divergences_8316525.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            ""
+          ]
+        ],
+        "france": [
+          [
+            "📅 2026-12-04 • France",
+            "Jordan Bardella bloqué par des manifestants en Guadeloupe",
+            "En déplacement en Guadeloupe, Jordan Bardella a vu son convoi bloqué pendant près de 45 minutes par des manifestants, jeudi 3 décembre. Après des échauffourées devant les locaux de Guadeloupe La 1ère, le président du RN envisage de porter plainte.",
+            "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-bloque-par-des-manifestants-en-guadeloupe_8315400.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ],
+          [
+            "📅 2026-12-05 • France",
+            "Un mort et 4 blessés après un \"feu de joie\" à Marseille",
+            "Un \"feu de joie\" a causé la m*rt d'un étudiant britannique de 21 ans à Marseille le 4 décembre. La thèse accidentelle est privilégiée.",
+            "https://www.franceinfo.fr/marseille/un-mort-et-4-blesses-apres-un-feu-de-joie-a-marseille_8316192.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ],
+          [
+            "📅 2026-12-06 • France",
+            "Drogues : quand les laveries de la métropole lilloise blanchissent l'argent des dealers",
+            "Dans le cadre de l’enquête qui avait permis la saisie de cocaïne dans un conteneur dans le port de Dunkerque, plusieurs dockers soupçonnés d’être complices avaient été interpellés. Les profits de ce trafic faisaient l’objet d’un blanchiment d'argent, via des l",
+            "https://www.franceinfo.fr/societe/drogue/drogues-quand-les-laveries-de-la-metropole-lilloise-blanchissent-l-argent-des-dealers_8316531.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ]
+        ],
+        "economie": [
+          [
+            "📅 2026-12-04 • Économie",
+            "\"Les interdictions ne servent à rien\" : le désespoir des habitants de Saint-Sulpice-sur-Lèze, en Haute-Garonne, envahis par les poids lourds",
+            "A quoi peut ressembler la vie d’un habitant d’une commune traversée par un poids lourd toutes les cinq minutes ? A Saint-Sulpice-sur-Lèze, en Haute-Garonne, 350 camions circulent dans le centre-ville chaque jour alors qu’un panneau leur en interdit l’accès. La",
+            "https://www.franceinfo.fr/societe/justice/les-interdictions-ne-servent-a-rien-le-desespoir-des-habitants-de-saint-sulpice-sur-leze-en-haute-garonne-envahis-par-les-poids-lourds_8315382.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            ""
+          ],
+          [
+            "📅 2026-12-05 • Économie",
+            "Noël se prépare… avec le traditionnel sapin",
+            "Les sapins débarquent partout, en jardinerie ou dans les supermarchés, avec des prix très variables. Quels sont les bons conseils à retenir avant d'acheter celui qui ornera votre salon ?",
+            "https://www.franceinfo.fr/replay-radio/c-est-mon-budget/noel-se-prepare-avec-le-traditionnel-sapin_8293178.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            ""
+          ],
+          [
+            "📅 2026-12-06 • Économie",
+            "Des appartements trop beaux pour être vrais",
+            "L’usage de l’intelligence artificielle dans l’immobilier soulève des interrogations juridiques. Jusqu’où les agences immobilières peuvent-elles aller dans l’utilisation de l’IA pour valoriser les biens qu’elles proposent à la vente ou à la location ?",
+            "https://www.franceinfo.fr/economie/tourisme/des-appartements-trop-beaux-pour-etre-vrais_8316570.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            ""
+          ]
+        ],
+        "tech": [
+          [
+            "📅 2026-12-03 • Sûreté de l'IA",
+            "OpenAI, Anthropic et quatre géants tech s'engagent sur des audits externes",
+            "Le groupe de travail de la Maison-Blanche a fixé au 31 décembre 2026 l'échéance pour engager un auditeur externe chargé de contrôler la sécurité des modèles avancés (OpenAI, Anthropic, Google, Meta, Microsoft, Amazon).",
+            "https://maccus.fr/auditeurs-securite-ia-maison-blanche/",
+            "Maccus"
+          ],
+          [
+            "📅 2026-12-04 • Tech",
+            "En attendant Avengers: Doomsday, on vous résume le tout premier film Avengers",
+            "Le 16 décembre 2026, les Avengers feront leur grand retour au cinéma dans Avengers: Doomsday. Pour ce quatrième jour de notre calendrier de l'Avent consacré aux films à voir avant la sortie du prochain Marvel, place au tout premier film Avengers.",
+            "https://www.numerama.com/pop-culture/2392317-en-attendant-avengers-doomsday-on-vous-resume-le-tout-premier-film-avengers.html",
+            "Numerama",
+            ""
+          ],
+          [
+            "📅 2026-12-05 • Tech",
+            "Les Anneaux de pouvoir saison 4 : à quoi s’attendre pour l’histoire de Sauron, Galadriel et toute la Terre du Milieu ?",
+            "Le 24 novembre 2026, Prime Video a commandé une saison 4 des Anneaux de pouvoir, quelques heures avant la mise en ligne du final de la saison 3. Ce final se termine sur la reddition de Sauron, qui se livre lui-même au roi de Númenor.",
+            "https://www.numerama.com/pop-culture/2388213-les-anneaux-de-pouvoir-saison-4-a-quoi-sattendre-pour-lhistoire-de-sauron-galadriel-et-toute-la-terre-du-milieu.html",
+            "Numerama",
+            ""
+          ],
+          [
+            "📅 2026-12-06 • Tech",
+            "Comment précommander la peluche du louveteau d’Intermarché : prix, conditions et date de livraison",
+            "Intermarché a ouvert ce samedi 5 décembre 2026 les précommandes de la peluche du louveteau, le nouveau personnage de sa publicité de Noël Le Mal-Aimé 2, à 19,90 €. Pour la peluche du grand loup, par contre, on ne peut que se préinscrire pour l'acheter.",
+            "https://www.numerama.com/pop-culture/2393095-comment-precommander-la-peluche-du-louveteau-dintermarche-prix-conditions-et-date-de-livraison.html",
+            "Numerama",
+            ""
+          ]
+        ],
+        "ia": [
+          [
+            "📅 2026-12-04 • Intelligence Artificielle",
+            "INC Ransom affirme avoir volé 650 Go à Nvidia, dont des documents sur Vera Rubin",
+            "INC Ransom revendique 650 Go de données Nvidia (3 décembre 2026), après The Gentlemen (18 novembre). Nvidia n'a rien confirmé, aucun fichier n'est authentifié, et la liste d'INC ressemble à celle d'un fournisseur.",
+            "https://www.actuia.com/actualite/inc-ransom-affirme-avoir-vole-650-go-a-nvidia-dont-des-documents-sur-vera-rubin/",
+            "ActuIA",
+            ""
+          ],
+          [
+            "📅 2026-12-05 • Intelligence Artificielle",
+            "INC Ransom affirme avoir volé 650 Go à Nvidia, dont des documents sur Vera Rubin",
+            "INC Ransom revendique 650 Go de données Nvidia (3 décembre 2026), après The Gentlemen (18 novembre). Nvidia n'a rien confirmé, aucun fichier n'est authentifié, et la liste d'INC ressemble à celle d'un fournisseur.",
+            "https://www.actuia.com/actualite/inc-ransom-affirme-avoir-vole-650-go-a-nvidia-dont-des-documents-sur-vera-rubin/",
+            "ActuIA",
+            ""
+          ],
+          [
+            "📅 2026-12-06 • Intelligence Artificielle",
+            "INC Ransom affirme avoir volé 650 Go à Nvidia, dont des documents sur Vera Rubin",
+            "INC Ransom revendique 650 Go de données Nvidia (3 décembre 2026), après The Gentlemen (18 novembre). Nvidia n'a rien confirmé, aucun fichier n'est authentifié, et la liste d'INC ressemble à celle d'un fournisseur.",
+            "https://www.actuia.com/actualite/inc-ransom-affirme-avoir-vole-650-go-a-nvidia-dont-des-documents-sur-vera-rubin/",
+            "ActuIA",
+            ""
+          ]
+        ],
+        "sciences": [
+          [
+            "📅 2026-12-03 • Astronomie · ESA",
+            "Le satellite Gaia dévoile un catalogue géant et 23 nouveaux trous noirs",
+            "L'Agence spatiale européenne a publié le quatrième catalogue de la mission Gaia (DR4), recensant près de deux milliards de sources célestes, des milliers d'exoplanètes potentielles et 23 trous noirs stellaires dormants.",
+            "https://libnanews.com/gaia-cartographie-deux-milliards-de-sources-et-revele-23-trous-noirs-dormants/",
+            "Libnanews"
+          ],
+          [
+            "📅 2026-12-04 • Sciences & Espace",
+            "Il y a quatre siècles et demi, une explosion d’étoile stupéfiait les astronomes. Aujourd'hui, ils la filment !",
+            "Plus de quatre siècles et demi après avoir illuminé le ciel terrestre, la supernova de Tycho continue de livrer ses secrets aux astrophysiciens. Grâce à des observations couvrant près de trente ans, une équipe d’astronomes a réalisé un film montrant l’expansio",
+            "https://www.futura-sciences.com/sciences/actualites/astronomie-il-y-quatre-siecles-demi-explosion-etoile-stupefiait-astronomes-aujourdhui-ils-filment-139869/#xtor%3DRSS-8",
+            "Les dernières actualités de Futu",
+            ""
+          ],
+          [
+            "📅 2026-12-05 • Sciences & Espace",
+            "En 1944, les Américains introduisent 29 rennes sur une île : ils seront 6 000 avant que tout s’effondre",
+            "En 1944, ils sont arrivés à seulement 29 sur une île presque déserte de la mer de Béring. Pendant près de 20 ans, ces rennes ont vécu au paradis. Mais quelque chose a mis brutalement fin à leur règne.",
+            "https://www.futura-sciences.com/planete/actualites/ile-1944-americains-introduisent-29-rennes-ile-ils-seront-6-000-avant-tout-effondre-139895/#xtor%3DRSS-8",
+            "Les dernières actualités de Futu",
+            ""
+          ],
+          [
+            "📅 2026-12-06 • Sciences & Espace",
+            "Un détectoriste aperçoit du métal qui sort tout droit du sol d'une forêt près de Gdańsk. C'était une épée de bronze vieille de 2 700 ans",
+            "Il pensait peut-être déterrer une énième capsule de bière. Mais le détecteur de métaux de Marcin Wiśniewski lui a réservé une tout autre surprise : une épée en bronze vieille de 2 700 ans, fichée à la verticale dans le sol d'une forêt polonaise. Une position p",
+            "https://www.futura-sciences.com/sciences/actualites/histoire-detectoriste-apercoit-metal-sort-tout-droit-sol-foret-cetait-epee-bronze-vieille-2-700-ans-prf21-139623/#xtor%3DRSS-8",
+            "Les dernières actualités de Futu",
+            ""
+          ]
+        ],
+        "jv": [
+          [
+            "📅 2026-12-04 • Jeux Vidéo & Pop Culture",
+            "28 nominations, 0 victoire : le studio maudit des Game Awards",
+            "Depuis la création des Game Awards en 2014, ce studio américain a accumulé 28 nominations sans remporter la moindre récompense. À l'approche de l'édition prévue le 10 décembre 2026 à Los Angeles, le studio de PlayStation dispose de deux nouvelles occasions de ",
+            "https://www.jeuxvideo.com/news/2118455/28-nominations-0-victoire-le-studio-maudit-des-game-awards.htm",
+            "JeuxVideo.com",
+            ""
+          ],
+          [
+            "📅 2026-12-05 • Jeux Vidéo & Pop Culture",
+            "Ne vous fiez pas au compteur de la PS5 : voilà combien d'heures vous avez vraiment joué à GTA 6",
+            "Le compteur d'heures intégré à la PlayStation 5 affiche fréquemment des durées gonflées pour Grand Theft Auto VI par rapport à la réalité. Pour connaître le temps effectif passé dans l'État de Leonida, il faut consulter directement les statistiques internes en",
+            "https://www.jeuxvideo.com/news/2118004/ne-vous-fiez-pas-au-compteur-de-la-ps5-voila-combien-d-heures-vous-avez-vraiment-joue-a-gta-6.htm",
+            "JeuxVideo.com",
+            ""
+          ],
+          [
+            "📅 2026-12-06 • Jeux Vidéo & Pop Culture",
+            "Seriez-vous capable de deviner ces jeux vidéo juste grâce à leur mini-map ?",
+            "Et si vous deviez reconnaître vos jeux vidéo préférés sans voir un seul personnage ni paysage, mais uniquement leur mini-map ? Véritable boussole pour les joueurs depuis plus de vingt ans, la mini-map est devenue un élément incontournable de nos jeux.",
+            "https://www.jeuxvideo.com/news/2118444/seriez-vous-capable-de-deviner-ces-jeux-video-juste-grace-a-leur-mini-map.htm",
+            "JeuxVideo.com",
+            ""
+          ]
+        ],
+        "musique": [
+          [
+            "📅 2026-12-04 • Musique & Sorties",
+            "\"Devenir Loup\" : le chanteur et musicien rochelais Mathieu Lescop signe un premier roman très personnel, au style fantastique et cinématographique",
+            "Le héros du livre souffre d'un trouble psychiatrique méconnu : la lycanthropie. Les personnes atteintes se croient transformées en loup, le fameux loup-garou des mythes et légendes. Un roman original, musical et intime.",
+            "https://www.franceinfo.fr/culture/livres/devenir-loup-le-chanteur-et-musicien-rochelais-mathieu-lescop-signe-un-premier-roman-tres-personnel-au-style-fantastique-et-cinematographique_8309811.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            ""
+          ],
+          [
+            "📅 2026-12-05 • Musique & Sorties",
+            "Emmanuel Macron rend hommage au chef d'orchestre Alain Lombard, mort le 2 décembre à l'âge de 86 ans",
+            "La voix du chef de l'Etat rejoint celles d'autres institutions qui saluent la mémoire du musicien décédé mercredi. Il avait dirigé les orchestres et opéras de Paris, Strasbourg ou encore Bordeaux et de prestigieuses formations à l'étranger.",
+            "https://www.franceinfo.fr/culture/musique/emmanuel-macron-rend-hommage-au-chef-d-orchestre-alain-lombard-mort-le-2-decembre-a-l-age-de-86-ans_8316123.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            ""
+          ],
+          [
+            "📅 2026-12-06 • Musique & Sorties",
+            "Après 60 ans de carrière, Michel Polnareff annonce sa \"dernière tournée\" et prépare ses adieux à la scène",
+            "À l'occasion de la sortie de son nouvel album, Michel Polnareff prépare une nouvelle tournée qu'il présente comme la dernière. Depuis sa villa californienne, le chanteur revient sur ses 60 ans de carrière et sur le lien qui l'unit à son public.",
+            "https://www.franceinfo.fr/culture/musique/michel-polnareff/apres-60-ans-de-carriere-michel-polnareff-annonce-sa-derniere-tournee-et-prepare-ses-adieux-a-la-scene_8316573.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            ""
+          ]
+        ],
+        "sport": [
+          [
+            "📅 2026-12-04 • Sport",
+            "Le PSG se promène à Toulouse et enchaîne un dixième succès en Ligue 1",
+            "Le champion de France en titre a offert une nouvelle fois un visage séduisant et pourrait prendre le large au classement.",
+            "https://www.franceinfo.fr/sports/foot/ligue-1/le-psg-se-promene-a-toulouse-et-enchaine-un-dixieme-succes-en-ligue-1_8315430.html#xtor=RSS-3-%5Bsports%5D",
+            "franceinfo- Sports",
+            ""
+          ],
+          [
+            "📅 2026-12-05 • Sport",
+            "Les supporters de Manchester United bloquent le bus des joueurs avant le match contre Coventry en Premier League",
+            "Des dizaines de supporters de Manchester United ont bloqué le bus des joueurs au centre d'entraînement de Carrington ce samedi avant le match contre Coventry (16 heures) en 14e journée de Premier League. L'entraîneur Mauricio Pochettino a tenté de discuter ave",
+            "https://www.lequipe.fr/Football/Actualites/Les-supporters-de-manchester-united-bloquent-le-bus-des-joueurs-avant-le-match-contre-coventry-en-premier-league/1748626#at_medium=RSS_feeds",
+            "L'Équipe - L'actualité du sport ",
+            ""
+          ],
+          [
+            "📅 2026-12-06 • Sport",
+            "Christophe Le Roux, responsable du recrutement du Stade Brestois : « Ce club et cette équipe sont attachants »",
+            "Quatre ans après avoir quitté la direction sportive du FC Lorient, Christophe Le Roux est devenu, cette saison, responsable du recrutement à Brest. Il raconte son plaisir de travailler dans un club « attachant », alors que se présente le derby à Rennes (17h15)",
+            "https://www.lequipe.fr/Football/Article/Christophe-le-roux-responsable-du-recrutement-du-stade-brestois-ce-club-et-cette-equipe-sont-attachants/1748660#at_medium=RSS_feeds",
+            "L'Équipe - L'actualité du sport ",
+            ""
+          ]
+        ],
+        "culture": [
+          [
+            "📅 2026-12-03 • Théâtre au cinéma",
+            "« Ruy Blas » retransmis en direct depuis la Comédie-Française",
+            "La mise en scène de Julie Duclos du chef-d'œuvre de Victor Hugo, absent du répertoire de la Maison de Molière depuis vingt-cinq ans, a été diffusée en direct dans les salles de cinéma jeudi soir.",
+            "https://www.lacomediefrancaiseaucinema.com/actuellement-%C3%A0-l%E2%80%99affiche/",
+            "La Comédie-Française au cinéma"
+          ],
+          [
+            "📅 2026-12-04 • Culture",
+            "Haute-Loire : ce petit village de 7 000 habitants est devenu une capitale mondiale de la pâtisserie",
+            "À Yssingeaux, en Haute-Loire, une école de pâtisserie attire chaque année des étudiants venus du monde entier. Installée dans cette petite commune de 7 000 habitants depuis plus de 40 ans, elle forme des professionnels et contribue aussi à dynamiser l'économie",
+            "https://www.franceinfo.fr/culture/cuisine-et-gastronomie/haute-loire-ce-petit-village-de-7-000-habitants-est-devenu-une-capitale-mondiale-de-la-patisserie_8315418.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
+            ""
+          ],
+          [
+            "📅 2026-12-05 • Culture",
+            "\"Ça va lancer un petit peu les festivités\" de fin d'année : à Lyon, la Fête des Lumières attendue pour relancer l'activité après des semaines difficiles",
+            "Avec 27 œuvres lumineuses au programme pendant quatre jours, la manifestation doit attirer deux millions de visiteurs. Un rendez-vous très attendu par les commerçants, hôteliers et restaurateurs.",
+            "https://www.franceinfo.fr/france/auvergne-rhone-alpes/rhone/lyon/ca-va-lancer-un-petit-peu-les-festivites-de-fin-d-annee-a-lyon-la-fete-des-lumieres-attendue-pour-relancer-l-activite-apres-des-semaines-difficiles_8316024.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
+            ""
+          ],
+          [
+            "📅 2026-12-06 • Culture",
+            "\"Changer l'eau des fleurs\" : Jean-Pierre Jeunet de retour au cinéma avec une fable lumineuse sur le deuil, emmenée par Leïla Bekhti",
+            "Le réalisateur offre à l'actrice un magnifique rôle de gardienne de cimetière enfermée dans un passé tragique que seul l'amour pourra déverrouiller.",
+            "https://www.franceinfo.fr/culture/cinema/sorties-de-films/changer-l-eau-des-fleurs-jean-pierre-jeunet-de-retour-au-cinema-avec-une-fable-lumineuse-sur-le-deuil-emmenee-par-leila-bekhti_8303532.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
+            ""
+          ]
+        ],
+        "retro": [
+          [
+            "📅 2026-12-04 • Rétro",
+            "1868 — Affaire des empoisonneuses de Marseille",
+            "L'affaire des empoisonneuses de Marseille est une affaire criminelle ayant eu lieu en 1868 dans le quartier du Panier à Marseille. Trois femmes furent condamnées à perpétuité pour avoir empoisonné leurs maris sous l'influence d'une tireuse de cartes, Fanny Lambert, et d'un herboriste spiritiste, Jean-François Joye.",
+            "https://fr.wikipedia.org/wiki/Affaire_des_empoisonneuses_de_Marseille",
+            "Wikipédia",
+            "ouverture du procès des empoisonneuses de Marseille."
+          ],
+          [
+            "📅 2026-12-05 • Rétro",
+            "1560 — François II (roi de France)",
+            "François II, né à Fontainebleau le 19 janvier 1544 et mort à Orléans le 5 décembre 1560, est roi de France du 10 juillet 1559 jusqu'à sa mort.",
+            "https://fr.wikipedia.org/wiki/Fran%C3%A7ois_II_(roi_de_France)#:~:text=mort%20du%20roi%20Fran%C3%A7ois%20II%20de",
+            "Wikipédia",
+            "mort du roi François II de France ; son frère lui succède sous le nom de Charles IX, leur mère Catherine de Médicis assume la régence."
+          ],
+          [
+            "📅 2026-12-06 • Rétro",
+            "1848 — Manuel Isidoro Belzu",
+            "Manuel Isidoro Belzu est un général et homme d'État bolivien",
+            "https://fr.wikipedia.org/wiki/Manuel_Isidoro_Belzu#:~:text=Manuel%20Isidoro%20Belzu%20devient%20pr%C3%A9sident%20de",
+            "Wikipédia",
+            "Manuel Isidoro Belzu devient président de la République de Bolivie."
+          ]
+        ]
+      },
+      "footer": "Compilation hebdomadaire automatique générée le dimanche."
     }
   ]
 }
