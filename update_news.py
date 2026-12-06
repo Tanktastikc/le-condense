@@ -350,20 +350,18 @@ def generer_avec_ia(bruts, date_str):
     rep = None
     try:
         rep = requests.post(
-            "https://models.github.ai/inference/chat/completions",
+            "https://generativelanguage.googleapis.com/v1beta/openai/chat/completions",
             headers={
                 "Authorization": f"Bearer {token}",
-                "Accept": "application/vnd.github+json",
-                "X-GitHub-Api-Version": "2022-11-28",
                 "Content-Type": "application/json",
             },
             json={
-                "model": "openai/gpt-4o-mini",
+                "model": "gemini-2.5-flash",
                 "messages": [
                     {"role": "system", "content": "Tu réponds uniquement avec un objet JSON valide, sans texte ni balise markdown autour."},
                     {"role": "user", "content": prompt}
                 ],
-                "max_tokens": 4096,
+                "response_format": {"type": "json_object"},
                 "temperature": 0.4,
             },
             timeout=100,
@@ -381,15 +379,14 @@ def generer_avec_ia(bruts, date_str):
         if "summary" in data:
             data["summary"]["retro"] = "Éphéméride historique."
 
-        print("✅ Édition générée avec succès par l'IA !")
+        print("✅ Édition générée avec succès par l'IA (Gemini) !")
         return data
 
     except Exception as e:
         print(f"⚠️ ERREUR IA : {e}")
         if rep is not None:
-            print(f"STATUT : {rep.status_code} | TAILLE : {len(rep.text)} | BRUT : {repr(rep.text[:400])}")
+            print(f"STATUT : {rep.status_code} | BRUT : {repr(rep.text[:400])}")
         return construire_secours(bruts)
-
 def generer_bilan_hebdo(editions, date_id, date_label):
     semaine = editions[-7:]
     if not semaine:
