@@ -356,7 +356,7 @@ def generer_avec_ia(bruts, date_str):
                 "Content-Type": "application/json",
             },
             json={
-                "model": "gemini-2.5-flash",
+                "model": "gemini-3.5-flash-lite",
                 "messages": [
                     {"role": "system", "content": "Tu réponds uniquement avec un objet JSON valide, sans texte ni balise markdown autour."},
                     {"role": "user", "content": prompt}
