@@ -54,6 +54,15 @@ button.active-btn{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .k{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;border-top:3px solid var(--c,var(--acc))}
 .k b{display:block;font:700 17px/1.2 system-ui,sans-serif}
 .k span{font:600 10.5px system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.une-box{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:10px;padding:11px 14px;margin:12px 0 8px}
+.une-tag{display:block;font:700 10px/1 system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);margin-bottom:4px}
+.une-box p{margin:0;font:700 1.08em/1.3 var(--font);color:var(--ink)}
+
+.concept-box{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 15px;margin:10px 0 12px}
+.concept-head{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:5px}
+.concept-badge{font:700 10px/1 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--bg);background:var(--acc);padding:3px 8px;border-radius:99px}
+.concept-head b{font:700 1.05em/1.2 var(--font);color:var(--ink)}
+.concept-box p{margin:0;font-size:.94em;line-height:1.45;color:var(--ink)}
 
 /* Dossiers suivis */
 .watch-box{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--acc);border-radius:10px;padding:10px 14px;margin-bottom:12px;font-family:system-ui,sans-serif;font-size:13px}
@@ -193,7 +202,9 @@ footer{font:12px system-ui,sans-serif;color:var(--mute);margin-top:24px;border-t
   <h1>Le Condensé</h1>
 </header>
 
+<div id="uneBox"></div>
 <div class="bar" id="bar"></div>
+<div id="conceptBox"></div>
 
 <div class="watch-box" id="watchBox">
   <div class="watch-head">
@@ -583,6 +594,14 @@ function render() {
   $('bar').innerHTML = (e.figures || []).map(function(f) {
     return '<div class="k ' + f.c + '"><span>' + esc(f.l) + '</span><b>' + esc(f.v) + '</b></div>';
   }).join('');
+
+  $('uneBox').innerHTML = e.une
+    ? '<div class="une-box"><span class="une-tag">À la Une</span><p>' + esc(e.une) + '</p></div>'
+    : '';
+
+  $('conceptBox').innerHTML = (e.concept && e.concept.terme)
+    ? '<div class="concept-box"><div class="concept-head"><span class="concept-badge">💡 Mot du jour • ' + esc(e.concept.domaine || 'Actu') + '</span><b>' + esc(e.concept.terme) + '</b></div><p>' + esc(e.concept.definition) + '</p></div>'
+    : '';
 
   $('sum').hidden = false;
   $('sum').innerHTML = '<div class="sum-head"><h2>Les 3 infos à retenir</h2><button class="btn-mini" id="shareBtn">📋 Partager l’essentiel</button></div><ol>' + (e.top || []).map(function(t) {
