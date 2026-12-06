@@ -308,9 +308,9 @@ def construire_secours(bruts):
     }
 
 def generer_avec_ia(bruts, date_str):
-    token = os.environ.get("GITHUB_TOKEN")
+    token = os.environ.get("GEMINI_API_KEY")
     if not token:
-        print("⚠️ Aucun GITHUB_TOKEN trouvé -> bascule en mode RSS de secours.")
+        print("⚠️ Aucun GEMINI_API_KEY trouvé -> bascule en mode RSS de secours.")
         return construire_secours(bruts)
 
     liens_vus, titres_vus = charger_historique_editions()
