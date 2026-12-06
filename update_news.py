@@ -297,14 +297,20 @@ def construire_secours(bruts):
     summary["retro"] = "Éphéméride historique."
 
     return {
+        "une": "L'essentiel de l'actualité du jour",
+        "concept": {
+            "terme": "Flux RSS",
+            "domaine": "Tech",
+            "definition": "Format de syndication permettant de récupérer automatiquement les titres et résumés publiés par les médias en temps réel."
+        },
         "top": top,
+        "figures": [
+            {"l": "Flux vérifiés", "v": str(total_articles), "c": "intl"},
+            {"l": "Rubriques", "v": "10", "c": "tech"},
+            {"l": "Synthèse IA", "v": "Secours", "c": "fin"},
+        ],
         "summary": summary,
         "items": items,
-        "figures": [
-            {"l": "Rubriques", "v": str(len(items)), "c": "intl"},
-            {"l": "Articles", "v": str(sum(len(v) for v in items.values())), "c": "fin"},
-            {"l": "Mode", "v": "Flux RSS", "c": "tech"},
-        ],
     }
 
 def generer_avec_ia(bruts, date_str):
@@ -334,8 +340,12 @@ def generer_avec_ia(bruts, date_str):
     }
 
     prompt = (
-        f"Tu es rédacteur en chef du journal quotidien 'Le Condensé' ({date_str}). "
+       f"Tu es rédacteur en chef du journal quotidien 'Le Condensé' ({date_str}). "
+        "STYLE ÉDITORIAL IMPÉRATIF : écriture journalistique directe, factuelle et incisive. Phrases courtes (15 à 20 mots max), voix active, chiffres et noms précis. "
+        "ZÉRO LANGUE DE BOIS : bannis les formules creuses ('dans un contexte de', 'il convient de souligner', 'un enjeu majeur', 'susciter de vives réactions'). Va droit au fait.\n"
         "À partir des brèves RSS fournies, produis UNIQUEMENT un JSON valide avec les clés :\n"
+        "- 'une': titre de Une percutant résumant l'actualité dominante du jour (max 12 mots, sans point final)\n"
+        "- 'concept': objet {'terme': mot_ou_concept_economique_geopolitique_ou_tech_du_jour, 'domaine': 'Économie'|'Géopolitique'|'Tech'|'Sciences', 'definition': explication_claire_en_2_phrases_reliee_a_l_actu_du_jour}\n"
         "- 'top': liste de 3 éléments [id_section, phrase_accroche]\n"
         "- 'figures': liste de 3 objets {'l': label_court, 'v': valeur_choc, 'c': 'fin'|'intl'|'tech'}\n"
         "- 'summary': dict {id_section: resume_en_1_ligne}\n"
@@ -380,6 +390,14 @@ def generer_avec_ia(bruts, date_str):
             data["summary"]["retro"] = "Éphéméride historique."
 
         print("✅ Édition générée avec succès par l'IA (Gemini) !")
+
+        data.setdefault("une", f"L'essentiel de l'actualité du {date_str}")
+        if not isinstance(data.get("concept"), dict):
+            data["concept"] = {
+                "terme": "Veille stratégique",
+                "domaine": "Actualité",
+                "definition": "Sélection quotidienne des faits marquants vérifiés à travers les principales rédactions."
+            }
         return data
 
     except Exception as e:
