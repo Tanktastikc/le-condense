@@ -337,7 +337,10 @@ def generer_avec_ia(bruts, date_str):
 
     # On garde 6 articles max avec un résumé court (80 car.) pour rester sous la limite gratuite de 8000 tokens
     condense = {
-        rub: [{"t": a["titre"], "r": a["resume"][:80], "u": a["lien"], "s": a["source"]} for a in arts[:6]]
+        rub: [
+            {"t": a["titre"], "r": a["resume"][:80], "u": a["lien"], "s": a["source"]}
+            for a in arts[:(12 if rub == "sport" else 6)]
+        ]
         for rub, arts in bruts_filtres.items()
     }
 
