@@ -97,7 +97,7 @@ def collecter_articles():
     for rubrique, urls in FLUX_RSS.items():
         articles = []
         vus = set()
-        limite_par_flux = 3 if rubrique == "Sport" else 12
+        limite_par_flux = 6 if rubrique == "Sport" else 12
         for url in urls:
             try:
                 flux = feedparser.parse(url)
@@ -116,7 +116,7 @@ def collecter_articles():
                     })
             except Exception:
                 continue
-        bruts[rubrique] = articles[:20]
+        bruts[rubrique] = articles[:(30 if rubrique == "Sport" else 20)]
     return bruts
 
 def chercher_retro_wikipedia():
@@ -316,7 +316,8 @@ def construire_secours(bruts):
         "summary": summary,
         "items": items,
     }
-def generer_avec_ia(bruts, date_str):
+
+  def generer_avec_ia(bruts, date_str):
     token = os.environ.get("GEMINI_API_KEY")
     if not token:
         print("⚠️ Aucun GEMINI_API_KEY trouvé -> bascule en mode RSS de secours.")
@@ -336,21 +337,43 @@ def generer_avec_ia(bruts, date_str):
             frais.append(a)
         bruts_filtres[rub] = frais if len(frais) >= 6 else (frais + [a for a in arts if a not in frais])
 
-    # On garde 6 articles max avec un résumé court (80 car.) pour rester sous la limite gratuite de 8000 tokens
+    if "Sport" in bruts_filtres:
+        mots_foot = ("foot", "ligue 1", "ligue 2", "psg", "om", "ol", "real madrid", "barça", "barcelone", "premier league", "champions league", "mercato", "ballon d'or", "mbappé", "bleus")
+        mots_basket = ("basket", "nba", "euroligue", "euroleague", "betclic élite", "wembanyama", "lebron", "curry", "lakers", "celtics")
+        mots_rugby = ("rugby", "top 14", "pro d2", "xv de france", "six nations", "champions cup", "dupont", "stade toulousain", "racing 92", "ubb")
+
+        foot_arts, basket_arts, rugby_arts, autres_arts = [], [], [], []
+        for a in bruts_filtres["Sport"]:
+            txt = (a["titre"] + " " + a["source"] + " " + a["lien"]).lower()
+            if any(m in txt for m in mots_basket):
+                basket_arts.append(a)
+            elif any(m in txt for m in mots_rugby):
+                rugby_arts.append(a)
+            elif any(m in txt for m in mots_foot):
+                foot_arts.append(a)
+            else:
+                autres_arts.append(a)
+
+        selection_sport = foot_arts[:3] + basket_arts[:1] + rugby_arts[:1] + autres_arts[:1]
+        if len(selection_sport) < 6:
+            reste = [a for a in (autres_arts[1:] + basket_arts[1:] + rugby_arts[1:] + foot_arts[3:]) if a not in selection_sport]
+            selection_sport += reste[: 6 - len(selection_sport)]
+
+        bruts_filtres["Sport"] = selection_sport
+
     condense = {
         rub: [
             {"t": a["titre"], "r": a["resume"][:80], "u": a["lien"], "s": a["source"]}
-            for a in arts[:(14 if rub == "Sport" else 6)]
+            for a in arts[:6]
         ]
         for rub, arts in bruts_filtres.items()
     }
+
     prompt = (
-       f"Tu es rédacteur en chef du journal quotidien 'Le Condensé' ({date_str}). "
+        f"Tu es rédacteur en chef du journal quotidien 'Le Condensé' ({date_str}). "
         "STYLE ÉDITORIAL IMPÉRATIF : écriture journalistique directe, factuelle et incisive. Phrases courtes (15 à 20 mots max), voix active, chiffres et noms précis. "
         "ZÉRO LANGUE DE BOIS : bannis les formules creuses ('dans un contexte de', 'il convient de souligner', 'un enjeu majeur', 'susciter de vives réactions'). Va droit au fait.\n"
         "À partir des brèves RSS fournies, produis UNIQUEMENT un JSON valide avec les clés :\n"
-        "- 'une': titre de Une percutant résumant l'actualité dominante du jour (max 12 mots, sans point final)\n"
-        "- 'concept': objet {'terme': mot_ou_concept_economique_geopolitique_ou_tech_du_jour, 'domaine': 'Économie'|'Géopolitique'|'Tech'|'Sciences', 'definition': explication_claire_en_2_phrases_reliee_a_l_actu_du_jour}\n"
         "- 'une': titre de Une percutant résumant l'actualité dominante du jour (max 12 mots, sans point final)\n"
         "- 'tonalite': qualifie l'ambiance de l'édition en 2 mots max avec un emoji (ex: '⚡ Chargée', '🔴 Tendue', '🚀 Tournant tech', '🌿 Calme')\n"
         "- 'citation': objet {'texte': phrase_choc_prononcee_dans_l_actu_du_jour, 'auteur': nom_et_fonction, 'contexte': sujet_en_5_mots}\n"
@@ -359,7 +382,7 @@ def generer_avec_ia(bruts, date_str):
         "- 'top': liste de 3 éléments [id_section, phrase_accroche]\n"
         "- 'figures': liste de 3 objets {'l': label_court, 'v': valeur_choc, 'c': 'fin'|'intl'|'tech'}\n"
         "- 'summary': dict {id_section: resume_en_1_ligne}\n"
-        "Génère EXACTEMENT 6 éléments par rubrique d'actualité (dont maximum 3 sur le football en priorité pour 'sport', complétés par 3 sur le basket, le rugby ou un événement mondial majeur). "
+        "Génère EXACTEMENT 6 éléments par rubrique d'actualité (en gardant tous les sujets fournis pour 'sport' : foot, basket, rugby et autre sport). "
         "- 'items': dict {id_section: [[tag, titre_clair, resume_2_phrases, url, source, pourquoi_ca_compte], ...]}. "
         "Si un sujet apparaît dans plusieurs sources, commence son tag par '🔥 Sujet majeur • '.\n"
         "RÈGLE ANTI-DOUBLON STRICTE : chaque sujet ne doit apparaître qu'UNE SEULE FOIS dans toute l'édition.\n"
