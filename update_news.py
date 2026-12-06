@@ -298,6 +298,9 @@ def construire_secours(bruts):
 
     return {
         "une": "L'essentiel de l'actualité du jour",
+        "tonalite": "📡 Mode secours",
+        "citation": {},
+        "a_surveiller": {},
         "concept": {
             "terme": "Flux RSS",
             "domaine": "Tech",
@@ -312,7 +315,6 @@ def construire_secours(bruts):
         "summary": summary,
         "items": items,
     }
-
 def generer_avec_ia(bruts, date_str):
     token = os.environ.get("GEMINI_API_KEY")
     if not token:
@@ -345,6 +347,11 @@ def generer_avec_ia(bruts, date_str):
         "ZÉRO LANGUE DE BOIS : bannis les formules creuses ('dans un contexte de', 'il convient de souligner', 'un enjeu majeur', 'susciter de vives réactions'). Va droit au fait.\n"
         "À partir des brèves RSS fournies, produis UNIQUEMENT un JSON valide avec les clés :\n"
         "- 'une': titre de Une percutant résumant l'actualité dominante du jour (max 12 mots, sans point final)\n"
+        "- 'concept': objet {'terme': mot_ou_concept_economique_geopolitique_ou_tech_du_jour, 'domaine': 'Économie'|'Géopolitique'|'Tech'|'Sciences', 'definition': explication_claire_en_2_phrases_reliee_a_l_actu_du_jour}\n"
+        "- 'une': titre de Une percutant résumant l'actualité dominante du jour (max 12 mots, sans point final)\n"
+        "- 'tonalite': qualifie l'ambiance de l'édition en 2 mots max avec un emoji (ex: '⚡ Chargée', '🔴 Tendue', '🚀 Tournant tech', '🌿 Calme')\n"
+        "- 'citation': objet {'texte': phrase_choc_prononcee_dans_l_actu_du_jour, 'auteur': nom_et_fonction, 'contexte': sujet_en_5_mots}\n"
+        "- 'a_surveiller': objet {'titre': signal_faible_ou_etude_ou_projet_de_loi_discret_mais_important, 'detail': pourquoi_ca_comptera_dans_6_mois_en_2_phrases}\n"
         "- 'concept': objet {'terme': mot_ou_concept_economique_geopolitique_ou_tech_du_jour, 'domaine': 'Économie'|'Géopolitique'|'Tech'|'Sciences', 'definition': explication_claire_en_2_phrases_reliee_a_l_actu_du_jour}\n"
         "- 'top': liste de 3 éléments [id_section, phrase_accroche]\n"
         "- 'figures': liste de 3 objets {'l': label_court, 'v': valeur_choc, 'c': 'fin'|'intl'|'tech'}\n"
@@ -388,6 +395,12 @@ def generer_avec_ia(bruts, date_str):
             data["items"]["retro"] = chercher_retro_wikipedia()
         if "summary" in data:
             data["summary"]["retro"] = "Éphéméride historique."
+
+        data.setdefault("tonalite", "📰 Actu du jour")
+        if not isinstance(data.get("citation"), dict):
+            data["citation"] = {}
+        if not isinstance(data.get("a_surveiller"), dict):
+            data["a_surveiller"] = {}
 
         print("✅ Édition générée avec succès par l'IA (Gemini) !")
 
