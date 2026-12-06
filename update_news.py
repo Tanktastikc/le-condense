@@ -485,6 +485,11 @@ def main():
     nouvelle_edition = {
         "id": date_id,
         "date": date_label,
+        "une": synthese.get("une", ""),
+        "tonalite": synthese.get("tonalite", ""),
+        "concept": synthese.get("concept", {}),
+        "citation": synthese.get("citation", {}),
+        "a_surveiller": synthese.get("a_surveiller", {}),
         "figures": synthese.get("figures", []),
         "top": synthese.get("top", []),
         "summary": synthese.get("summary", {}),
