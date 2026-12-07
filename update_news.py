@@ -129,13 +129,15 @@ def nettoyer_html(texte):
 
 def collecter_articles():
     bruts = {}
+    headers = {"User-Agent": "Mozilla/5.0 (compatible; LeCondenseBot/1.0; +https://github.com)"}
     for rubrique, urls in FLUX_RSS.items():
         articles = []
         vus = set()
         limite_par_flux = 6 if rubrique == "Sport" else 12
         for url in urls:
             try:
-                flux = feedparser.parse(url)
+                r = requests.get(url, headers=headers, timeout=10)
+                flux = feedparser.parse(r.content)
                 source = nettoyer_html(flux.feed.get("title", "")) or url.split("/")[2]
                 for entry in flux.entries[:limite_par_flux]:
                     titre = nettoyer_html(entry.get("title", ""))
@@ -149,8 +151,10 @@ def collecter_articles():
                         "lien": entry.get("link", ""),
                         "source": source[:32],
                     })
-            except Exception:
+            except Exception as err:
+                print(f"⚠️ Flux ignoré ({url}) : {err}")
                 continue
+        print(f"📥 {rubrique} : {len(articles)} brèves collectées")
         bruts[rubrique] = articles[:(30 if rubrique == "Sport" else 20)]
     return bruts
 
@@ -479,6 +483,7 @@ def generer_avec_ia(bruts, date_str):
         if rep is not None:
             print(f"STATUT : {rep.status_code} | BRUT : {repr(rep.text[:400])}")
         return construire_secours(bruts)
+        
 def generer_bilan_hebdo(editions, date_id, date_label):
     semaine = editions[-7:]
     if not semaine:
