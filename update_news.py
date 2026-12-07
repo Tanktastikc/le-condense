@@ -8,7 +8,8 @@ import urllib.parse
 import requests
 
 FLUX_RSS = {
-  "Intelligence Artificielle": [
+    # 1. Pointu -> Généraliste (Numérique & Sciences)
+    "Intelligence Artificielle": [
         "https://www.actuia.com/feed/",
         "https://www.numerama.com/tech/intelligence-artificielle/feed/",
         "https://www.lebigdata.fr/feed",
@@ -23,6 +24,14 @@ FLUX_RSS = {
         "https://www.futura-sciences.com/rss/actualites.xml",
         "https://www.sciencesetavenir.fr/rss.xml",
         "https://www.cite-espace.com/feed/",
+    ],
+
+    # 2. Pointu -> Généraliste (Culture, Histoire & Pop Culture)
+    "Savoirs & Histoire": [
+        "https://www.herodote.net/rss.php",
+        "https://www.lhistoire.fr/rss.xml",
+        "https://www.scienceshumaines.com/rss.xml",
+        "https://www.radiofrance.fr/franceculture/rss",
     ],
     "Jeux Vidéo & Pop Culture": [
         "https://www.jeuxvideo.com/rss/rss.xml",
@@ -39,8 +48,9 @@ FLUX_RSS = {
         "https://www.francetvinfo.fr/culture.rss",
         "https://www.lemonde.fr/culture/rss_full.xml",
         "https://www.telerama.fr/rss/une.xml",
-        "https://www.radiofrance.fr/franceculture/rss",
     ],
+
+    # 3. Sport & Économie
     "Sport": [
         "https://dwh.lequipe.fr/api/edito/rss?path=/Football",
         "https://www.basketusa.com/feed/",
@@ -56,31 +66,56 @@ FLUX_RSS = {
         "https://www.latribune.fr/feed.xml",
         "https://www.lesechos.fr/rss/rss_une.xml",
     ],
+
+    # 4. Pointu -> Généraliste (France, Politique & Justice)
+    "Politique & Institutions": [
+        "https://www.lemonde.fr/politique/rss_full.xml",
+        "https://www.publicsenat.fr/feed",
+        "https://www.francetvinfo.fr/politique.rss",
+        "https://www.vie-publique.fr/actualites/rss.xml",
+    ],
+    "Justice & Société": [
+        "https://www.lemonde.fr/societe/rss_full.xml",
+        "https://www.francetvinfo.fr/faits-divers/justice-proces.rss",
+        "https://www.liberation.fr/arc/outboundfeeds/rss-all/category/societe/?outputType=xml",
+        "https://www.dalloz-actualite.fr/rss.xml",
+    ],
     "France": [
         "https://www.francetvinfo.fr/france.rss",
-        "https://www.lemonde.fr/politique/rss_full.xml",
         "https://www.lefigaro.fr/rss/figaro_actualites.xml",
         "https://www.20minutes.fr/feeds/rss-france.xml",
+    ],
+
+    # 5. Pointu -> Généraliste (International)
+    "Géopolitique & Défense": [
+        "https://www.opex360.com/feed/",
+        "https://www.courrierinternational.com/feed/all/rss.xml",
+        "https://www.iris-france.org/feed/",
+        "https://www.lemonde.fr/geopolitique/rss_full.xml",
     ],
     "Monde": [
         "https://www.francetvinfo.fr/monde.rss",
         "https://www.lemonde.fr/international/rss_full.xml",
         "https://www.rfi.fr/fr/monde/rss",
         "https://www.france24.com/fr/rss",
-    ], 
+    ],
 }
 
 SECTIONS_META = [
     {"id": "monde", "label": "Monde", "icon": "🌍", "cls": "intl"},
+    {"id": "geopolitique", "label": "Géopolitique & Défense", "icon": "🌐", "cls": "agenda"},
     {"id": "france", "label": "France", "icon": "🇫🇷", "cls": "pol"},
     {"id": "economie", "label": "Économie", "icon": "💶", "cls": "fin"},
     {"id": "sport", "label": "Sport", "icon": "⚽", "cls": "foot"},
+    {"id": "politique", "label": "Politique & Institutions", "icon": "🏛️", "cls": "pol"},
+    {"id": "justice", "label": "Justice & Société", "icon": "⚖️", "cls": "soc"},
     {"id": "tech", "label": "Tech", "icon": "💻", "cls": "tech"},
     {"id": "ia", "label": "Intelligence Artificielle", "icon": "🤖", "cls": "tech"},
     {"id": "sciences", "label": "Sciences & Espace", "icon": "🚀", "cls": "sci"},
     {"id": "jv", "label": "Jeux Vidéo & Pop Culture", "icon": "🎮", "cls": "cult"},
     {"id": "musique", "label": "Musique & Sorties", "icon": "🎵", "cls": "cult"},
     {"id": "culture", "label": "Culture", "icon": "🎭", "cls": "soc"},
+    {"id": "savoirs", "label": "Savoirs & Histoire", "icon": "📜", "cls": "pa"},
     {"id": "retro", "label": "Rétro", "icon": "🕰️", "cls": "soc"},
 ]
 
