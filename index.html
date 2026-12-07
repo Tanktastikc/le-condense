@@ -205,7 +205,59 @@ footer{font:12px system-ui,sans-serif;color:var(--mute);margin-top:24px;border-t
   padding-top: 12px;
   padding-bottom: 14px;
 }
+:root[data-theme="paper"] .une-box p::first-letter {
+  float: left;
+  font-size: 2.6em;
+  line-height: 0.85;
+  padding-right: 8px;
+  padding-top: 2px;
+  font-weight: 700;
+  color: var(--acc);
+}
+:root[data-theme="paper"] p,
+:root[data-theme="paper"] .resume {
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+:root[data-theme="paper"] header::after {
+  content: "QUOTIDIEN D’INFORMATION SYNTHÉTIQUE  •  ÉDITION DU MATIN  •  PRIX : 0,00 €";
+  display: block;
+  margin-top: 10px;
+  padding-top: 6px;
+  border-top: 1px solid var(--ink);
+  font: 600 10px/1 system-ui, sans-serif;
+  letter-spacing: 0.14em;
+  text-align: center;
+  color: var(--mute);
+}
+/* Ornements typographiques d'imprimerie entre les grands blocs */
+:root[data-theme="paper"] .une-box::after,
+:root[data-theme="paper"] .quote-box::after {
+  content: "— ✦ —";
+  display: block;
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: 0.25em;
+  color: var(--mute);
+  margin-top: 10px;
+}
 
+:root[data-theme="paper"] .radar-box {
+  position: relative;
+  margin-bottom: 28px;
+}
+
+:root[data-theme="paper"] .radar-box::after {
+  content: "❧";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -24px;
+  text-align: center;
+  font-size: 16px;
+  color: var(--mute);
+}
 :root[data-theme="paper"] h1 {
   letter-spacing: -0.02em;
   text-shadow: 0 1px 0 rgba(255, 255, 255, 0.65);
