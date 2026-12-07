@@ -187,6 +187,67 @@ footer{font:12px system-ui,sans-serif;color:var(--mute);margin-top:24px;border-t
 .tabs::-webkit-scrollbar,#nav::-webkit-scrollbar{display:none}
 .tab,#nav > *{flex-shrink:0;white-space:nowrap}
 .tab-arrow{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:50%;width:30px;height:30px;display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0;font-weight:bold}
+
+/* === RENDU PAPIER JOURNAL AUTHENTIQUE === */
+:root[data-theme="paper"] body {
+  background-color: #ede3cf;
+  background-image:
+    radial-gradient(rgba(90, 70, 45, 0.065) 1px, transparent 0),
+    linear-gradient(to bottom, rgba(255, 252, 244, 0.35), rgba(215, 198, 170, 0.3));
+  background-size: 13px 13px, 100% 100%;
+  font-family: Georgia, "Times New Roman", serif !important;
+}
+
+/* En-tête façon une de quotidien avec filet double haut et bas */
+:root[data-theme="paper"] header {
+  border-top: 3px double var(--ink);
+  border-bottom: 3px double var(--ink);
+  padding-top: 12px;
+  padding-bottom: 14px;
+}
+
+:root[data-theme="paper"] h1 {
+  letter-spacing: -0.02em;
+  text-shadow: 0 1px 0 rgba(255, 255, 255, 0.65);
+}
+
+/* Angles droits d'imprimerie à la place des cartes arrondies d'appli */
+:root[data-theme="paper"] .k,
+:root[data-theme="paper"] .une-box,
+:root[data-theme="paper"] .concept-box,
+:root[data-theme="paper"] .quote-box,
+:root[data-theme="paper"] .radar-box,
+:root[data-theme="paper"] section,
+:root[data-theme="paper"] details,
+:root[data-theme="paper"] .watch-box,
+:root[data-theme="paper"] .top-box {
+  border-radius: 2px !important;
+  box-shadow: none !important;
+  background-color: rgba(249, 243, 231, 0.85);
+}
+
+/* Filets horizontaux façon colonnes de presse */
+:root[data-theme="paper"] .une-box {
+  border-left: none;
+  border-top: 2px solid var(--acc);
+  border-bottom: 2px solid var(--acc);
+}
+
+:root[data-theme="paper"] .quote-box {
+  border-left: none;
+  border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+}
+
+/* Boutons, pilules et filtres façon étiquettes d'archive */
+:root[data-theme="paper"] button,
+:root[data-theme="paper"] select,
+:root[data-theme="paper"] input,
+:root[data-theme="paper"] .pill-stat,
+:root[data-theme="paper"] .tone-pill,
+:root[data-theme="paper"] .concept-badge {
+  border-radius: 3px !important;
+}
 </style>
 </head>
 <body>
