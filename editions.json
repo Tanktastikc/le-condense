@@ -5890,6 +5890,787 @@
         ]
       },
       "footer": "Généré automatiquement le 10/12/2026 à 06:25 UTC."
+    },
+    {
+      "id": "2026-12-11",
+      "date": "Édition du 11/12/2026",
+      "une": "L'IA militaire française décolle pendant que le Texas freine les centres de données",
+      "tonalite": "⚡ Sous tension",
+      "concept": {
+        "terme": "Programmation dans l'espace des poids",
+        "domaine": "Tech",
+        "definition": "Technique permettant à une intelligence artificielle de modifier directement les paramètres internes d'un autre modèle pour corriger ses erreurs. Cette méthode bouleverse l'optimisation logicielle en s'affranchissant du réentraînement complet des réseaux de neurones."
+      },
+      "citation": {
+        "texte": "Ce qui est inacceptable, c'est que le parquet était à 100 % de ses effectifs",
+        "auteur": "Gérald Darmanin, auditionné au Sénat",
+        "contexte": "Défaillances dans l'affaire Lyhanna"
+      },
+      "a_surveiller": {
+        "titre": "Le programme allemand de satellites inspecteurs et d'armes spatiales",
+        "detail": "Berlin initie une course aux armements orbitaux face aux manœuvres jugées inamicales de puissances rivales. Cette militarisation accrue de l'espace redéfinira l'équilibre des forces de défense européennes d'ici six mois."
+      },
+      "figures": [
+        {
+          "l": "SDF recensés",
+          "v": "343 000",
+          "c": "fin"
+        },
+        {
+          "l": "Rachat M6",
+          "v": "1,9 Md€",
+          "c": "fin"
+        },
+        {
+          "l": "Âge Don McLean",
+          "v": "81 ans",
+          "c": "intl"
+        }
+      ],
+      "top": [
+        [
+          "ia",
+          "Une IA militaire française vole à Mont-de-Marsan pour préparer 2040."
+        ],
+        [
+          "politique",
+          "La Cour de cassation fixe au 4 mars le pourvoi de Marine Le Pen."
+        ],
+        [
+          "sport",
+          "Les joueurs du PSG et du PFC divisent la capitale entre Ouest et Est."
+        ]
+      ],
+      "summary": {
+        "ia": "L'armée française teste l'IA à Mont-de-Marsan pendant que Meta décode l'IRM.",
+        "tech": "Amazon s'associe à Terran R et TF1 relance son projet de rachat de M6.",
+        "sciences": "L'espace et la santé font face à des crises climatiques et technologiques.",
+        "savoirs": "Les seniors portent la vie associative et le bénévolat en France.",
+        "jv": "Les Game Awards 2026 dévoilent des blockbusters et des suites très attendues.",
+        "musique": "Disparition de Don McLean et triomphe d'Orelsan à l'Accor Arena.",
+        "culture": "Le Parlement adopte une loi pour soutenir la filière cinématographique.",
+        "sport": "Le PSG et le PFC s'opposent, l'OL gagne et la Champions Cup reprend.",
+        "economie": "L'INSEE publie un chiffre alarmant de 343 000 sans-domicile en France.",
+        "politique": "Le sort de Marine Le Pen se joue devant la justice et la Cour de cassation.",
+        "justice": "Un Palestinien de Cisjordanie obtient le statut de réfugié en France.",
+        "france": "Des incidents émaillent les tentatives de blocage de lycées à Toulouse.",
+        "geopolitique": "La Grande-Bretagne et l'Allemagne renforcent leurs arsenaux technologiques.",
+        "monde": "L'Allemagne s'enfonce dans une crise politique majeure sous Friedrich Merz.",
+        "retro": "Éphéméride historique."
+      },
+      "items": {
+        "ia": [
+          [
+            "WSP-Harness",
+            "WSP-Harness réécrit directement les poids d'une IA",
+            "Le MIT CSAIL a présenté un outil permettant de corriger un modèle en modifiant ses paramètres internes. Cette approche s'affranchit du réentraînement classique.",
+            "https://www.actuia.com/actualite/wsp-harness-aide-une-ia-a-corriger-un-autre-modele-en-reecrivant-directly-ses-poids/",
+            "ActuIA",
+            "Elle accélère drastiquement la correction des modèles."
+          ],
+          [
+            "Meta FAIR",
+            "Meta reconstitue des films depuis l'IRM cérébrale",
+            "Le Brain Perception Decoder recrée images, sons et dialogues à partir de l'activité cérébrale. Une percée majeure validée avec l'ENS et l'Insep.",
+            "https://www.actuia.com/actualite/meta-fair-reconstruit-limage-le-son-et-les-dialogues-de-films-a-partir-de-lirm/",
+            "ActuIA",
+            "Ouvre la voie au décodage direct de la pensée."
+          ],
+          [
+            "Microsoft",
+            "Microsoft et le faux mythe du neuralese",
+            "Brad Smith évoquait un langage spontané entre agents d'IA, vite démenti par la réalité technique. Les modèles ne créent pas encore de dialecte autonome.",
+            "https://www.actuia.com/actualite/les-agents-dia-nont-pas-invente-le-neuralese-dont-parle-microsoft/",
+            "ActuIA",
+            "Remet les pendules à l'heure sur les capacités réelles des agents."
+          ],
+          [
+            "Mollie",
+            "Le transformer antifraude de Mollie surclasse LightGBM",
+            "L'outil Chopper de Mollie surpasse les modèles traditionnels sur un même volume de paiements. L'architecture transformer s'impose dans la sécurité financière.",
+            "https://www.actuia.com/actualite/le-transformer-antifraude-de-mollie-bat-un-lightgbm-qui-voyait-les-memes-paiements/",
+            "ActuIA",
+            "Redéfinit les standards de détection des fraudes bancaires."
+          ],
+          [
+            "🔥 Sujet majeur • IA Militaire",
+            "L'armée française fait voler une IA militaire à Mont-de-Marsan",
+            "Un avion de 1990 modernisé intègre des briques d'intelligence artificielle. L'armée de l'Air prépare activement les conflits de haute intensité de 2040.",
+            "https://www.numerama.com/tech/2397187-un-avion-de-1990-pour-preparer-la-guerre-de-2040-lia-militaire-francaise-decolle-a-mont-de-marsan.html",
+            "Numerama",
+            "Marque le passage à l'ère des combats assistés par algorithmes."
+          ],
+          [
+            "Radio France",
+            "Luc Julia rempile pour cinq ans à Radio France",
+            "L'Arcom a reconduit le cofondateur de Siri au conseil d'administration. Sa voix comptera dans la stratégie numérique du groupe public.",
+            "https://www.numerama.com/tech/2397823-cinq-ans-de-plus-a-radio-france-pour-luc-julia-le-cofondateur-de-siri-qui-na-pas-cofonde-siri.html",
+            "Numerama",
+            "Garantit une expertise technologique de pointe au sommet de l'audiovisuel."
+          ]
+        ],
+        "tech": [
+          [
+            "Amazon",
+            "Amazon parie sur la fusée Terran R pour ses satellites",
+            "Face à la pénurie de lanceurs, le géant du e-commerce réserve 28 tirs d'un engin encore inédit. Un pari audacieux pour sa constellation Kuiper.",
+            "https://www.numerama.com/sciences/2398159-des-satellites-prets-trop-peu-de-lanceurs-amazon-sen-remet-a-la-fusee-terran-r-qui-n-a-pas-encore-vole.html",
+            "Numerama",
+            "Conditionne le déploiement mondial de l'internet spatial d'Amazon."
+          ],
+          [
+            "Cyberguerre",
+            "Une faille expose les passeports de six pays via Bing",
+            "Un chercheur a piraté les systèmes d'immigration mondiaux grâce à une simple recherche en ligne. La faille touchait même les données d'Emmanuel Macron.",
+            "https://www.numerama.com/cyberguerre/2398003-invraisemblable-parti-dune-simple-recherche-bing-il-pirate-les-systemes-dimmigration-de-6-pays-et-tombe-entre-autres-sur-une-demande-de-visa-demmanuel-macron.html",
+            "Numerama",
+            "Met en lumière la vulnérabilité critique des infrastructures étatiques."
+          ],
+          [
+            "Stellantis",
+            "Stellantis marie le design italien et la techno Huawei pour Maserati",
+            "Le groupe automobile officialise une alliance stratégique pour relancer la marque au trident. L'électronique chinoise s'associe au luxe transalpin.",
+            "https://www.numerama.com/vroom/2398029-design-italien-techno-huawei-letrange-plan-de-stellantis-pour-sauver-maserati.html",
+            "Numerama",
+            "Dessine la nouvelle cartographie des alliances industrielles."
+          ],
+          [
+            "TF1",
+            "TF1 lance une OPA de 1,9 milliard d'euros pour racheter M6",
+            "Quatre ans après l'échec de leur fusion, Bouygues repart à l'assaut du groupe concurrent. Le paysage audiovisuel français s'apprête à être bouleversé.",
+            "https://www.numerama.com/pop-culture/2397761-tf1-veut-racheter-m6-pour-19-milliard-deuros-quarrivera-t-il-aux-chaines-et-au-streaming.html",
+            "Numerama",
+            "Crée un géant français ultra-dominant de la télévision et du streaming."
+          ],
+          [
+            "Cyberharcèlement",
+            "Les familles et la justice en ultra-vigilance face au harcèlement en ligne",
+            "Insultes et divulgation d'adresses privées poussent les autorités à renforcer les sanctions. La lutte s'organise face à la pression constante des réseaux.",
+            "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-on-est-en-ultra-vigilance-en-permanence-comment-les-parents-et-la-justice-tentent-de-lutter-contre-le-harcelement-en-ligne_8302191.html#xtor=RSS-3-%5Binternet%5D",
+            "franceinfo- Tech / Web",
+            "Façonne le cadre légal de la protection des mineurs connectés."
+          ],
+          [
+            "Politique",
+            "Des messages antisémites repérés sur les comptes de Mélenchon",
+            "Des révélations de Mediapart pointent des relais problématiques sur les réseaux sociaux du leader politique. L'affaire secoue la campagne en cours.",
+            "https://www.franceinfo.fr/politique/melenchon/une-erreur-troublante-les-messages-antisemites-relayes-sur-des-comptes-de-jean-luc-melenchon-interrogent_8324286.html#xtor=RSS-3-%5Binternet%5D",
+            "franceinfo- Tech / Web",
+            "Impacte directement la stratégie de communication de la France Insoumise."
+          ]
+        ],
+        "sciences": [
+          [
+            "Santé Mentale",
+            "Cinq conseils pour alléger un esprit saturé de tâches",
+            "La surcharge mentale professionnelle persiste bien après la fermeture du bureau. Des méthodes simples permettent de couper le flux incessant des pensées.",
+            "https://www.futura-sciences.com/sante/actualites/travail-36-onglets-ouverts-votre-ordi-votre-tete-deborde-taches-inachevees-cinq-conseils-retrouver-esprit-plus-leger-140031/#xtor%3DRSS-8",
+            "Futura Sciences",
+            "Lutte contre l'épuisement professionnel chronique."
+          ],
+          [
+            "Mobilité",
+            "Un fauteuil roulant tout-terrain conçu avec BMW",
+            "Capable de gravir des marches et de rouler à 40 km/h, ce fauteuil redéfinit le handicap. Sa conception associe ergonomie avancée et puissance mécanique.",
+            "https://www.futura-sciences.com/tech/actualites/mobilite-futur-il-peut-monter-escaliers-rouler-pres-40-km-h-redresser-son-utilisateur-voici-fauteuil-roulant-imagine-bmw-140079/#xtor%3DRSS-8",
+            "Futura Sciences",
+            "Apporte une rupture technologique majeure dans l'accessibilité urbaine."
+          ],
+          [
+            "Environnement",
+            "Mortalité massive de la faune marine au Costa Rica et au Pérou",
+            "Des milliers de crabes et d'otaries retrouvés sans vie inquiètent la communauté scientifique. Une crise écologique d'ampleur planétaire est redoutée.",
+            "https://www.futura-sciences.com/planete/actualites/animaux-plages-couvertes-crabes-morts-costa-rica-milliers-otaries-echouees-perou-scientifiques-redoutent-crise-bien-plus-vaste-139875/#xtor%3DRSS-8",
+            "Futura Sciences",
+            "Témoigne de la fragilité accrue des écosystèmes marins."
+          ],
+          [
+            "Génétique",
+            "Deux chats ouvrent la voie à l'étude d'une maladie humaine",
+            "Atteints d'une anomalie rare de longueur des pattes, ces félins aident la recherche médicale. La génétique compare des pathologies interespèces.",
+            "https://www.futura-sciences.com/planete/actualites/chat-gary-shaggy-avaient-pattes-trop-longues-ces-deux-chats-sont-premiers-atteints-maladie-humaine-k8p9-139976/#xtor%3DRSS-8",
+            "Futura Sciences",
+            "Accélère la compréhension des maladies génétiques rares."
+          ],
+          [
+            "Conso",
+            "La trottinette Todimart T3 s'affiche à prix réduit",
+            "Ce modèle léger vise à désengorger les trajets urbains quotidiens des travailleurs pressés. Les promotions de fin d'année dynamisent le secteur.",
+            "https://www.futura-sciences.com/conso/bons-plans/guides-velos-trottinettes-simplifiez-vos-trajets-urbains-cette-legere-trottinette-electrique-todimart-t3-prix-casse-12125/#xtor%3DRSS-8",
+            "Futura Sciences",
+            "Soutient l'adoption des mobilités douces en ville."
+          ],
+          [
+            "High-Tech",
+            "La tablette Xiaomi Redmi Pad 2 cible les foyers",
+            "Proposée sous la barre des 180 euros, elle équipe les familles en quête de divertissement multimédia. Son positionnement tarifaire agresse la concurrence.",
+            "https://www.futura-sciences.com/conso/bons-plans/guides-pc-tablettes-cette-tablette-xiaomi-redmi-pad-2-utile-toute-famille-moins-180-avant-fetes-12122/#xtor%3DRSS-8",
+            "Futura Sciences",
+            "Démocratise l'accès aux tablettes tactiles performantes."
+          ]
+        ],
+        "savoirs": [
+          [
+            "Colloque",
+            "Les soignants se mobilisent contre la maltraitance des aînés",
+            "Le 36e colloque AFAR met en lumière les angles morts de la psychogériatrie. La prise en charge des personnes âgées vulnérables est réévaluée.",
+            "https://www.scienceshumaines.com/agenda/36e-colloque-afar-violences-faites-aux-vieux-et-angles-morts-en-psychogeriatrie-les",
+            "Sciences Humaines",
+            "Améliore les protocoles de soin en milieu gériatrique."
+          ],
+          [
+            "Associations",
+            "Les retraités font battre le cœur associatif de Versailles",
+            "Quarante-trois pour cent des associations locales manquent de petites mains. Sans l'engagement des seniors, le tissu social s'effondrerait.",
+            "https://www.radiofrance.fr/franceculture/podcasts/l-info-de-france-culture/sans-les-seniors-il-n-y-aurait-pas-de-vie-associative-les-retraites-font-vivre-les-associations-versaillaises-3101838",
+            "France Culture",
+            "Souligne le rôle indispensable des retraités dans la cohésion locale."
+          ],
+          [
+            "Écologie",
+            "Les mangroves des Antilles menacées selon l'UICN",
+            "La Liste rouge évalue le déclin critique des forêts marécageuses antillaises. L'érosion côtière et l'activité humaine sapent ces remparts naturels.",
+            "https://www.radiofrance.fr/franceculture/podcasts/avec-sciences/les-mangroves-des-antilles-francaises-en-danger-selon-la-liste-rouge-de-l-uicn-4051523",
+            "France Culture",
+            "Exige des mesures de protection environnementale d'urgence."
+          ],
+          [
+            "Sécurité IA",
+            "Comment auditer la confidentialité des grands modèles ?",
+            "ChatGPT ou Claude font face à des exigences accrues de protection des données. Les chercheurs développent de nouveaux protocoles d'évaluation.",
+            "https://www.radiofrance.fr/franceculture/podcasts/les-chantiers-de-la-recherche/comment-evalue-t-on-la-confidentialite-des-modeles-d-ia-3278560",
+            "France Culture",
+            "Fixe les limites réglementaires de l'utilisation des données personnelles."
+          ],
+          [
+            "Géopolitique",
+            "La traque sans fin des journalistes en Afrique de l'Ouest",
+            "Les services de sécurité guinéens poursuivent les opposants et journalistes jusque dans l'exil. La liberté de la presse subit un recul méthodique.",
+            "https://www.radiofrance.fr/franceculture/podcasts/grand-reportage/pourchasses-jusque-dans-l-exil-la-traque-sans-fin-des-journalistes-ouest-africains-3465266",
+            "France Culture",
+            "Documente la persécution transfrontalière des acteurs de l'information."
+          ],
+          [
+            "Poésie",
+            "Pomme célèbre l'amour astronomique de Sébastien B. Gagnon",
+            "La chanteuse met en lumière le recueil québécois \"Mèche\" paru en 2016. La poésie contemporaine explore les liens entre intime et cosmos.",
+            "https://www.radiofrance.fr/franceculture/podcasts/l-instant-poesie/meche-de-sebastien-b-gagnon-amour-astronomique-4073981",
+            "France Culture",
+            "Enrichit la diffusion littéraire francophone sur les ondes."
+          ]
+        ],
+        "jv": [
+          [
+            "BioShock",
+            "Judas éclipse le remake de BioShock avec son gameplay",
+            "Attendu comme le digne héritier spirituel, le titre de Ken Levine vole la vedette. Son univers et ses mécaniques s'imposent haut la main.",
+            "https://www.jeuxvideo.com/news/2119784/judas-et-son-gameplay-volent-la-vedette-au-remake-de-bioshock.htm",
+            "Jeuxvideo.com",
+            "Redéfinit les attentes pour le genre du FPS narratif."
+          ],
+          [
+            "Warrants",
+            "Des vétérans signent Warrants, un thriller solo tactique",
+            "Issus de Call of Duty et Dead Space, les développeurs dévoilent un jeu sombre. L'univers de Ready or Not se transpose en solo narratif.",
+            "https://www.jeuxvideo.com/news/2119782/warrants-des-anciens-de-call-of-duty-et-dead-space-devoilent-un-thriller-solo-dans-l-univers-de-ready-or-not.htm",
+            "Jeuxvideo.com",
+            "Renouvelle l'offre des jeux de tir tactiques en solo."
+          ],
+          [
+            "God of War",
+            "God of War Laufey dévoile ses mécaniques de jeu",
+            "Attendu le 20 mai 2027 sur PS5, le jeu détaille l'histoire de Kratos et sa compagne. Les premières séquences de gameplay rassurent les fans.",
+            "https://www.jeuxvideo.com/news/2119776/god-of-war-laufey-devoile-son-histoire-avec-du-gameplay-attention-kratos-revient.htm",
+            "Jeuxvideo.com",
+            "Sera l'un des mastodontes de la fin de vie de la PS5."
+          ],
+          [
+            "Exodus",
+            "Exodus s'affirme comme le successeur spirituel de Mass Effect",
+            "Les concepteurs originaux lèvent le voile sur un trailer spatial époustouflant. Le jeu est d'ores et déjà jouable pour les plus chanceux.",
+            "https://www.jeuxvideo.com/news/2119770/ce-jeu-est-le-digne-heritier-de-mass-effect-exodus-devoile-un-trailer-qui-fait-rever-aux-game-awards.htm",
+            "Jeuxvideo.com",
+            "Comble le vide laissé par la franchise spatiale d'EA."
+          ],
+          [
+            "FromSoftware",
+            "The Duskbloods sortira en exclusivité sur Nintendo Switch 2",
+            "Le nouveau titre des créateurs d'Elden Ring trouve enfin sa fenêtre de sortie. Hidetaka Miyazaki parie sur la future console de Nintendo.",
+            "https://www.jeuxvideo.com/news/2119765/the-duskbloods-enfin-une-date-de-sortie-pour-the-nouveau-jeu-des-createurs-d-elden-ring-en-exclusivite-sur-nintendo-switch-2.htm",
+            "Jeuxvideo.com",
+            "Assure un argument de vente massif pour la Switch 2."
+          ],
+          [
+            "Capcom",
+            "Le créateur de Resident Evil dévoile Project Sanguis",
+            "Shinji Mikami frappe fort aux Game Awards avec un jeu d'action-horreur sanglant. Le maître du genre revient à ses premiers amours.",
+            "https://www.jeuxvideo.com/news/2119760/project-sanguis-le-createur-de-resident-evil-devoile-un-nouveau-jeu-d-action-horreur-sanglant.htm",
+            "Jeuxvideo.com",
+            "Garantit des frissons aux amateurs de survival-horror."
+          ]
+        ],
+        "musique": [
+          [
+            "Disparition",
+            "Don McLean, interprète d'American Pie, s'éteint à 81 ans",
+            "Le chanteur américain a succombé à une crise cardiaque. Son tube légendaire et la chanson \"Vincent\" ont marqué l'histoire de la folk.",
+            "https://www.franceinfo.fr/culture/musique/don-mclean-le-chanteur-du-tube-american-pie-est-mort-a-l-age-de-81-ans_8324553.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo",
+            "Prive la scène musicale internationale d'une de ses figures tutélaires."
+          ],
+          [
+            "Orelsan",
+            "Orelsan fait salle comble pour sa première à l'Accor Arena",
+            "Le rappeur entame une série historique de quinze concerts consécutifs à Bercy. Le public répond présent pour un show d'une prodigieuse intensité.",
+            "https://www.franceinfo.fr/culture/musique/orelsan-fait-salle-comble-pour-sa-premiere-date-l-accor-arena_8324277.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo",
+            "Confirme la domination absolue de l'artiste sur le rap français."
+          ],
+          [
+            "Insolite",
+            "L'orchestre des Fo'Plafonds joue avec des objets de récupération",
+            "Bouteilles et arrosoirs remplacent les instruments traditionnels à Cholet. Cette fanfare alternative revisite les plus grands classiques musicaux.",
+            "https://www.franceinfo.fr/societe/bouteilles-arrosoir-chaises-l-orchestre-des-fo-plafonds-joue-les-plus-grands-tubes-avec-des-objets-de-recup_8323782.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo",
+            "Illustre avec humour la valorisation du recyclage par l'art."
+          ],
+          [
+            "Concert",
+            "Orelsan régale ses fans pour le coup d'envoi parisien",
+            "Pendant plus de deux heures, le rappeur normand a enflammé la salle de Bercy. C'est le premier acte d'une série de quinze dates événementielles.",
+            "https://www.franceinfo.fr/culture/musique/orelsan/reportage-il-a-regale-tout-le-monde-pour-le-premier-concert-de-ses-quinze-concerts-parisiens-orelsan-enchante-son-public_8319633.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo",
+            "Marque durablement l'histoire des résidences artistiques en France."
+          ],
+          [
+            "Actu",
+            "L'AfD au pouvoir en Allemagne et le record d'Orelsan",
+            "L'actualité européenne est dominée par le séisme politique allemand tandis que la culture célèbre Bercy. Le podcast de la rédaction fait le point.",
+            "https://www.franceinfo.fr/replay-radio/ca-dit-quoi/podcast-l-afd-officiellement-au-pouvoir-les-ia-parlent-entre-elles-et-le-record-d-orelsan-ca-dit-quoi-ce-9-decembre_8311764.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo",
+            "Synthétise les contrastes politiques et culturels du moment."
+          ],
+          [
+            "Partenariat",
+            "Himra lance le programme Alive avec Booska-P et l'EFS",
+            "Le rappeur inaugure une initiative citoyenne en faveur du don de sang. La culture urbaine se mobilise pour une grande cause sanitaire.",
+            "https://www.booska-p.com/musique/himra-inaugure-alive-nouveau-programme-de-booska-p-et-de-letablissement-francais-du-sang/",
+            "Booska-P",
+            "Mobilise la communauté hip-hop autour d'un enjeu de santé publique."
+          ]
+        ],
+        "culture": [
+          [
+            "Cantines",
+            "Dans les coulisses d'une cuisine centrale en Seine-Saint-Denis",
+            "Près de 3 000 repas quotidiens sont préparés pour les collégiens du département. La qualité des cantines scolaires fait l'objet d'un suivi accru.",
+            "https://www.franceinfo.fr/culture/cuisine/cantine-scolaire-les-coulisses-d-une-cuisine-centrale-en-seine-saint-denis_8324184.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo",
+            "Garantit l'accès à une alimentation saine pour les élèves."
+          ],
+          [
+            "Solidarité",
+            "Des distributions de cadeaux pour les familles les plus pauvres",
+            "Trente-six pour cent des foyers défavorisés ne pourront rien offrir à Noël. Des associations s'organisent pour parer à cette détresse sociale.",
+            "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/ca-nous-fait-du-bien-des-distributions-de-cadeaux-pour-les-familles-les-plus-pauvres_8323695.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo",
+            "Atténue les fractures économiques pendant les fêtes de fin d'année."
+          ],
+          [
+            "Insolite",
+            "Elle transforme les corvées de son copain en missions GTA",
+            "Inspirée par GTA VI, une développeuse a gamifié le quotidien de son compagnon. Une application détourne les tâches ménagères en quêtes virtuelles.",
+            "https://www.franceinfo.fr/culture/jeux-video/gta-vi/une-developpeuse-transforme-les-corvees-de-son-copain-en-missions-gta_8323959.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo",
+            "Tire profit de la culture pop pour réinventer la vie domestique."
+          ],
+          [
+            "Édition",
+            "Pas d'accord entre éditeurs sur l'affaire Grasset",
+            "Le SNE refuse de créer une clause de confiance automatique pour protéger les auteurs. Les écrivains réclament des garanties en cas de rachat.",
+            "https://www.franceinfo.fr/culture/livres/affaire-grasset-pas-d-accord-entre-les-editeurs-sur-la-creation-d-une-clause-de-confiance-ouverte-aux-auteurs-en-cas-de-changement-d-actionnaire-ou-de-ligne-editoriale_8323965.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo",
+            "Laisse planer l'incertitude sur la liberté éditoriale des auteurs."
+          ],
+          [
+            "Cinéma",
+            "Le Parlement vote une loi de soutien au cinéma et aux cartes illimitées",
+            "Le texte voté au Parlement réforme l'encadrement des abonnements de cinéma. La filière française bénéficie d'un nouveau cadre réglementaire.",
+            "https://www.franceinfo.fr/culture/cinema/le-parlement-adopte-une-proposition-de-loi-pour-soutenir-la-filiere-cinematographique-francaise-reformant-notamment-l-encadrement-des-cartes-d-acces-illimite_8323728.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo",
+            "Sécurise le modèle économique des exploitants de salles obscures."
+          ],
+          [
+            "Animation",
+            "Le jeu vidéo français Road 96 adapté en film d'animation",
+            "Fort de quatre millions de joueurs, le titre à succès passera par la case grand écran. Un studio français s'empare de cette péroraison narrative.",
+            "https://www.franceinfo.fr/culture/jeux-video/info-radio-france-le-jeu-video-francais-road-96-va-devenir-un-film-d-animation-realise-par-un-studio-francais_8323851.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo",
+            "Confirme la vitalité des studios hexagonaux dans la transmédialité."
+          ]
+        ],
+        "sport": [
+          [
+            "Football",
+            "Le PSG à l'Ouest et le PFC à l'Est : deux vies parisiennes",
+            "Les joueurs des deux clubs phares de la capitale fréquentent des quartiers bien distincts. Une fracture géographique sépare les deux visions du foot parisien.",
+            "https://www.lequipe.fr/Football/Article/Les-joueurs-du-psg-a-l-ouest-ceux-du-pfc-a-l-est-une-meme-ville-mais-deux-modes-de-vie/1749863#at_medium=RSS_feeds",
+            "L'Équipe",
+            "Dessine la nouvelle dualité footballistique au cœur de la capitale."
+          ],
+          [
+            "Football",
+            "Walid Regragui prend les commandes de Rennes",
+            "Après le départ de Franck Haise, le technicien insuffle une dynamique nouvelle au club breton. Son arrivée est suivie de près par la direction.",
+            "https://www.lequipe.fr/Football/Article/Walid-regragui-ouvre-le-bal-d-une-nouvelle-aventure-rennaise-avant-qu-olivier-cloarec-ne-lui-emboite-le-pas/1750010#at_medium=RSS_feeds",
+            "L'Équipe",
+            "Redéfinit les ambitions sportives du Stade rennais en Ligue 1."
+          ],
+          [
+            "Football",
+            "Premier but salvateur et déclic pour Kaïl Boudache avec l'OL",
+            "Le jeune ailier lyonnais a enfin débloqué son compteur personnel cette saison. Sa prestation décisive relance son équipe en championnat.",
+            "https://www.lequipe.fr/Football/Actualites/-un-sentiment-indescriptible-un-premier-but-et-un-declic-pour-kail-boudache-enfin-decisif-avec-l-ol/1750020#at_medium=RSS_feeds",
+            "L'Équipe",
+            "Incarne le renouveau de la formation offensive au sein du club."
+          ],
+          [
+            "Basket",
+            "Keyonte George crucifie les Lakers au buzzer en NBA",
+            "Alors qu'ils comptaient cinq points d'avance à dix secondes de la fin, les Lakers ont craqué. Une défaite cruelle concédée sur le fil.",
+            "https://www.basketusa.com/news/971054/keyonte-george-punit-les-lakers-a-la-derniere-seconde/",
+            "Basket USA",
+            "Bouleverse la hiérarchie de la conférence en saison régulière."
+          ],
+          [
+            "Rugby",
+            "La Champions Cup ravive la rivalité franco-sud-africaine",
+            "Toulouse, l'UBB et Montpellier croisent le fer avec les franchises des Bulls et des Stormers. Le tournoi européen devient un terrain d'explication transcontinental.",
+            "https://www.rugbyrama.fr/2026/12/11/champions-cup-lions-toulouse-ubb-stomers-montpellier-bulls-la-champions-cup-nouveau-theatre-de-la-rivalite-franco-sud-africaine-13692545.php",
+            "Rugbyrama",
+            "Installe un sommet rugbystique de très haute intensité entre nations."
+          ],
+          [
+            "Sondage Sport",
+            "La présidentielle 2027 s'invite dans le débat sportif",
+            "Les intentions de vote pour le scrutin suprême évoluent jour après jour au sein de l'opinion. Les indicateurs politiques influencent l'ensemble des sphères.",
+            "https://www.franceinfo.fr/elections/sondages/sondages-presidentielle-2027-suivez-les-intentions-de-vote-au-premier-et-au-second-tour-jour-apres-jour_8314005.html#xtor=RSS-3-%5Bsports%5D",
+            "franceinfo",
+            "Mesure les dynamiques électorales en amont de l'échéance majeure."
+          ]
+        ],
+        "economie": [
+          [
+            "Immobilier",
+            "Dominique quitte la rue grâce à l'écho d'un reportage",
+            "Après des années d'errance, un témoignage diffusé à la télévision lui a permis de trouver un camping-car. La précarité extrême reste une réalité violente en France.",
+            "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/je-vais-aller-au-lit-dans-un-vrai-matelas-le-temoignage-de-dominique-passee-de-l-errance-a-un-camping-car-suite-a-la-diffusion-d-un-reportage_8324151.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo",
+            "Met en lumière le rôle catalyseur des médias face à la détresse."
+          ],
+          [
+            "Précarité",
+            "Anne Lorient brise le tabou des violences faites aux femmes SDF",
+            "L'ancienne sans-abri détaille la terreur quotidienne endurée par les femmes à la rue. Leurs conditions de survie relèvent du calvaire permanent.",
+            "https://www.franceinfo.fr/economie/immobilier/immobilier-indigne/temoignage-une-femme-sdf-au-bout-de-8-heures-elle-est-violee-anne-lorient-ancienne-sans-abri-raconte-le-quotidien-des-sans-domicile-dans-la-rue_8323983.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo",
+            "Exige une réponse sécuritaire et sociale urgente pour les femmes isolées."
+          ],
+          [
+            "Budget",
+            "Le RN bataille pour préserver la niche fiscale des retraités",
+            "Le parti de Marine Le Pen dépose deux amendements majeurs au projet de loi de finances. Il entend protéger le pouvoir d'achat des seniors.",
+            "https://www.franceinfo.fr/economie/budget/info-franceinfo-budget-2027-ce-que-le-rn-reclame-pour-preserver-la-niche-fiscale-des-retraites_8323857.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo",
+            "Pèse lourdement sur les arbitrages budgétaires de l'exécutif."
+          ],
+          [
+            "Tourisme",
+            "L'Escalier des Turcs en Sicile dévoile ses falaises de craie",
+            "Ce géant géologique s'offre en panorama unique sur la mer Méditerranée. Un site incontournable pour les amateurs de décors naturels grandioses.",
+            "https://www.franceinfo.fr/monde/italie/l-escalier-des-turcs-en-sicile-un-geant-de-craie-qui-offre-un-panorama-unique-sur-la-mediterranee_8323884.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo",
+            "Soutient l'attractivité touristique du sud de l'Italie."
+          ],
+          [
+            "🔥 Sujet majeur • INSEE",
+            "L'Insee chiffre à 343 000 le nombre de sans-abri en France",
+            "Une étude inédite de l'institut d'statistique dresse le portrait précis de la population sans domicile fixe. Le volume a doublé en dix ans.",
+            "https://www.franceinfo.fr/societe/pauvrete/age-sexe-situation-familiale-qui-sont-les-343-000-personnes-sans-domicile-fixe-dans-l-hexagone_8323389.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo",
+            "Démontre l'échec structurel des politiques de logement d'urgence."
+          ],
+          [
+            "Énergie",
+            "Le Texas freine net dix-huit projets de centres de données pour l'IA",
+            "Le gestionnaire du réseau électrique coupe court aux ambitions des géants technologiques suite à un audit. La consommation électrique de l'IA pose problème.",
+            "https://www.lemonde.fr/pixels/article/2026/12/11/ia-au-texas-le-gestionnaire-du-reseau-electrique-met-un-coup-de-frein-a-dix-huit-projets-de-centres-de-donnees_6820656_4408996.html",
+            "Le Monde",
+            "Freine l'expansion effrénée des infrastructures d'intelligence artificielle."
+          ]
+        ],
+        "politique": [
+          [
+            "🔥 Sujet majeur • Justice électorale",
+            "Marine Le Pen sous la menace directe d'un couperet judiciaire",
+            "La Cour de cassation examinera le pourvoi de la dirigeante le 4 mars 2027. Son avenir pour la prochaine élection présidentielle est suspendu à cette décision.",
+            "https://www.lemonde.fr/politique/article/2026/12/11/marine-le-pen-menacee-par-le-couperet-judiciaire-avant-la-presidentielle-de-2027_6820642_823448.html",
+            "Le Monde",
+            "Menace de dynamiter le paysage de l'élection présidentielle."
+          ],
+          [
+            "Harcèlement",
+            "Le député RN Joseph Rivière visé par une accusation de harcèlement",
+            "Une ancienne collaboratrice parlementaire réclame plus de 130 000 euros de dommages et intérêts. L'affaire secoue l'implantation du parti à La Réunion.",
+            "https://www.lemonde.fr/politique/article/2026/12/11/a-la-reunion-le-depute-rn-joseph-riviere-accuse-de-harcelement-moral-par-une-ancienne-collaboratrice-parlementaire_6820611_823448.html",
+            "Le Monde",
+            "Écorne l'exemplarité affichée par les élus du mouvement."
+          ],
+          [
+            "Sénat",
+            "Le Sénat rejette massivement la proposition du RN sur les peines planchers",
+            "La haute assemblée a rejeté le texte lors de sa première niche parlementaire. Le cordon sanitaire avec l'extrême droite est réaffirmé sans ambiguïté.",
+            "https://www.publicsenat.fr/actualites/parlementaire/peines-planchers-le-senat-rejette-largement-le-texte-du-groupe-rn-et-reaffirme-le-cordon-sanitaire-avec-lextreme-droite",
+            "Public Sénat",
+            "Confirme le rejet par la classe politique des propositions sécuritaires du RN."
+          ],
+          [
+            "Institutions",
+            "Darmanin pointe des défaillances dans l'affaire Lyhanna",
+            "Auditionné au Sénat, l'ancien ministre dénonce des dysfonctionnements du parquet malgré des effectifs complets. La gestion de la crise fait l'objet d'une enquête.",
+            "https://www.publicsenat.fr/actualites/institutions/affaire-lyhanna-ce-qui-est-inacceptable-cest-que-le-parquet-etait-a-100-de-ses-effectifs-explique-gerald-darmanin",
+            "Public Sénat",
+            "Exhume les failles de l'appareil judiciaire face aux drames."
+          ],
+          [
+            "Assemblée",
+            "L'Assemblée nationale examine les motions de censure contre le gouvernement",
+            "Le recours au 49.3 pour le budget 2027 déclenche l'ire de l'opposition de gauche. Le gouvernement Lecornu joue sa survie au Palais-Bourbon.",
+            "https://www.lemonde.fr/politique/live/2026/12/11/en-direct-budget-2027-les-deux-motions-de-censure-contre-le-gouvernement-lecornu-examinees-a-l-assemblee-nationale-a-partir-de-9-heures_6819389_823448.html",
+            "Le Monde",
+            "Teste la solidité de la fragile majorité parlementaire."
+          ],
+          [
+            "Campagne",
+            "Sondages et intentions de vote rythment la course à l'Élysée",
+            "L'analyse quotidienne des courbes électorales confirme la polarisation du débat public. Chaque camp affûte ses arguments à l'approche du scrutin.",
+            "https://www.franceinfo.fr/elections/sondages/sondages-presidentielle-2027-suivez-les-intentions-de-vote-au-premier-et-au-second-tour-jour-apres-jour_8314005.html#xtor=RSS-3-%5Bsports%5D",
+            "franceinfo",
+            "Détermine l'orientation stratégique des états-majors politiques."
+          ]
+        ],
+        "justice": [
+          [
+            "Police",
+            "Alliance et Unité au coude-à-coude aux élections professionnelles",
+            "Les deux syndicats majeurs de la police nationale sortent en tête du scrutin interne. Leur représentativité ressort renforcée de ce vote clé.",
+            "https://www.lemonde.fr/societe/article/2026/12/11/elections-professionnelles-dans-la-police-les-syndicats-alliance-et-unite-au-coude-a-coude_6820645_3224.html",
+            "Le Monde",
+            "Pèse sur le dialogue social au sein du ministère de l'Intérieur."
+          ],
+          [
+            "Affaire",
+            "Thomas Markle plaide non coupable d'images pédocriminelles en Californie",
+            "Le père de Meghan Markle est maintenu en détention provisoire dans l'attente de son jugement. Les chefs d'inculpation sont lourdement avérés.",
+            "https://www.lemonde.fr/international/article/2026/12/11/inculpe-en-californie-le-pere-de-meghan-markle-plaide-non-coupable-de-detention-d-images-pedocriminelles_6820543_3210.html",
+            "Le Monde",
+            "Relance l'attention médiatique sur les déboires de la famille élargie."
+          ],
+          [
+            "Répression",
+            "Six journalistes d'investigation égyptiens renvoyés devant un tribunal antiterroriste",
+            "Le média indépendant Matsadaash est la cible d'une escalade judiciaire brutale au Caire. Une ONG dénonce une criminalisation intolérable de l'information.",
+            "https://www.lemonde.fr/afrique/article/2026/12/11/en-egypte-les-six-journalistes-du-media-d-investigation-matsadaash-renvoyes-devant-un-tribunal-antiterroriste-alerte-une-ong_6820479_3212.html",
+            "Le Monde",
+            "Confirme le musellement continu de la presse indépendante en Égypte."
+          ],
+          [
+            "Transport",
+            "Le déraillement d'une rame d'essai de train Oxygène près de Montauban",
+            "L'accident sans victime menace le calendrier de lancement de ces nouveaux Intercités. Les rames devaient remplacer les vieux trains Corail.",
+            "https://www.lemonde.fr/economie/article/2026/12/10/le-deraillement-sans-victimes-d-une-rame-d-essai-d-un-train-oxygene-pres-de-montauban-menace-le-lancement-de-ces-nouveaux-intercites_6820387_3234.html",
+            "Le Monde",
+            "Retarde la modernisation promise du réseau ferroviaire français."
+          ],
+          [
+            "Essai",
+            "L'eurodéputée Chloé Ridel publie « Géoféminisme »",
+            "L'élue socialiste propose de repenser les relations internationales en s'affranchissant du patriarcat. Son essai décortique la brutalité des rapports de force mondiaux.",
+            "https://www.lemonde.fr/idees/article/2026/12/10/dans-geofeminisme-l-eurodeputee-chloe-ridel-cherche-a-repenser-les-relations-internationales-hors-du-patriarcat_6820374_3232.html",
+            "Le Monde",
+            "Alimente le débat intellectuel sur la diplomatie féministe."
+          ],
+          [
+            "Asile",
+            "Un Palestinien de Cisjordanie reconnu réfugié par la justice française",
+            "Une juridiction hexagonale valide le risque de persécution personnelle lié à sa nationalité. Les associations saluent une décision historique.",
+            "https://www.franceinfo.fr/faits-divers/justice-proces/un-palestinien-de-cisjordanie-reconnu-refugie-par-une-juridiction-francaise-les-associations-saluent-une-victoire-historique_8323587.html#xtor=RSS-3-%5Bfaits-divers%2Fjustice-proces%5D",
+            "franceinfo",
+            "Crée un précédent juridique majeur pour l'accueil des réfugiés palestiniens."
+          ]
+        ],
+        "france": [
+          [
+            "Faits divers",
+            "La maison de deux surveillants de prison visée par un incendie criminel",
+            "Un couple de gardiens de la maison d'arrêt de Lille-Annœullin a été pris pour cible. Les enquêteurs privilégient la piste d'une intimidation liée à leur profession.",
+            "https://www.franceinfo.fr/faits-divers/la-maison-d-un-couple-de-surveillants-de-la-prison-de-lille-ann-ullin-vises-par-un-incendie_8324163.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo",
+            "Illustre le climat de violence menaçant le personnel pénitentiaire."
+          ],
+          [
+            "Éducation",
+            "Une proviseure adjointe blessée par un tir de mortier à Toulouse",
+            "La situation a dégénéré lors d'une tentative de blocage au lycée Déodat-de-Séverac. L'établissement scolaire condamne fermement ces violences inacceptables.",
+            "https://www.franceinfo.fr/societe/education/blocage-des-lycees/a-toulouse-la-proviseure-adjointe-d-un-lycee-legerement-blessee-par-un-tir-de-mortier-en-marge-d-une-tentative-de-blocage_8324112.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo",
+            "Révèle la radicalisation des tensions en marge des mouvements lycéens."
+          ],
+          [
+            "Justice",
+            "Le maire de Roanne jugé en février pour prise illégale d'intérêts",
+            "L'édile local fait face à des accusations de favoritisme et conteste les faits qui lui sont reprochés. Son procès se tiendra au cœur de l'hiver.",
+            "https://www.franceinfo.fr/faits-divers/le-maire-de-roanne-dans-la-loire-juge-en-fevrier-pour-prise-illegale-d-interet-et-favoritisme_8324028.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo",
+            "Jette une ombre sur la probité des élus locaux en période électorale."
+          ],
+          [
+            "Insolite",
+            "Une boulangerie du Gard refuse de servir les clients au téléphone",
+            "L'établissement affiche une règle stricte : interdiction de passer commande ou de téléphoner au comptoir. Le civisme et l'échange direct sont prônés.",
+            "https://www.franceinfo.fr/france/occitanie/gard/quand-on-leur-pose-des-questions-ils-ne-repondent-pas-dans-le-gard-une-boulangerie-refuse-de-servir-les-clients-au-telephone_8323710.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo",
+            "Cristallise le ras-le-bol face à l'omniprésence des smartphones."
+          ],
+          [
+            "Faits divers",
+            "Une femme de 39 ans mise en examen pour tentative de meurtre",
+            "La suspecte est poursuivie pour s'en être prise à sa voisine de 78 ans dans les Pyrénées-Atlantiques. Des charges de séquestration pèsent également sur elle.",
+            "https://www.franceinfo.fr/faits-divers/dans-les-pyrenees-atlantiques-une-femme-de-39-ans-mise-en-examen-pour-tentative-de-meurtre-sur-sa-voisine-de-78-ans_8323620.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo",
+            "Met en lumière la recrudescence des violences de voisinage."
+          ],
+          [
+            "Culture",
+            "Le réflexe anti-RN des artistes vacille face à un duel Le Pen-Mélenchon",
+            "Le monde de la culture s'interroge face à une configuration politique inédite qualifiée de choix cornélien. Les figures artistiques divisent leurs engagements.",
+            "https://www.lefigaro.fr/elections/presidentielles/la-peste-et-le-cholera-dujardin-lhermitte-perret-face-a-un-duel-le-pen-melenchon-le-reflexe-anti-rn-des-artistes-vacille-20261211",
+            "Le Figaro",
+            "Signe la fin des consignes de vote unanimes dans le milieu culturel."
+          ]
+        ],
+        "geopolitique": [
+          [
+            "Défense",
+            "La British Army choisit Anduril UK pour concevoir un drone d'attaque",
+            "L'appareil épaulera les hélicoptères AH-64E Apache dans les missions de reconnaissance armée. Londres mise sur l'innovation tactique rapide.",
+            "https://www.opex360.com/2026/12/10/la-british-army-retient-anduril-uk-pour-concevoir-un-drone-cense-accompagner-ses-helicopteres-ah-64e-apache/",
+            "Zone Militaire",
+            "Accélère l'intégration des drones d'escorte dans l'aviation légère."
+          ],
+          [
+            "Espace",
+            "Berlin se dote d'armes spatiales et de satellites inspecteurs",
+            "L'Allemagne réagit aux manœuvres jugées menaçantes d'engins orbitaux tiers en lançant un programme de tirs réactifs. La militarisation de l'espace s'accélère.",
+            "https://www.opex360.com/2026/12/10/berlin-va-se-doter-de-satellites-inspecteurs-et-darmes-spatiales-dans-le-cadre-dun-programme-de-lancements-reactifs/",
+            "Zone Militaire",
+            "Redéfinit la doctrine de défense spatiale de l'Union européenne."
+          ],
+          [
+            "Marine",
+            "La Marine nationale blinde ses chasseurs de mines contre les drones",
+            "Les derniers bâtiments Tripartite subissent des adaptations d'urgence après des déploiements au Moyen-Orient. La menace asymétrique impose de nouvelles parades.",
+            "https://www.opex360.com/2026/12/10/la-marine-nationale-renforce-la-protection-de-ses-derniers-chasseurs-de-mines-tripartite-contre-les-drones/",
+            "Zone Militaire",
+            "Modernise la protection rapprochée de la flotte de guerre française."
+          ],
+          [
+            "Histoire",
+            "Retour sur le soulèvement des Kikuyus au Kenya en 1952",
+            "L'histoire coloniale britannique se conjugue au féminin à travers le prisme de la domination de l'époque. Les archives éclairent les racines des conflits.",
+            "https://www.courrierinternational.com/article/histoire-au-kenya-le-fardeau-de-la-femme-blanche_288276",
+            "Courrier international",
+            "Éclaire la genèse des luttes d'émancipation en Afrique de l'Est."
+          ],
+          [
+            "Économie",
+            "La Chine fait face au déclin de son économie traditionnelle",
+            "Le dynamisme des secteurs de pointe ne suffit pas à compenser la crise globale du pays. Le modèle de croissance chinois montre des fragilités structurelles.",
+            "https://www.courrierinternational.com/article/analyse-en-chine-le-boom-des-secteurs-de-pointe-ne-compense-pas-l-inquietant-declin-du-reste-de-l-economie_279382",
+            "Courrier international",
+            "Freine la reprise économique mondiale pilotée par Pékin."
+          ],
+          [
+            "Analyse",
+            "La presse américaine dissèque la crise du pouvoir d'achat en France",
+            "L'inflation persistante dans l'Hexagone érode sévèrement le revenu disponible des ménages. Ce malaise économique nourrit la contestation sociale.",
+            "https://www.courrierinternational.com/article/vu-des-etats-unis-derriere-le-mecontentement-francais-l-enorme-probleme-du-pouvoir-d-achat_290640",
+            "Courrier international",
+            "Souligne la vulnérabilité de la classe moyenne française vue de l'étranger."
+          ]
+        ],
+        "monde": [
+          [
+            "Russie",
+            "Kaliningrad : plongée dans l'avant-poste militaire de Vladimir Poutine",
+            "Alban Mikoczy explore la forteresse russe encerclée par l'OTAN lors d'un reportage exclusif. Les tensions régionales y atteignent un niveau critique.",
+            "https://www.franceinfo.fr/monde/russie/a-suivre-alban-mikoczy-kaliningrad-l-avant-poste-de-l-armee-de-poutine_8324595.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo",
+            "Examine le point de friction le plus sensible entre Moscou et l'Europe."
+          ],
+          [
+            "Diplomatie",
+            "La France livre un repenti des services secrets à l'Azerbaïdjan",
+            "Un ex-agent du renseignement azéri ayant divulgué des informations sensibles a été renvoyé dans son pays. La décision interroge sur le respect des droits.",
+            "https://www.franceinfo.fr/monde/comment-la-france-a-livre-a-l-azerbaidjan-un-repenti-des-services-de-renseignement-du-pays_8324532.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo",
+            "Met en cause la gestion des demandes d'asile par les services français."
+          ],
+          [
+            "Israël",
+            "Benyamin Nétanyahou relégué dans l'opposition après sa chute",
+            "L'ancien Premier ministre cumule les ennuis judiciaires et politiques. Son avenir politique s'écrit désormais en marge du pouvoir.",
+            "https://www.franceinfo.fr/monde/israel/affaires-judiciaires-commission-d-enquete-sur-le-7-octobre-quel-avenir-pour-benyamin-netanyahou-desormais-retourne-dans-l-opposition-en-israel_8321925.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo",
+            "Ouvre une séquence politique hautement instable en Israël."
+          ],
+          [
+            "Environnement",
+            "Rome instaute des mesures strictes contre les déjections canines",
+            "La municipalité italienne sévit pour préserver la propreté de ses trottoirs historiques. Les propriétaires de chiens s'exposent à de lourdes amendes.",
+            "https://www.franceinfo.fr/environnement/biodiversite/animaux/a-rome-stop-au-pipi-de-chien-sur-les-trottoirs_8323968.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo",
+            "Tente de redorer l'espace public dans la capitale italienne."
+          ],
+          [
+            "Russie",
+            "Interview exclusive de Vladimir Poutine par la correspondante à Moscou",
+            "La journaliste a pu interroger directement le président russe sur l'élection présidentielle. L'exercice médiatique reste balisé mais riche d'enseignements.",
+            "https://www.franceinfo.fr/monde/russie/vladimir-poutine/comment-j-ai-pu-poser-mes-questions-a-vladimir-poutine_8324202.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo",
+            "Décrypte la communication du Kremlin à l'international."
+          ],
+          [
+            "🔥 Sujet majeur • Crise politique allemande",
+            "Friedrich Merz subit une impopularité historique en Allemagne",
+            "Le dirigeant conservateur traverse une descente aux enfers politique depuis l'arrivée au pouvoir de l'AfD. Sa promesse de marginaliser l'extrême droite a volé en éclats.",
+            "https://www.lemonde.fr/international/article/2026/12/11/en-allemagne-la-descente-aux-enfers-de-friedrich-merz-un-chancelier-a-l-impopularite-historique_6820617_3210.html",
+            "Le Monde",
+            "Ébranle durablement les équilibres politiques de toute l'Union européenne."
+          ]
+        ],
+        "retro": [
+          [
+            "Rétro",
+            "1813 — Traité de Valençay",
+            "Le traité de Valençay est un acte conclu le 11 décembre 1813 entre Ferdinand VII, roi d'Espagne, interné au château de Valençay, et Napoléon Ier, empereur des Français, permettant à Ferdinand VII de retrouver son trône d'où il avait été déposé par les Français en 1808. La régence et les Cortès d'Espagne ayant refusé de ratifier le traité, Napoléon finit par libérer Ferdinand en mars 1814 sans pouvoir obtenir son application.",
+            "https://fr.wikipedia.org/wiki/Trait%C3%A9_de_Valen%C3%A7ay#:~:text=par%20le%20trait%C3%A9%20de%20Valen%C3%A7ay%2C%20Napol%C3%A9on",
+            "Wikipédia",
+            "par le traité de Valençay, Napoléon reconnaît son prisonnier, Ferdinand VII, comme le roi d'Espagne légitime, et le relâche."
+          ]
+        ]
+      },
+      "footer": "Généré automatiquement le 11/12/2026 à 06:16 UTC."
     }
   ]
 }
