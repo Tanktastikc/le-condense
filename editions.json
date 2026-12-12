@@ -6671,6 +6671,787 @@
         ]
       },
       "footer": "Généré automatiquement le 11/12/2026 à 06:16 UTC."
+    },
+    {
+      "id": "2026-12-12",
+      "date": "Édition du 12/12/2026",
+      "une": "L'Europe serre la vis sur le numérique et l'intelligence artificielle",
+      "tonalite": "⚡ Sous tension",
+      "concept": {
+        "terme": "DMA (Digital Markets Act)",
+        "domaine": "Tech",
+        "definition": "Régulation européenne visant à limiter l'abus de position dominante des géants de la tech. Elle s'impose aujourd'hui aux services cloud d'Amazon et Microsoft."
+      },
+      "citation": {
+        "texte": "Nous devons encore économiser 20% d'énergie pour traverser la période hivernale",
+        "auteur": "Port-parole du gouvernement iranien",
+        "contexte": "Crise énergétique majeure en Iran"
+      },
+      "a_surveiller": {
+        "titre": "Le nouveau cadre du DMA pour AWS et Azure",
+        "detail": "La Commission européenne impose des règles strictes sur les données clients aux géants du cloud américain. Cette régulation redéfinira la souveraineté numérique des entreprises européennes d'ici six mois."
+      },
+      "figures": [
+        {
+          "l": "Saisie de cocaïne",
+          "v": "7 tonnes",
+          "c": "fin"
+        },
+        {
+          "l": "Budget minima sociaux",
+          "v": "34,8 Md€",
+          "c": "intl"
+        },
+        {
+          "l": "Maintenance Eurofighter",
+          "v": "4 Md£",
+          "c": "tech"
+        }
+      ],
+      "top": [
+        [
+          "ia",
+          "Nscale stoppe le chantier du centre de données d'Anthropic."
+        ],
+        [
+          "geopolitique",
+          "Le Mirage 2000-5 surclasse les F-16 face aux drones russes."
+        ],
+        [
+          "monde",
+          "Anthony Joshua domine Tyson Fury lors de la bataille d'Angleterre."
+        ]
+      ],
+      "summary": {
+        "ia": "Nscale suspend le chantier d'Anthropic faute de financement.",
+        "tech": "La Nasa sauve Voyager 1 grâce à des archives de 1981.",
+        "sciences": "Le super El Niño bouleverse le climat mondial.",
+        "savoirs": "France Culture explore l'œuvre et la mémoire de Pierre Schoendoerffer.",
+        "jv": "GTA 6 triomphe aux Game Awards malgré le succès de Clair Obscur.",
+        "musique": "Polémique autour d'une chanson d'Aldebert près de Perpignan.",
+        "culture": "La truite française s'impose comme la star des repas de fêtes.",
+        "sport": "Boston étouffe les Spurs et prive Wembanyama de trophée.",
+        "economie": "Groland tire sa révérence après 34 ans d'antenne.",
+        "politique": "Le gouvernement veut taxer davantage les grandes entreprises.",
+        "justice": "La parole raciste s'est banalisée en France selon une étude.",
+        "france": "Saisie record de sept tonnes de cocaïne aux Antilles.",
+        "geopolitique": "La DGA teste l'IA vocale à bord d'un Mirage 2000D.",
+        "monde": "Frappe meurtrière sur un bus en Ukraine.",
+        "retro": "Éphéméride historique."
+      },
+      "items": {
+        "ia": [
+          [
+            "Sujet majeur • Centre de données",
+            "Nscale suspend le chantier d'Anthropic",
+            "Nscale arrête par étapes la construction du centre de données destiné à Anthropic. Le projet est mis en pause en attendant de trouver un financement solide.",
+            "https://www.actuia.com/actualite/nscale-suspend-le-chantier-du-centre-de-donnees-promis-a-anthropic-en-attendant-son-financement/",
+            "ActuIA",
+            "Freine les ambitions infrastructurelles de l'IA générative."
+          ],
+          [
+            "Régulation cloud",
+            "Le DMA cible AWS et Azure",
+            "La Commission européenne soumet Amazon et Microsoft à des obligations strictes concernant les données clients. Ces mesures visent à empêcher les pratiques anticoncurrentielles dans le cloud.",
+            "https://www.actuia.com/actualite/le-dma-impose-a-aws-et-azure-des-regles-sur-les-donnees-de-leurs-clients/",
+            "ActuIA",
+            "Redéfinit les règles du marché du cloud en Europe."
+          ],
+          [
+            "Enquêtes réglementaires",
+            "Nvidia face à la justice américaine",
+            "Le fondeur liste les multiples enquêtes menées par la SEC et le département de la Justice. La pression réglementaire s'accrut sur le leader des puces IA.",
+            "https://www.actuia.com/actualite/nvidia-enumere-les-sujets-des-enquetes-de-la-sec-et-de-la-justice/",
+            "ActuIA",
+            "Menace la domination boursière et technologique de Nvidia."
+          ],
+          [
+            "Cybercriminalité",
+            "L'IA alimente un volume inédit d'attaques",
+            "La vague de cyberattaques menées à l'aide de l'IA épuise les systèmes de défense par sa simple saturation. Les équipes de sécurité doivent faire face à un flux continu.",
+            "https://www.actuia.com/actualite/la-vague-de-cyberattaques-attribue-a-lia-use-la-defense-par-son-volume/",
+            "ActuIA",
+            "Démontre la vulnérabilité des infrastructures face aux attaques automatisées."
+          ],
+          [
+            "Recherche et développement",
+            "Anthropic franchit le seuil de la R&D automatisée",
+            "Le modèle interne Model 7 d'Anthropic aurait atteint un niveau critique permettant l'automatisation partielle de sa propre conception. Une étape clé dans l'autonomie des modèles.",
+            "https://www.actuia.com/actualite/anthropic-estime-que-son-modele-interne-model-7-franchit-son-seuil-de-rd-automatisee/",
+            "ActuIA",
+            "Accélère potentiellement la course aux intelligences artificielles générales."
+          ],
+          [
+            "Sécurité des agents",
+            "Des consignes cachées découvertes dans GitLab",
+            "Un développeur met au jour des instructions invisibles intégrées par GitLab depuis juillet à destination des agents IA. Cette faille soulève des risques majeurs d'intoxication de données.",
+            "https://www.numerama.com/cyberguerre/2399673-jai-cru-a-une-attaque-un-developpeur-deniche-par-hasard-des-consignes-cachees-que-gitlab-adressait-aux-agents-ia-du-monde-entier.html",
+            "Numerama",
+            "Met en lumière la vulnérabilité des agents autonomes face au prompt injection."
+          ]
+        ],
+        "tech": [
+          [
+            "Exploration spatiale",
+            "La Nasa sauve Voyager 1 grâce à des archives de 1981",
+            "La sonde spatiale renvoie à nouveau des données après 24 jours de silence radio. Les ingénieurs ont dû exhumer de vieilles documentations papier pour réparer le vénérable engin.",
+            "https://www.numerama.com/sciences/2399747-a-26-milliards-de-km-la-nasa-sauve-voyager-1-en-ressortant-de-vieilles-archives-de-1981.html",
+            "Numerama",
+            "Prolonge la mission historique de l'objet humain le plus éloigné de la Terre."
+          ],
+          [
+            "Équipement",
+            "L'enceinte Amazon Echo Spot au plus bas",
+            "L'appareil combine les fonctions d'assistant vocal et de réveil connecté à prix réduit. C'est l'offre promotionnelle forte de la semaine sur la plateforme.",
+            "https://www.numerama.com/tech/2399155-lenceinte-reveil-connectee-amazon-echo_spot-est-a-4499-e-son-prix-le-plus-bas-sur-amazon.html",
+            "Numerama",
+            "Anime le marché des objets connectés pour les fêtes."
+          ],
+          [
+            "Monnaie numérique",
+            "L'Europe valide le projet d'euro numérique",
+            "Le Parlement européen et les États membres encadrent la création d'une monnaie électronique publique. La Banque centrale européenne pilotera ce chantier monétaire majeur.",
+            "https://www.numerama.com/tech/662779-euro-numerique-questions-sur-le-projet-de-la-bce-de-creer-une-monnaie-electronique-europeenne.html",
+            "Numerama",
+            "Transforme durablement les paiements et le rôle de la banque centrale."
+          ],
+          [
+            "Jeu vidéo",
+            "Le retour surprise d'Iorveth dans The Witcher 4",
+            "L'elfe iconique fait son come-back après une absence remarquée dans le troisième opus. Sa présence a été officialisée lors des derniers Game Awards.",
+            "https://www.numerama.com/pop-culture/2399417-the-witcher-4-15-ans-plus-tard-lelfe-iorveth-est-de-retour-apres-avoir-ete-absent-dans-le-3.html",
+            "Numerama",
+            "Ravit la communauté des fans de la franchise."
+          ],
+          [
+            "Sortie console",
+            "God of War Laufey daté sur PS5",
+            "La prochaine grosse exclusivité de Sony sortira le 20 mai 2027. Les précommandes ouvrent sur fond d'attente considérable.",
+            "https://www.numerama.com/pop-culture/2342729-god-of-war-laufey-voila-ou-precommander-la-prochaine-grosse-exclusivite-ps5-au-meilleur-prix.html",
+            "Numerama",
+            "Structure le calendrier des blockbusters de l'an prochain."
+          ],
+          [
+            "Mobilité électrique",
+            "Prism dévoile un prototype insolite",
+            "La citadine électrique britannique adopte une position inversée pour optimiser son autonomie. Le véhicule mise sur un design aérodynamique radical.",
+            "https://www.numerama.com/vroom/2399103-voyager-dos-a-la-route-pour-gagner-en-autonomie-letrange-prototype-de-prism.html",
+            "Numerama",
+            "Explore des alternatives audacieuses pour l'efficience des véhicules urbains."
+          ]
+        ],
+        "sciences": [
+          [
+            "Urbanisme vert",
+            "Rio de Janeiro et son héritage de reforestation",
+            "En 1861, la ville entamait la replantation de ses collines pour préserver ses ressources en eau. Cet espace est devenu une réserve naturelle vitale en pleine métropole.",
+            "https://www.futura-sciences.com/planete/actualites/foret-1861-rio-janeiro-entreprend-replanter-foret-proteger-son-eau-elle-aujourdhui-immense-refuge-coeur-ville-139950/",
+            "Futura Sciences",
+            "Prouve l'efficacité historique des solutions fondées sur la nature."
+          ],
+          [
+            "Géologie",
+            "Des morceaux de plaques tectoniques s'enfoncent en gouttes",
+            "Des observations révèlent que la lithosphère peut se détacher et couler dans le manteau terrestre. Ce mécanisme redéfinit la compréhension de la dynamique interne de la Terre.",
+            "https://www.futura-sciences.com/planete/actualites/terre-sous-nos-pieds-morceaux-plaques-tectoniques-peuvent-detacher-tomber-comme-gouttes-profondeurs-terre-139775/",
+            "Futura Sciences",
+            "Modifie les modèles géologiques de subduction."
+          ],
+          [
+            "Climat",
+            "Le super El Niño bouleverse la planète",
+            "Sécheresses en Amazonie, incendies en Indonésie et inondations au Pérou marquent l'épisode climatique en cours. La phase amplifie les dérèglements météorologiques mondiaux.",
+            "https://www.futura-sciences.com/planete/actualites/super-el-nino-amazonie-asseche-indonesie-brule-perou-inonde-super-el-nino-train-bouleverser-planete-140071/",
+            "Futura Sciences",
+            "Accélère la pression sur les écosystèmes fragiles."
+          ],
+          [
+            "Sismologie",
+            "Une adolescente révolutionne le placement des capteurs",
+            "Une collégienne de 14 ans améliore de 16,7% la couverture des détecteurs de séismes avec seulement cinq capteurs. Une trouvaille mathématique saluée par la communauté scientifique.",
+            "https://www.futura-sciences.com/sciences/actualites/mathematiques-14-ans-elle-trouve-mieux-placer-detecteurs-seismes-167-couverture-5-capteurs-k8p9-140041/",
+            "Futura Sciences",
+            "Optimise à moindre coût la prévention des risques sismiques."
+          ],
+          [
+            "Transition énergétique",
+            "FoxESS présente la batterie Avocado S28",
+            "Le salon EnerGaïa accueille le nouveau dispositif de stockage d'énergie solaire résidentiel. L'équipement permet de stocker l'électricité excédentaire pour la restitution nocturne.",
+            "https://www.futura-sciences.com/tech/actualites/batterie-garder-son-electricite-solaire-soir-foxess-devoile-batterie-avocado-s28-energaia-140099/",
+            "Futura Sciences",
+            "Soutient l'autoconsommation électrique des foyers."
+          ],
+          [
+            "Télécoms",
+            "Les limites de l'eSIM à la montagne",
+            "Les cartes virtuelles déçoivent souvent les utilisateurs en altitude malgré des couvertures annoncées optimales. Les spécificités du relief alpin altèrent la réception réelle.",
+            "https://www.futura-sciences.com/conso/guides-achat/guides-telecoms-esim-montagne-ce-carte-couverture-reseau-ne-dit-pas-1710/",
+            "Futura Sciences",
+            "Expose les angles morts des technologies mobiles en zone isolée."
+          ]
+        ],
+        "savoirs": [
+          [
+            "Colloque",
+            "Sortir du déni face à l'inceste",
+            "Le 37e colloque de l'AFAR se penche sur l'inceste chez l'enfant et l'adolescent. Les professionnels appellent à briser le silence institutionnel.",
+            "https://www.scienceshumaines.com/agenda/37e-colloque-afar-linceste-de-lenfant-et-de-ladolescent-sortir-du-deni-0",
+            "Sciences Humaines",
+            "Libère la parole sur un tabou sociétal persistant."
+          ],
+          [
+            "Agriculture",
+            "Expérimentation d'un élevage laitier résilient",
+            "France Culture analyse les nouvelles pratiques face aux crises climatiques et économiques. L'objectif est de sécuriser la production laitière locale.",
+            "https://www.radiofrance.fr/franceculture/podcasts/les-matins-d-apres/un-elevage-laitier-resilient-l-humanitaire-face-aux-desordres-politiques-louise-janet-pour-donne-moi-ton-coeur-4418005",
+            "France Culture",
+            "Adapte le monde rural aux contraintes de demain."
+          ],
+          [
+            "Actualité",
+            "Journal de la matinale",
+            "L'essentiel de l'actualité culturelle et sociale de ce samedi 12 décembre 2026 en matinale. Les grands titres sont passés au crible.",
+            "https://www.radiofrance.fr/franceculture/podcasts/journal-de-7-h/journal-de-7h-du-samedi-12-decembre-2026-3219433",
+            "France Culture",
+            "Synthétise les faits marquants de la veille."
+          ],
+          [
+            "Cinéma",
+            "Hommage à Pierre Schoendoerffer",
+            "Rediffusion d'archives de 1994 où le cinéaste évoque son parcours d'écrivain et de reporter de guerre. Une figure majeure du cinéma d'aventure français.",
+            "https://www.radiofrance.fr/franceculture/podcasts/les-nuits-de-france-culture/pierre-schoendoerffer-ecrivain-et-cineaste-de-l-aventure-8325414",
+            "France Culture",
+            "Honore la mémoire d'un témoin lucide des conflits du XXe siècle."
+          ],
+          [
+            "Poésie",
+            "Pomme célèbre Barbara",
+            "La chanteuse revient sur son attachement viscéral au titre \"La solitude\" de Barbara. Un morceau qui l'accompagne depuis son plus jeune âge.",
+            "https://www.radiofrance.fr/franceculture/podcasts/l-instant-poesie/la-solitude-de-barbara-une-fidele-compagne-2673980",
+            "France Culture",
+            "Lie les générations d'artistes autour d'un chef-d'œuvre de la chanson."
+          ],
+          [
+            "Portrait",
+            "Noémie Lvovsky à l'honneur",
+            "Cinquième volet consacré à la réalisatrice et actrice française. Son parcours artistique est revisité à travers ses œuvres majeures.",
+            "https://www.radiofrance.fr/franceculture/podcasts/a-voix-nue/viens-je-t-emmene-6156068",
+            "France Culture",
+            "Célèbre une esthétique singulière du septième art."
+          ]
+        ],
+        "jv": [
+          [
+            "Impact",
+            "GTA 6 transforme le comportement des joueurs",
+            "Certains utilisateurs analysent la complexité du monde ouvert comme une leçon de civisme inattendue. Le titre bouscule les habitudes de la communauté.",
+            "https://www.jeuxvideo.com/news/2119686/gta-6-est-un-vrai-tuto-pour-devenir-une-meilleure-personne-le-jeu-m-a-change.htm",
+            "Jeuxvideo.com",
+            "Démontre l'influence psychologique des grands bacs à sable vidéoludiques."
+          ],
+          [
+            "Insolite",
+            "Un hommage caché dans les décors de GTA 6",
+            "Le bourg fictif de Grayson intègre un clin d'œil bouleversant dédié à des personnes endeuillées. Les développeurs ont immortalisé cette attention à l'insu du public.",
+            "https://www.jeuxvideo.com/news/2120024/sans-le-savoir-les-developpeurs-de-gta-6-ont-rendu-un-hommage-vibrant-a-176-personnes-en-deuil.htm",
+            "Jeuxvideo.com",
+            "Touche la communauté par sa dimension humaine inattendue."
+          ],
+          [
+            "Licence",
+            "Annonce du jeu The Lord of the Rings Legolas",
+            "Les Game Awards ont levé le voile sur un nouveau projet centré sur l'elfe millenaire de Tolkien. Le titre explorera les zones d'ombre de sa longue vie.",
+            "https://www.jeuxvideo.com/news/2119937/the-lord-of-the-rings-legolas-le-jeu-video-qui-va-raconter-la-vide-un-personnage-vieux-de-3000-ans.htm",
+            "Jeuxvideo.com",
+            "Enrichit l'univers vidéoludique de la Terre du Milieu."
+          ],
+          [
+            "Événement",
+            "Mise à jour de Noël pour Disney Dreamlight Valley",
+            "L'arrivée de Lilo marque le lancement des festivités hivernales et de la Voie des étoiles. Les joueurs découvrent de nouvelles missions thématiques.",
+            "https://www.jeuxvideo.com/news/2119672/voie-des-etoiles-holiday-vacay-disney-dreamlight-valley-toutes-les-explications-et-missions-de-cet-evenement.htm",
+            "Jeuxvideo.com",
+            "Entretient l'engagement sur les jeux service de fin d'année."
+          ],
+          [
+            "Palmarès",
+            "Bilan contrasté aux Game Awards",
+            "Malgré ses victoires en série, GTA 6 s'incline sur certains tableaux face à Clair Obscur Expedition 33. La compétition fut rude entre les mastodontes de l'année.",
+            "https://www.jeuxvideo.com/videos/chroniques/2119829/gta-6-a-tout-rafle-mais-il-n-a-pas-fait-aussi-bien-que-clair-obscur-expedition-33.htm",
+            "Jeuxvideo.com",
+            "Sacre la diversité créative de l'industrie du jeu vidéo."
+          ],
+          [
+            "Game Design",
+            "Ce que les futurs jeux copieront sur GTA 6",
+            "Les mécaniques de monde ouvert introduites par Rockstar vont redéfinir les standards de conception pour la décennie. Les studios concurrents décortiquent déjà les innovations du titre.",
+            "https://www.jeuxvideo.com/videos/chroniques/2119827/4-idees-geniales-que-les-jeux-de-demain-vont-copier-sur-gta-6.htm",
+            "Jeuxvideo.com",
+            "Pose les jalons techniques des futurs open worlds."
+          ]
+        ],
+        "musique": [
+          [
+            "Sujet majeur • Polémique",
+            "Menaces de mort contre une directrice d'école",
+            "La programmation d'une chanson humoristique d'Aldebert pour un spectacle de Noël déclenche des attaques ciblées. Le maire RN de Rivesaltes avait alimenté la fronde.",
+            "https://www.franceinfo.fr/faits-divers/pres-de-perpignan-une-chanson-de-noel-humoristique-declenche-polemique-et-menaces-de-mort-contre-une-directrice-d-ecole_8325255.html",
+            "franceinfo",
+            "Exacerbe les tensions autour de la liberté pédagogique en milieu scolaire."
+          ],
+          [
+            "Sortie",
+            "Feu ! Chatterton revient en version augmentée",
+            "Matteu Maestracci analyse la réédition du dernier album du groupe au travers de la playlist franceinfo. Le projet s'enrichit de nouveaux arrangements.",
+            "https://www.franceinfo.fr/replay-radio/la-playlist-franceinfo/la-playlist-franceinfo-grand-labyrinthe-de-feu-chatterton_8283965",
+            "franceinfo",
+            "Relance l'actualité d'un groupe phare de la pop rock française."
+          ],
+          [
+            "Prix",
+            "Les trophées du metal français récompensent la scène",
+            "La deuxième édition des Foudres consacre Revnoir, Landmvrks ainsi que le Motocultor Festival. Le genre confirme sa vitalité dans l'Hexagone.",
+            "https://www.franceinfo.fr/culture/musique/rock/la-deuxieme-edition-des-foudres-trophees-du-metal-francais-distingue-les-groupes-revnoir-landmvrks-et-le-motocultor-festival_8324829",
+            "franceinfo",
+            "Valorise l'excellence des musiques extrêmes en France."
+          ],
+          [
+            "Concert",
+            "Laurent Voulzy reporte sa tournée",
+            "L'artiste annonce l'annulation temporaire de ses dates de décembre pour impératif de repos. Il promet un retour en pleine forme sur scène.",
+            "https://www.franceinfo.fr/culture/musique/laurent-voulzy-reporte-ses-concerts-de-decembre-pour-se-reposer_8324970",
+            "franceinfo",
+            "Modifie l'agenda des spectacles vivants de fin d'année."
+          ],
+          [
+            "Production",
+            "Sokol & Eliyel façonnent le rap français",
+            "Portrait des deux beatmakers incontournables qui redéfinissent les sonorités urbaines actuelles. Leurs collaborations s'arrachent au sommet des charts.",
+            "https://www.booska-p.com/musique/sokol-eliyel-les-beatmakers-qui-faconnent-le-nouveau-rap-francais/",
+            "Booska-P",
+            "Met en lumière les artisans de l'ombre du rap hexagonal."
+          ],
+          [
+            "Portrait",
+            "Robert Pattinson au sommet de son art",
+            "Analyse de la trajectoire artistique de l'acteur, passé des blockbusters adolescents aux projets d'auteur exigeants. Sa mue cinéphile est totale.",
+            "https://www.booska-p.com/pop-culture/robert-pattinson-le-prime-infini/",
+            "Booska-P",
+            "Illustre la métamorphose d'une star d'Hollywood."
+          ]
+        ],
+        "culture": [
+          [
+            "Consommation",
+            "La truite française concurrence le saumon pour les fêtes",
+            "Moins onéreuse d'environ 20%, la production locale gagne les tables de réveillon. Une alternative tricolore plébiscitée par les consommateurs.",
+            "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/la-truite-francaise-star-des-repas-de-fetes_8325342",
+            "franceinfo",
+            "Redessine les menus traditionnels de fin d'année sous contrainte budgétaire."
+          ],
+          [
+            "Entreprise",
+            "Des patrons gâtent leurs salariés pour Noël",
+            "Parcs d'attractions, primes exceptionnelles et jeux concours : certaines entreprises multiplient les attentions pour fidéliser leurs équipes.",
+            "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/bingo-parc-d-attractions-primes-ces-patrons-qui-gatent-leurs-employes-a-noel_8325867",
+            "franceinfo",
+            "Tente de relancer le pouvoir d'achat interne des salariés."
+          ],
+          [
+            "Disparition",
+            "Mort de Jean Bousquet, fondateur de Cacharel",
+            "L'ancien maire de Nîmes et entrepreneur s'est éteint à l'âge de 94 ans. Il avait marqué la vie politique et économique du Gard pendant des décennies.",
+            "https://www.franceinfo.fr/politique/l-ancien-maire-de-nimes-jean-bousquet-fondateur-de-la-marque-cacharel-est-mort-a-l-age-de-94-ans_8325669",
+            "franceinfo",
+            "Permet de saluer la mémoire d'un pionnier de la mode et de l'édilité locale."
+          ],
+          [
+            "Patrimoine",
+            "Nérac, la cité marquée par Henri IV",
+            "Le Lot-et-Garonne conserve l'empreinte historique du roi de France à travers son patrimoine architectural préservé. Une étape touristique prisée des amateurs d'histoire.",
+            "https://www.franceinfo.fr/culture/patrimoine/nerac-la-cite-du-lot-et-garonne-encore-animee-par-l-ame-d-henri-iv_8325564",
+            "franceinfo",
+            "Valorise le tourisme historique de proximité en région."
+          ],
+          [
+            "Cinéma",
+            "La Grande Vadrouille fête ses soixante ans",
+            "Les figurants du chef-d'œuvre comique se souviennent du tournage en Bourgogne en décembre 1966. Le film demeure un monument indétrônable du box-office hexagonal.",
+            "https://www.franceinfo.fr/culture/cinema/la-grande-vadrouille-fete-ses-60-ans-en-bourgogne-les-figurants-de-la-comedie-culte-racontent-leurs-souvenirs-du-tournage_8325489",
+            "franceinfo",
+            "Célèbre l'anniversaire d'une comédie culte du cinéma français."
+          ],
+          [
+            "Édition",
+            "Jul insuffle un nouveau souffle à Lucky Luke",
+            "L'album \"Saint Lucky Luke\" porté par le rappeur caracole en tête des ventes de bande dessinée. Le cow-boy solitaire trouve un ton décalé salué par le public.",
+            "https://www.franceinfo.fr/culture/bd/saint-lucky-luke-la-nouvelle-bd-du-cow-boy-cartonne-depuis-1946-le-heros-solitaire-a-connu-bien-des-scenaristes-et-pas-toujours-pour-le-meilleur_8317374",
+            "franceinfo",
+            "Confirme le succès commercial des collaborations inattendues en BD."
+          ]
+        ],
+        "sport": [
+          [
+            "Football",
+            "Marta vers une dernière danse avec le Brésil",
+            "La star brésilienne envisage un ultime baroud d'honneur à l'occasion de la Coupe du monde à la maison. Un jubilé en forme de consécration internationale.",
+            "https://www.lequipe.fr/Football/Video/Coupe-du-monde-f-bresil-une-derniere-danse-a-la-maison-pour-marta/20247482",
+            "L'Équipe",
+            "Prépare l'un des adieux les plus symboliques du football féminin."
+          ],
+          [
+            "Football",
+            "Toulouse frustré après son nul à Auxerre",
+            "Malgré une domination nette et l'ouverture du score, le TFC concède un nouveau partage des points regrettable. Les manques offensifs persistent.",
+            "https://www.lequipe.fr/Football/Article/Des-occasions-du-jeu-et-encore-des-regrets-c-est-toujours-la-meme-rengaine-pour-toulouse-apres-le-nul-a-auxerre/1750317",
+            "L'Équipe",
+            "Illustre la difficulté des Toulousains à concrétiser leur temps forts."
+          ],
+          [
+            "Football",
+            "Les hommes de l'ombre de Bruno Genesio à l'OM",
+            "Farbos, Bréchet et Dehon constituent le staff resserré et soudé de l'entraîneur marseillais cet automne. Leur influence interne est déterminante.",
+            "https://www.lequipe.fr/Football/Article/Farbos-brechet-dehon-qui-sont-vraiment-les-hommes-de-confiance-de-bruno-genesio-l-om/1750239",
+            "L'Équipe",
+            "Décrypte l'organisation technique du staff olympien."
+          ],
+          [
+            "Basketball",
+            "Un million de dollars en cartes pour le Dunk Contest 2027",
+            "La NBA et Fanatics Studios emploient les grands moyens pour attirer les superstars au prochain concours de dunks. La récompense sera versée sous forme de carte de collection.",
+            "https://www.basketusa.com/news/971253/le-vainqueur-du-dunk-contest-2027-recevra-un-million-de-dollars-en-carte-a-collectionner/",
+            "Basket USA",
+            "Tente de relancer l'intérêt pour un concours en perte de vitesse."
+          ],
+          [
+            "Rugby",
+            "Dax et Soyaux-Angoulême brillent en Pro D2",
+            "La 14e journée confirme la forme étincelante de Dax face à Biarritz et l'urgence pour Béziers après sa défaite. Le championnat s'avère particulièrement serré.",
+            "https://www.rugbyrama.fr/2026/12/11/pro-d2-dax-se-regale-face-a-biarritz-soyaux-angouleme-enfonce-un-peu-plus-beziers-les-enseignements-de-la-14e-journee-13698772.php",
+            "Rugbyrama",
+            "Bouscule la hiérarchie dans le bas et le haut du classement de Pro D2."
+          ],
+          [
+            "Basketball",
+            "Boston stoppe Victor Wembanyama et les Spurs",
+            "Portés par un grand Paul George, les Celtics s'imposent en NBA Cup et privent le prodige français de trophée. La défense de Boston a étouffé San Antonio.",
+            "https://www.basketusa.com/news/971267/nba-cup-boston-etouffe-les-spurs-et-prive-encore-victor-wembanyama-de-trophee/",
+            "Basket USA",
+            "Freine la marche en avant des Texans sur la scène nord-américaine."
+          ]
+        ],
+        "economie": [
+          [
+            "Médias",
+            "Groland tire sa révérence après 34 ans",
+            "L'émission satirique historique de Canal+ s'arrête ce 12 décembre après des décennies de sketchs corrosifs. Les séquences cultes de la « Présipauté » marquent la fin d'une époque.",
+            "https://www.franceinfo.fr/economie/medias/presipaute-humour-subversif-reportages-absurdes-cinq-sequences-cultes-de-l-emission-satirique-groland-qui-va-disparaitre-le-12-decembre_8321379",
+            "franceinfo",
+            "Tourne la page d'un humour libertaire unique à la télévision française."
+          ],
+          [
+            "Assurance",
+            "Hausse continue des tarifs d'assurance habitation",
+            "Les cabinets spécialisés prévoient une augmentation de 5% à 7% des cotisations en 2027. La multiplication des sinistres climatiques alimente cette inflation structurelle.",
+            "https://www.franceinfo.fr/environnement/crise-climatique/la-tendance-ne-va-pas-s-inverser-pourquoi-les-tarifs-des-assurances-habitation-vont-continuer-a-flamber-sous-l-effet-du-rechauffement-climatique_8324991",
+            "franceinfo",
+            "Pèse lourdement sur le budget des ménages français."
+          ],
+          [
+            "Grande distribution",
+            "Vérification des marges des supermarchés",
+            "Analyse critique des propos du patron de Coopérative U concernant les faibles marges réalisées sur les produits vendus. Le débat sur la répartition de la valeur refait surface.",
+            "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-sur-100-euros-depenses-en-supermarche-reste-t-il-vraiment-deux-euros-de-marge-pour-la-grande-distribution_8321922",
+            "franceinfo",
+            "Éclaire la réalité économique des marges de la grande distribution."
+          ],
+          [
+            "Sécurité",
+            "Coup de filet dans une affaire de crypto-extorsion",
+            "Huit suspects ont été placés en garde à vue et quatre présentés à un juge dans le cadre d'enquêtes pour enlèvements liés à des actifs numériques. Les réseaux criminels ciblent les détenteurs de cryptos.",
+            "https://www.franceinfo.fr/faits-divers/enlevements/enlevement-et-sequestration-lies-a-la-cryptomonnaie-huit-suspects-places-en-garde-a-vue-quatre-presentes-a-un-magistrat_8325936",
+            "franceinfo",
+            "Met en lumière la violence criminelle associée aux gains en cryptomonnaies."
+          ],
+          [
+            "Infrastructures",
+            "Aéroports de Paris défend l'extension de Roissy",
+            "Le PDG réfute toute hausse future de la pollution aérienne suite au contrat de régulation signé avec l'État. Les riverains et écologistes restent sceptiques.",
+            "https://www.franceinfo.fr/replay-radio/l-interview-eco/extension-de-roissy-charles-de-gaulle-le-pdg-d-aeroport-de-paris-refute-une-hausse-de-la-pollution-a-venir_8302182",
+            "franceinfo",
+            "Oppose impératifs de trafic aérien et exigences environnementales."
+          ],
+          [
+            "Social",
+            "Explosion des bénéficiaires de minima sociaux en 2025",
+            "L'allocation de solidarité spécifique bondit de 10,9% pour un total de 34,8 milliards d'euros versés sur l'année. La précarité s'accroît dans l'Hexagone.",
+            "https://www.franceinfo.fr/economie/le-nombre-d-allocataires-des-minima-sociaux-a-nettement-augmente-en-france-en-2025-dont-une-hausse-de-10-9-des-beneficiaires-de-l-allocation-de-solidarite-specifique_8325726",
+            "franceinfo",
+            "Témoigne de la dégradation des indicateurs sociaux en France."
+          ]
+        ],
+        "politique": [
+          [
+            "Collectivités",
+            "La Ville de Paris engluée dans le scandale du périscolaire",
+            "De nouvelles révélations concernant l'école Vandrezanne relancent la polémique sur la gestion des violences. L'exécutif parisien est sous pression.",
+            "https://www.lemonde.fr/societe/article/2026/12/12/pourquoi-la-ville-de-paris-n-en-finit-pas-avec-le-scandale-des-violences-dans-le-periscolaire_6821114_3224.html",
+            "Le Monde",
+            "Fragilise la municipalité parisienne sur un dossier sensible."
+          ],
+          [
+            "Institutions",
+            "Le Conseil d'État examine les pouvoirs des préfets",
+            "La plus haute juridiction administrative s'est penchée sur les recours visant le renforcement des prérogatives préfectorales. La décision fera jurisprudence.",
+            "https://www.lemonde.fr/politique/article/2026/12/11/le-renforcement-des-pouvoirs-des-prefets-attaque-devant-le-conseil-d-etat_6820767_823448.html",
+            "Le Monde",
+            "Examine l'équilibre des pouvoirs déconcentrés de l'État."
+          ],
+          [
+            "Débat parlementaire",
+            "Sens Public décrypte l'actualité politique",
+            "L'émission de Public Sénat réunit les acteurs de la vie publique pour débattre des orientations institutionnelles du moment.",
+            "https://www.publicsenat.fr/emission/sens-public/sens-public-e83",
+            "Public Sénat",
+            "Offre une tribune aux décideurs politiques nationaux."
+          ],
+          [
+            "Budget 2027",
+            "Le gouvernement cible les grandes entreprises",
+            "Un amendement au projet de loi de finances prévoit d'accroître la contribution fiscale des multinationales. L'exécutif cherche de nouvelles sources de recettes.",
+            "https://www.publicsenat.fr/actualites/politique/budget-2027-le-gouvernement-veut-mettre-les-entreprises-davantage-a-contribution",
+            "Public Sénat",
+            "Alimente les tractations budgétaires au Parlement."
+          ],
+          [
+            "Média politique",
+            "Bonjour chez vous sur Public Sénat",
+            "La matinale parlementaire passe en revue l'agenda législatif et les manœuvres des partis en vue des prochaines échéances électorales.",
+            "https://www.publicsenat.fr/emission/bonjour-chez-vous/bonjour-chez-vous-26-12-14-lu-p3-e0",
+            "Public Sénat",
+            "Cadence le travail parlementaire quotidien."
+          ],
+          [
+            "Élection présidentielle",
+            "David Lisnard endosse le costume de l'homme neuf",
+            "Le maire de Cannes s'impose dans les sondages d'automne avec son étiquette libérale. Il s'affirme comme un outsider crédible pour 2027.",
+            "https://www.lemonde.fr/politique/article/2026/12/12/presidentielle-2027-david-lisnard-un-vieux-routier-du-liberalisme-decomplexe-sous-le-costume-de-l-homme-neuf_6821123_823448.html",
+            "Le Monde",
+            "Redessine les équilibres de la droite libérale en vue de 2027."
+          ]
+        ],
+        "justice": [
+          [
+            "Société",
+            "La banalisation de la parole raciste en France",
+            "Une enquête vidéo montre comment le racisme s'est institutionnalisé et libéré depuis la dissolution de l'Assemblée nationale en 2024. Le seuil de tolérance du discours public a glissé.",
+            "https://www.lemonde.fr/comprendre-en-3-minutes/video/2026/12/12/le-racisme-n-a-pas-tant-evolue-mais-il-est-devenu-delibere-comment-la-parole-raciste-s-est-banalisee-en-france_6821119_6176282.html",
+            "Le Monde",
+            "Inquiète sur l'évolution du climat civique dans le pays."
+          ],
+          [
+            "Mode de vie",
+            "L'emprise du nutritionnisme sur l'alimentation",
+            "L'obsession de l'optimisation calorique crée des névroses alimentaires chez de nombreux individus. Le moindre écart est perçu comme une défaillance personnelle.",
+            "https://www.lemonde.fr/m-perso/article/2026/12/12/le-nutritionnisme-cette-obsession-pour-l-optimisation-alimentaire-le-moindre-ecart-me-donnait-le-sentiment-d-avoir-echoue_6821112_4497916.html",
+            "Le Monde",
+            "Illustre la pression de la performance corporelle contemporaine."
+          ],
+          [
+            "Disparition",
+            "Mort de la doyenne de l'humanité à 117 ans",
+            "La Britannique Ethel Caterham s'éteint après avoir traversé les deux guerres mondiales. Née au début du XXe siècle, elle représentait une mémoire vivante unique.",
+            "https://www.lemonde.fr/disparitions/article/2026/12/12/la-britannique-ethel-caterham-doyenne-de-l-humanite-est-morte-a-l-age-de-117-ans_6820907_3382.html",
+            "Le Monde",
+            "Marque la fin d'une liaison séculaire avec le début du XXe siècle."
+          ],
+          [
+            "Faits divers",
+            "Deux suspects écroués pour le vol de la Torah à Levallois",
+            "Les rouleaux dérobés demeurent introuvables malgré l'interpellation des auteurs présumés. L'enquête se poursuit pour retrouver les manuscrits sacrés.",
+            "https://www.lemonde.fr/societe/article/2026/12/12/vol-de-rouleaux-de-la-torah-a-levallois-perret-deux-suspects-ecroues_6820874_3224.html",
+            "Le Monde",
+            "Sanctionne judiciairement une atteinte grave au patrimoine cultuel."
+          ],
+          [
+            "Union Européenne",
+            "Accord pour taxer le vapotage en Europe",
+            "Un accord fiscal européen a été conclu pour harmoniser la taxation des cigarettes électroniques. La mesure sera déployée dans l'ensemble des pays membres.",
+            "https://www.lemonde.fr/economie/article/2026/12/11/le-vapotage-bientot-taxe-dans-toute-l-europe_6820771_3234.html",
+            "Le Monde",
+            "Aligne la fiscalité des nouveaux produits nicotiniques sur le tabac."
+          ],
+          [
+            "Justice",
+            "Le pourvoi de Marine Le Pen fixé au 4 mars 2027",
+            "La Cour de cassation arrêtera le destin judiciaire de la candidate du RN à cette date clé. L'issue conditionnera directement sa participation à la présidentielle.",
+            "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/si-l-examen-du-pourvoi-en-cassation-de-marine-le-pen-se-tient-le-4-mars-2027-que-peut-il-se-passer-pour-la-candidate-du-rn-a-la-presidentielle_8325306",
+            "franceinfo",
+            "Menace directement l'inéligibilité potentielle de la principale opposante."
+          ]
+        ],
+        "france": [
+          [
+            "Trafic",
+            "Saisie record de cocaïne au large de la Martinique",
+            "Sept tonnes de stupéfiants ont été interceptées par la marine dans l'océan Atlantique. Le narcotrafic pèse lourdement sur le quotidien des habitants ultramarins.",
+            "https://www.franceinfo.fr/societe/drogue/saisie-record-de-cocaine-au-large-des-antilles-comment-le-narcotrafic-affecte-la-vie-des-habitants-en-martinique_8325891",
+            "franceinfo",
+            "Porte un coup sévère aux routes maritimes des cartels de la drogue."
+          ],
+          [
+            "Sécurité",
+            "Cambriolages en série dans des casernes de pompiers",
+            "Deux individus sont interpellés près de Lyon pour des vols de matériel d'intervention dans cinq départements. Le préjudice pénalise directement les secours.",
+            "https://www.franceinfo.fr/faits-divers/cambriolages-de-casernes-de-pompiers-deux-hommes-interpelles-suspectes-d-avoir-derobe-du-materiel-d-intervention-pres-de-lyon_8325864",
+            "franceinfo",
+            "Punit des attaques inadmissibles contre le matériel de secours d'urgence."
+          ],
+          [
+            "Politique",
+            "Le duel Lisnard-Philippe redessine la droite",
+            "Les maires de Cannes et du Havre incarnent deux styles et deux visions libérales antagonistes pour 2027. La bataille des droites s'intensifie en coulisses.",
+            "https://www.lefigaro.fr/elections/presidentielles/presidentielles-2027-lisnard-philippe-l-entrepreneur-cannois-et-l-enarque-normand-ou-le-duel-de-2-styles-derriere-la-bataille-des-droites-20261211",
+            "Le Figaro",
+            "Structure la compétition interne dans le camp conservateur et libéral."
+          ],
+          [
+            "Coulisses",
+            "Les doutes de l'exécutif sur David Lisnard",
+            "Les confidences de la semaine confirment le scepticisme de l'entourage présidentiel face à la dynamique du maire cannois. La course à l'Élysée s'annonce ouverte.",
+            "https://www.lefigaro.fr/politique/macron-ne-croit-pas-a-la-victoire-de-lisnard-mais-les-indiscrets-du-figaro-20261211",
+            "Le Figaro",
+            "Révèle l'évaluation politique des rivaux par le sommet de l'État."
+          ],
+          [
+            "Justice",
+            "Quatre ans de ferme pour proxénétisme à Draguignan",
+            "Un jeune homme de 19 ans est lourdement condamné pour avoir contraint une mineure de 15 ans à se prostituer. La victime a subi de multiples agressions.",
+            "https://www.franceinfo.fr/faits-divers/justice-proces/a-draguignan-un-jeune-homme-de-19-ans-condamne-a-quatre-ans-de-prison-ferme-pour-avoir-contraint-une-adolescente-de-15-ans-a-se-prostituer_8325978",
+            "franceinfo",
+            "Sanctionne sévèrement l'exploitation criminelle de mineurs vulnérables."
+          ],
+          [
+            "Hommage",
+            "Plus d'un millier de personnes pour Valentin à Nîmes",
+            "Une marche blanche s'est déroulée à Langlade pour honorer la mémoire du jeune homme tué. L'émotion reste vive au sein de la population locale.",
+            "https://www.franceinfo.fr/faits-divers/tu-ne-seras-pas-oublie-plus-d-un-millier-de-personnes-pour-rendre-hommage-a-valentin-tue-a-nimes_8325927",
+            "franceinfo",
+            "Traduit le deuil unanime d'une communauté face à la violence."
+          ]
+        ],
+        "geopolitique": [
+          [
+            "Innovation militaire",
+            "La DGA teste l'IA vocale sur Mirage 2000D",
+            "Le ministère des Armées valide un algorithme de reconnaissance vocale embarqué pour soulager les équipages en vol. L'expérimentation s'est déroulée avec succès.",
+            "https://www.opex360.com/2026/12/11/dga-essais-en-vol-a-teste-un-algorithme-dia-dedie-a-la-reconnaissance-vocale-a-bord-de-lun-de-ses-mirage-2000d/",
+            "Zone Militaire",
+            "Modernise l'ergonomie des cockpits de chasse de l'Armée de l'Air."
+          ],
+          [
+            "Défense aérienne",
+            "Le Mirage 2000-5 surclasse le F-16 anti-drones",
+            "Kiev confirme l'efficacité des appareils français pour chasser les drones russes. Les performances surpassent celles des chasseurs américains selon l'état-major.",
+            "https://www.opex360.com/2026/12/11/selon-le-general-mandon-le-mirage-2000-5-surclasse-le-f-16-pour-chasser-les-drones-dattaque-russes/",
+            "Zone Militaire",
+            "Valide l'utilité opérationnelle des livraisons d'avions français à l'Ukraine."
+          ],
+          [
+            "Industrie de défense",
+            "La RAF investit 4 milliards pour ses Typhoon",
+            "Londres sécurise la maintenance de sa flotte d'Eurofighter après le retrait des versions obsolètes. Cet effort financier garantit la disponibilité opérationnelle.",
+            "https://www.opex360.com/2026/12/11/la-royal-air-force-investit-pres-de-4-milliards-de-livres-sterling-pour-la-maintenance-de-ses-eurofighter-typhoon/",
+            "Zone Militaire",
+            "Maintient la puissance de feu de l'aviation de chasse britannique."
+          ],
+          [
+            "Histoire",
+            "Exhumation de Guillaume le Conquérant",
+            "Les restes du souverain normand sont exhumés dans le cadre des préparatifs de son millénaire. Les analyses archéo-anthropologiques débutent.",
+            "https://www.courrierinternational.com/article/histoire-les-restes-de-guillaume-le-conquerant-exhumes-pour-son-millenaire_294958",
+            "Courrier International",
+            "Permet d'éclairer l'histoire médiévale par la science moderne."
+          ],
+          [
+            "Gastronomie",
+            "La salade lyonnaise, étendard du terroir",
+            "Le plat traditionnel incarne l'authenticité et la simplicité de la cuisine française à l'international. Un incontournable indémodable des brasseries.",
+            "https://www.courrierinternational.com/article/le-courrier-des-recettes-la-salade-lyonnaise-incarne-l-esprit-de-la-cuisine-francaise-sans-chichis_289856",
+            "Courrier International",
+            "Célèbre la pérennité du patrimoine culinaire populaire."
+          ],
+          [
+            "Société de guerre",
+            "La détresse des femmes ukrainiennes",
+            "Le conflit vide les foyers et laisse des millions de femmes seules face à l'absence des combattants au front. Un traumatisme social profond s'installe.",
+            "https://www.courrierinternational.com/long-format/reportage-la-solitude-des-femmes-ukrainiennes-la-guerre-nous-a-pris-tous-nos-hommes_294276",
+            "Courrier International",
+            "Met en lumière le coût humain invisible de la résistance ukrainienne."
+          ]
+        ],
+        "monde": [
+          [
+            "Conflit",
+            "Frappe meurtrière sur un bus en Ukraine",
+            "Plusieurs agglomérations, dont Kiev et Zaporijjia, essuient de nouveaux bombardements russes intensifs. Le bilan humain s'alourdit à travers le pays.",
+            "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/frappe-meurtriere-sur-un-bus-en-ukraine_8325885",
+            "franceinfo",
+            "Souligne la poursuite implacable des frappes contre les civils ukrainiens."
+          ],
+          [
+            "Crise énergétique",
+            "L'Iran confronté à une pénurie drastique d'énergie",
+            "Malgré ses réserves d'hydrocarbures, le pays exige une baisse de 20% de la consommation pour passer l'hiver. La gestion des infrastructures montre de graves failles.",
+            "https://www.franceinfo.fr/monde/iran/nous-devons-encore-economiser-20-d-energie-pour-traverser-la-periode-hivernale-en-iran-la-crise-de-l-energie-s-aggrave_8325600",
+            "franceinfo",
+            "Plonge la population iranienne dans une précarité énergétique aiguë."
+          ],
+          [
+            "Tension quotidienne",
+            "Kiev vit au rythme des sirènes d'alerte",
+            "Les bombardements répétés rythment le quotidien des habitants de la capitale ukrainienne sous la menace constante. La résilience des citoyens est mise à rude épreuve.",
+            "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/kiev-la-peur-au-quotidien_8325411",
+            "franceinfo",
+            "Témoigne de l'angoisse permanente subie par les urbains en zone de guerre."
+          ],
+          [
+            "Sanctions",
+            "L'UE cible les athlètes russes dans de nouvelles mesures",
+            "Bruxelles adopte un train de sanctions supplémentaires visant à exclure les sportifs russes des compétitions internationales. L'isolement de Moscou se poursuit.",
+            "https://www.franceinfo.fr/monde/europe/union-europeenne/les-pays-de-l-ue-ciblent-les-athletes-russes-dans-de-nouvelles-sanctions_8325567",
+            "franceinfo",
+            "Étend la mise au ban de la Russie aux instances sportives mondiales."
+          ],
+          [
+            "Boxe",
+            "Anthony Joshua domine Tyson Fury aux points",
+            "La « bataille d'Angleterre » s'est soldée par une victoire tactique de Joshua sans éclat particulier. Le combat n'a pas tenu toutes ses promesses.",
+            "https://www.lemonde.fr/sport/article/2026/12/12/boxe-anthony-joshua-bat-tyson-fury-aux-points-au-terme-d-une-bataille-d-angleterre-sans-etincelle_6821126_3242.html",
+            "Le Monde",
+            "Livre un verdict décevant pour le sommet mondial des poids lourds."
+          ],
+          [
+            "Politique",
+            "Le retour de Carles Puigdemont en Catalogne",
+            "Bénéficiant d'une amnistie définitive, le leader indépendantiste effectue son come-back politique. Il entend bien jouer un rôle central dans la région.",
+            "https://www.lemonde.fr/m-le-mag/article/2026/12/12/carles-puigdemont-le-retour-en-catalogne-d-un-independantiste-en-quete-de-revanche_6821118_4500055",
+            "Le Monde",
+            "Rebat les cartes de l'indépendantisme catalan face à Madrid."
+          ]
+        ],
+        "retro": [
+          [
+            "Rétro",
+            "1793 — Guerre de Vendée",
+            "La guerre de Vendée — ou les guerres de Vendée — est une guerre civile qui opposa dans l'Ouest de la France les républicains aux royalistes pendant la Révolution française entre 1793 et 1796, avec d'ultimes sursauts en 1799, 1815 et 1832. Elle fut étroitement liée à la Chouannerie, qui se déroula ensuite sur la rive droite de la Loire, au nord, tandis que le soulèvement vendéen eut lieu au sud, sur la rive gauche. L'ensemble de ces deux conflits est parfois désigné par le nom de « guerres de l'Ouest ».",
+            "https://fr.wikipedia.org/wiki/Guerre_de_Vend%C3%A9e#:~:text=dans%20l%27ouest%20de%20la%20France%2C%20pendant",
+            "Wikipédia",
+            "dans l'ouest de la France, pendant la guerre de Vendée et la Chouannerie, la bataille du Mans voit la mise en déroute des forces vendéennes par les troupes républicaines, lors de la « virée de Galerne."
+          ]
+        ]
+      },
+      "footer": "Généré automatiquement le 12/12/2026 à 06:07 UTC."
     }
   ]
 }
