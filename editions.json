@@ -11262,6 +11262,787 @@
         ]
       },
       "footer": "Généré automatiquement le 16/12/2026 à 06:31 UTC."
+    },
+    {
+      "id": "2026-12-17",
+      "date": "Édition du 17/12/2026",
+      "une": "Budget 2027 : la droite sénatoriale quitte l'hémicycle et dénonce une mascarade",
+      "tonalite": "⚡ Sous tension",
+      "concept": {
+        "terme": "Modèle à poids ouverts",
+        "domaine": "Tech",
+        "definition": "Architecture d'intelligence artificielle dont les paramètres internes sont rendus publics pour permettre aux développeurs de l'adapter. Cette approche concurrence directement les géants propriétaires fermés."
+      },
+      "citation": {
+        "texte": "Votre rôle est de dire au monde qu'Israël est de retour.",
+        "auteur": "Yaïr Lapid, homme politique israélien",
+        "contexte": "Virage diplomatique de l'État hébreu"
+      },
+      "a_surveiller": {
+        "titre": "Le projet PANAME de la CNIL et de l'ANSSI sur la mémorisation des IA",
+        "detail": "Cet outil technique évalue précisément les failles de mémorisation des données par les modèles d'intelligence artificielle. Il s'imposera comme le standard de régulation et de conformité en Europe d'ici six mois."
+      },
+      "figures": [
+        {
+          "l": "Trafic internet",
+          "v": "-24,3 %",
+          "c": "tech"
+        },
+        {
+          "l": "Personnes hébergées",
+          "v": "300",
+          "c": "fin"
+        },
+        {
+          "l": "Banques conseillères",
+          "v": "17",
+          "c": "intl"
+        }
+      ],
+      "top": [
+        [
+          "economie",
+          "La droite sénatoriale boycotte l'examen du budget 2027 en plein chaos institutionnel."
+        ],
+        [
+          "monde",
+          "Donald Trump bloque par un veto de dernière minute la loi sur la transparence de l'affaire Epstein."
+        ],
+        [
+          "ia",
+          "Le laboratoire français Sandflow lance Dust 9B, un modèle inédit générant des objets 3D via le code."
+        ]
+      ],
+      "summary": {
+        "monde": "Donald Trump bloque la publication des dossiers Epstein.",
+        "geopolitique": "Le Danemark suspend l'achat de frégates pour des raisons budgétaires.",
+        "france": "Les ostréiculteurs de l'étang de Thau privés de marché de Noël.",
+        "economie": "L'Insee anticipe une morosité persistante pour la croissance début 2027.",
+        "sport": "Stéphane Dumont détaille sa vision tactique à Troyes.",
+        "politique": "Les sénateurs LR et du centre désertent l'hémicycle contre le budget.",
+        "justice": "Gaël Perdriau fixe son sort judiciaire au 30 décembre.",
+        "tech": "Volkswagen adapte son architecture électronique logicielle chinoise à l'Europe.",
+        "ia": "Sandflow publie Dust 9B pour coder des objets 3D directement.",
+        "sciences": "Une tempête solaire géante confirmée par des analyses en Antarctique.",
+        "savoirs": "Le Royaume-Uni débat du financement obligatoire de la BBC.",
+        "jv": "Un moddeur surpasse Bethesda avec un gain de performance massif.",
+        "musique": "L'enquête pour viol visant Patrick Bruel est relancée.",
+        "culture": "France Télévisions fait face à un appel à la grève jeudi.",
+        "retro": "Éphéméride historique."
+      },
+      "items": {
+        "monde": [
+          [
+            "Justice",
+            "Xenia Fedorova ciblée par une enquête",
+            "L'ancienne chroniqueuse de CNews est visée pour non-déclaration d'activités d'influence étrangère. L'enquête judiciaire se poursuit.",
+            "https://www.franceinfo.fr/societe/justice/xenia-fedorova-visee-par-une-enquete-pour-non-declaration-d-activites-d-influence-etrangere_8332968.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo",
+            "Concerne directement les ingérences médiatiques."
+          ],
+          [
+            "Diplomatie",
+            "Vers un tournant au Venezuela ?",
+            "La présidente Delcy Rodriguez esquisse de timides signaux de réconciliation. Les observateurs restent extrêmement prudents.",
+            "https://www.franceinfo.fr/monde/venezuela/est-ce-l-heure-de-la-reconciliation-au-venezuela_8332464.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo",
+            "Impacte la stabilité géopolitique régionale."
+          ],
+          [
+            "Conflit",
+            "Le témoignage d'un déserteur russe",
+            "Danil Arkhipov a quitté l'armée de Poutine après avoir pris les armes. Il témoigne des aberrations de la ligne de front.",
+            "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/ca-n-avait-aucun-sens-un-ancien-soldat-russe-deserteur-de-l-armee-de-poutine-temoigne-dans-le-20-heures_8332566.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo",
+            "Renseigne sur le moral des troupes russes."
+          ],
+          [
+            "Turquie",
+            "Assassinat de 2007 en Turquie",
+            "La famille d'un journaliste assassiné demande la réouverture de l'enquête. Des éléments inédits sortent des caméras.",
+            "https://www.lemonde.fr/international/article/2026/12/17/turquie-la-famille-d-un-journaliste-assassine-en-2007-demande-la-reouverture-de-l-enquete_6822509_3210.html",
+            "Le Monde",
+            "Met en cause l'opacité des dossiers passés."
+          ],
+          [
+            "Sécurité",
+            "Riyad sous la menace houthiste",
+            "Malgré la reprise des hostilités au Yémen, la capitale saoudienne maintient une vie normale. La population fait face.",
+            "https://www.lemonde.fr/international/article/2026/12/17/riyad-est-sure-sinon-je-ne-serais-pas-la-dans-la-capitale-saoudienne-la-vie-continue-malgre-la-menace-houthiste_6822501_3210.html",
+            "Le Monde",
+            "Souligne les tensions persistantes au Proche-Orient."
+          ],
+          [
+            "🔥 Sujet majeur • États-Unis",
+            "Veto de Donald Trump sur l'affaire Epstein",
+            "Le président américain bloque une loi contraignant la publication de documents judiciaires. Les victimes et élus réagissent vivement.",
+            "https://www.franceinfo.fr/monde/usa/affaire-jeffrey-epstein/donald-trump-met-son-veto-a-une-loi-contraignant-le-ministere-de-la-justice-a-publier-des-documents-dans-l-affaire-epstein_8332989.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo",
+            "Bloque la transparence sur un dossier explosif."
+          ]
+        ],
+        "geopolitique": [
+          [
+            "Défense",
+            "Le Danemark gèle ses frégates",
+            "Coup d'arrêt budgétaire pour Copenhague qui suspend l'acquisition de trois navires majeurs. Les arbitrages financiers pèsent lourd.",
+            "https://www.opex360.com/2026/12/16/le-danemark-suspend-son-projet-dacquerir-trois-nouvelles-fregates-pour-des-raisons-budgetaires/",
+            "Zone Militaire",
+            "Affaiblit les capacités navales nordiques."
+          ],
+          [
+            "Équipement",
+            "General Atomics relance les Reaper",
+            "L'industriel relance la production de drones MQ-9A Block 5. L'US Air Force en a impérativement besoin pour ses contrats.",
+            "https://www.opex360.com/2026/12/16/general-atomics-a-relance-la-production-de-drones-mq-9a-reaper-block-5/",
+            "Zone Militaire",
+            "Maintient la flotte de surveillance aérienne."
+          ],
+          [
+            "Nucléaire",
+            "Observation allemande de l'exercice Poker",
+            "Une délégation d'outre-Rhin a analysé l'exercice des forces stratégiques françaises. La coopération militaire franchit une étape.",
+            "https://www.opex360.com/2026/12/16/une-delegation-allemande-a-observe-lexercice-nucleaire-des-forces-strategiques-francaises-poker-26-4/",
+            "Zone Militaire",
+            "Renforce la dissuasion européenne concertée."
+          ],
+          [
+            "Marine",
+            "Refus de livraison pour l'Espagne",
+            "La marine espagnole refuse net le sous-marin S-82 Narciso Monturiol. Aucune explication officielle n'a filtré sur ce camouflet.",
+            "https://www.opex360.com/2026/12/16/la-marine-espagnole-refuse-la-livraison-du-sous-marin-s-82-narciso-monturiol-sans-aucune-explication/",
+            "Zone Militaire",
+            "Crée une crise industrielle navale ibérique."
+          ],
+          [
+            "Coopération",
+            "Consensus sur l'EuroMale",
+            "Les pays clients, dont la France, s'accordent sur le soutien logistique du drone européen. Le programme avance enfin.",
+            "https://www.opex360.com/2026/12/15/le-soutien-logistique-du-drone-europeen-euromale-fait-lobjet-dun-consensus-entre-les-pays-clients-dont-la-france/",
+            "Zone Militaire",
+            "Structure l'avenir des drones européens."
+          ],
+          [
+            "Missiles",
+            "Commandes groupées de Patriot",
+            "Quatre nations européennes achètent des intercepteurs Patriot GEM-T via l'Otan. La mutualisation des stocks s'accélère.",
+            "https://www.opex360.com/2026/12/15/quatre-pays-europeens-commandent-des-missiles-intercepteurs-patriot-gem-t-via-une-agence-de-lotan/",
+            "Zone Militaire",
+            "Renforce le bouclier anti-aérien otanien."
+          ]
+        ],
+        "france": [
+          [
+            "Solidarité",
+            "Pomas se reconstruit",
+            "Quatre mois après la tornade destructrice, les artisans locaux se mobilisent massivement. 80% du village avait été touché.",
+            "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/tornades/quatre-mois-apres-la-tornade-a-pomas-les-artisans-se-mobilisent_8332014.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo",
+            "Témoigne de la résilience des territoires."
+          ],
+          [
+            "Sécurité",
+            "Piraterie radio dans les Pyrénées",
+            "Un jeune homme de 19 ans est interpellé pour avoir parasité les fréquences des pilotes d'aéronefs. Il récitait l'alphabet radio.",
+            "https://www.franceinfo.fr/faits-divers/soupconne-d-avoir-emis-sur-les-frequences-radio-reservees-aux-pilotes-d-aeronefs-un-jeune-homme-interpelle-dans-les-hautes-pyrenees_8331972.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo",
+            "Soulève un risque critique pour le trafic aérien."
+          ],
+          [
+            "Agriculture",
+            "Coup dur pour les huîtres de Thau",
+            "Les ostréiculteurs ne pourront pas vendre leur production pour les fêtes. C'est un désastre économique pour la région.",
+            "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/herault-coup-dur-les-ostreiculteurs-de-l-etang-de-thau-qui-ne-pourront-pas-vendre-leurs-huitres-pour-noel_8331834.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo",
+            "Prive la filière de son chiffre d'affaires clé."
+          ],
+          [
+            "Commerces",
+            "Angoisse à Paris avant les manifs",
+            "Les commerçants de République redoutent un nouveau samedi de violences à Noël. Leurs chiffres de fin d'année s'effondrent.",
+            "https://www.franceinfo.fr/societe/on-est-sinistres-ici-a-republique-des-commercants-parisiens-apprehendent-un-nouveau-samedi-de-mobilisation-a-quelques-jours-de-noel_8331522.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo",
+            "Impacte l'activité commerciale de la capitale."
+          ],
+          [
+            "Santé",
+            "Dépendance aux médicaments étrangers",
+            "Deux tiers des traitements consommés en France viennent de l'étranger. La relocalisation se heurte à de lourds obstacles.",
+            "https://www.franceinfo.fr/sante/est-ce-vraiment-possible-de-commercialiser-des-medicaments-made-in-france_8330916.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo",
+            "Pose la question de notre souveraineté sanitaire."
+          ],
+          [
+            "Narcotrafic",
+            "Connexions criminelles à Grenoble",
+            "Cinq suspects sont mis en examen pour des liens entre narcotrafiquants français et sicaires colombiens. Les méthodes s'endurcissent.",
+            "https://www.franceinfo.fr/france/auvergne-rhone-alpes/isere/grenoble/les-liens-troubles-entre-les-narcotrafiquants-francais-et-les-hommes-de-main-colombiens_8330898.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo",
+            "Illustre l'internationalisation des cartels."
+          ]
+        ],
+        "economie": [
+          [
+            "Tourisme",
+            "L'excellence des palaces français",
+            "Une trentaine d'établissements visent la distinction suprême en misant sur l'ultra-personnalisation. Le détail fait toute la différence.",
+            "https://www.franceinfo.fr/economie/tourisme/le-diable-se-cache-dans-les-details-au-c-ur-des-palaces-des-hotels-qui-visent-l-excellence_8332644.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo",
+            "Soutient le secteur haut de gamme."
+          ],
+          [
+            "Luxe",
+            "Le luxe français tousse en Chine",
+            "Les grandes maisons perdent du terrain face à une concurrence locale accrue. Les volumes de maroquinerie reculent nettement.",
+            "https://www.franceinfo.fr/monde/chine/en-chine-les-marques-de-luxe-francaises-en-perte-de-vitesse_8332599.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo",
+            "Fragilise les géants de la cote boursière."
+          ],
+          [
+            "Conjoncture",
+            "Morosité confirmée par l'Insee",
+            "L'institut table sur une croissance limitée à 0,1% pour début 2027. L'économie française patine durablement.",
+            "https://www.franceinfo.fr/economie/croissance/l-insee-prevoit-une-morosite-persistante-pour-l-economie-francaise-debut-2027_8332569.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo",
+            "Ajuste les prévisions macroéconomiques."
+          ],
+          [
+            "Insolite",
+            "Naissance en plein vol",
+            "Un petit garçon est né au-dessus de l'Atlantique sur un vol Pointe-à-Pitre Paris. Plus de peur que de mal pour l'équipage.",
+            "https://www.franceinfo.fr/economie/transports/on-passe-du-stress-a-l-emotion-un-bebe-nait-a-bord-d-un-avion-reliant-pointe-a-pitre-a-paris_8332551.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo",
+            "Fait anecdotique du transport aérien."
+          ],
+          [
+            "Mercosur",
+            "L'accord Mercosur jugé peu incitatif",
+            "La Commission européenne tempère les craintes sur le bœuf et la volaille importés. Le Brésil estime le marché peu rentable en l'état.",
+            "https://www.franceinfo.fr/replay-radio/la-question-des-informes/pour-le-bresil-ca-ne-vaut-pas-le-coup-pourquoi-la-catastrophe-redoutee-de-l-accord-avec-le-mercosur-n-a-finalement-pas-eu-lieu_8310273.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo",
+            "Dédramatise un contentieux agricole majeur."
+          ],
+          [
+            "🔥 Sujet majeur • Budget",
+            "Fronde de la droite au Sénat",
+            "Les sénateurs LR et centristes quittent l'hémicycle pour protester contre la mascarade budgétaire. La crise politique s'aggrave.",
+            "https://www.franceinfo.fr/economie/budget/budget-2027-de-nombreux-senateurs-de-la-droite-et-du-centre-quittent-l-hemicycle-pour-denoncer-la-mascarade-budgetaire-du-gouvernement_8332425.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo",
+            "Bloque l'adoption des lois de finances."
+          ]
+        ],
+        "sport": [
+          [
+            "Football",
+            "Stéphane Dumont analyse son style",
+            "L'entraîneur de Troyes décrypte ses influences tactiques. Tout est pensé pour verrouiller les phases de jeu.",
+            "https://www.lequipe.fr/Football/Article/Stephane-dumont-l-entraineur-de-troyes-se-livre-sur-son-style-de-jeu-et-ses-influences-tout-est-tactique/1751366#at_medium=RSS_feeds",
+            "L'Équipe",
+            "Met en lumière les méthodes de L2."
+          ],
+          [
+            "Football",
+            "Monaco et la Ligue Conférence",
+            "Le club de la Rocher reçoit Gibraltar pour un match financièrement peu lucratif mais stratégique. Il s'agit d'engranger de la confiance.",
+            "https://www.lequipe.fr/Football/Article/Peu-de-liquide-dans-cette-coupe-la-ligue-conference-ne-rapportera-financierement-pas-grand-chose-a-monaco/1751356#at_medium=RSS_feeds",
+            "L'Équipe",
+            "Concerne le parcours européen des clubs."
+          ],
+          [
+            "Football",
+            "Arnaud Bodart relancé au Havre",
+            "Le gardien belge enchaîne les bonnes prestations dans les cages havraises. Son passage raté à Lille est désormais loin.",
+            "https://www.lequipe.fr/Football/Article/Imperial-depuis-deux-matches-dans-le-but-du-havre-maintenant-qu-il-est-lance-vous-allez-voir-le-vrai-bodart/1751433#at_medium=RSS_feeds",
+            "L'Équipe",
+            "Redéfinit la hiérarchie des gardiens."
+          ],
+          [
+            "Basket",
+            "Jayson Tatum s'impose face à Davis",
+            "Le duel en NBA a tourné court dans le money time en faveur de Tatum. Boston sécurise une victoire référence.",
+            "https://www.basketusa.com/news/974035/jayson-tatum-a-le-dernier-mot-face-a-anthony-davis/",
+            "Basket USA",
+            "Impacte le classement de la conférence NBA."
+          ],
+          [
+            "Rugby",
+            "Les congés sabbatiques dans le rugby",
+            "L'exemple d'Eben Etzebeth relance le débat sur la gestion des organismes. Les cadors réclament des pauses salvatrices.",
+            "https://www.rugbyrama.fr/2026/12/17/international-comme-eben-etzebeth-quels-grands-joueurs-ont-pu-profiter-dun-conge-sabbatique-durant-leur-carriere-13706394.php",
+            "Rugbyrama",
+            "Interroge la santé physique des athlètes."
+          ],
+          [
+            "Autre sport",
+            "Forfait de Guillaume Cizeron",
+            "Souffrant, le patineur artistique doit déclarer forfait pour les championnats de France avec Laurence Fournier Beaudry.",
+            "https://www.franceinfo.fr/sports/sports-d-hiver/patinage-artistique/souffrant-guillaume-cizeron-est-contraint-de-declarer-forfait-pour-les-championnats-de-france-de-patinage-avec-laurence-fournier-beaudry_8332557.html#xtor=RSS-3-%5Bsports%5D",
+            "franceinfo",
+            "Prive la compétition de ses têtes d'affiche."
+          ]
+        ],
+        "politique": [
+          [
+            "Institutions",
+            "Faiblesses de la Constitution de 1958",
+            "Des constitutionnalistes estiment que le texte manque de garde-fous face à la tentation autoritaire. Le débat s'ouvre pour 2027.",
+            "https://www.lemonde.fr/idees/article/2026/12/17/presidentielle-2027-la-constitution-de-1958-manque-de-remparts-contre-un-virage-autoritaire_6822500_3232.html",
+            "Le Monde",
+            "Alimente la campagne présidentielle."
+          ],
+          [
+            "Outre-mer",
+            "La Martinique boude la présidentielle",
+            "À Grand'Rivière, l'isolement nourrit un rejet massif du scrutin. La population locale ne croit plus aux promesses.",
+            "https://www.lemonde.fr/outre-mer/article/2026/12/17/en-martinique-le-bout-du-monde-tourne-le-dos-a-l-election-presidentielle-rien-ne-marche-ici-et-vous-voullez-qu-on-vote_6822492_1840826.html",
+            "Le Monde",
+            "Souligne la crise démocratique ultramarine."
+          ],
+          [
+            "Logement",
+            "Hébergement d'urgence à Paris",
+            "La mairie héberge 300 personnes en détresse, notamment dans la Halle des Blancs-Manteaux. La situation sociale reste critique.",
+            "https://www.lemonde.fr/societe/article/2026/12/16/la-ville-de-paris-heberge-en-urgence-300-personnes-dont-une-partie-dans-la-halle-des-blancs-manteaux_6822282_3224.html",
+            "Le Monde",
+            "Met l'exécutif local sous pression."
+          ],
+          [
+            "Justice",
+            "Rejet des QPC pour Marine Le Pen",
+            "La Cour de cassation écarte les recours du RN dans l'affaire des assistants parlementaires. Le procès suit son cours.",
+            "https://www.lemonde.fr/societe/article/2026/12/16/affaire-des-assistants-parlementaires-du-fn-les-qpc-deposees-par-marine-le-pen-et-le-rn-ecartees-par-la-cour-de-cassation_6822278_3224.html",
+            "Le Monde",
+            "Pèse lourdement sur l'agenda électoral."
+          ],
+          [
+            "Fonction publique",
+            "Reconversion pour Hugues Moutouh",
+            "Évincé de son poste de préfet suite à des soupçons de fuites vers le RN, il rejoint le secteur privé. Sa reconversion fait jaser.",
+            "https://www.lemonde.fr/politique/article/2026/12/16/soupcons-de-fuites-vers-le-rn-apres-son-eviction-le-haut-fonctionnaire-hugues-moutouh-rebondit-dans-le-secteur-prive_6822269_823448.html",
+            "Le Monde",
+            "Interroge l'éthique de la haute administration."
+          ],
+          [
+            "Parlement",
+            "Tensions maximales au Sénat",
+            "Patrick Kanner qualifie le coup de colère de la droite de pétard mouillé. Les socialistes critiquent le boycott de l'hémicycle.",
+            "https://www.publicsenat.fr/actualites/politique/coup-de-colere-de-la-droite-senatoriale-un-petard-mouille-qui-a-fait-pchitt-tacle-le-president-du-groupe-socialiste-patrick-kanner",
+            "Public Sénat",
+            "Détériore les relations entre groupes politiques."
+          ]
+        ],
+        "justice": [
+          [
+            "Mémoire",
+            "Le cri d'alerte de Simone Polak",
+            "L'une des dernières rescapées de la Shoah confie sa peur pour l'avenir. Son témoignage résonne avec force.",
+            "https://www.lemonde.fr/m-le-mag/article/2026/12/17/simone-polak-l-une-des-dernieres-voix-pour-temoigner-de-l-horreur-de-la-shoah-je-dois-dire-que-j-ai-un-peu-peur-pour-l-avenir-pour-vous-tous_6822491_4500055.html",
+            "Le Monde",
+            "Préserve le devoir de mémoire historique."
+          ],
+          [
+            "Violences",
+            "Bilan judiciaire des pillages parisiens",
+            "Près de 230 personnes ont été présentées à la justice en deux mois suite aux heurts du 17 octobre. Les comparutions se succèdent.",
+            "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/pillages-du-17-octobre-a-paris-pres-de-230-personnes-ont-ete-presentees-a-la-justice-en-deux-mois-selon-le-parquet_8329950.html#xtor=RSS-3-%5Bfaits-divers%2Fjustice-proces%5D",
+            "franceinfo",
+            "Quantifie la réponse pénale des manifestations."
+          ],
+          [
+            "Affaire",
+            "Décision imminente pour Gaël Perdriau",
+            "L'ancien maire de Saint-Étienne connaîtra sa décision de remise en liberté le 30 décembre. Il avait été condamné à de la prison ferme.",
+            "https://www.franceinfo.fr/faits-divers/justice-proces/chantage-a-la-sextape-a-saint-etienne-la-demande-de-remise-en-liberte-de-gael-perdriau-mise-en-delibere-au-30-decembre_8328891.html#xtor=RSS-3-%5Bfaits-divers%2Fjustice-proces%5D",
+            "franceinfo",
+            "Conclut un feuilleton politico-judiciaire."
+          ],
+          [
+            "Patrimoine",
+            "Attention aux donations de Noël",
+            "La justice rappelle les règles strictes concernant les retraits d'espèces pour les fêtes. Les requalifications fiscales guettent.",
+            "https://www.lemonde.fr/argent/article/2026/12/17/cadeaux-de-noel-les-enveloppes-de-billets-ca-se-prepare-mais-pas-des-octobre_6822508_1657007.html",
+            "Le Monde",
+            "Encadre la législation sur les transmissions."
+          ],
+          [
+            "Maintien de l'ordre",
+            "La LDH recense les blessés",
+            "L'association a recueilli 431 témoignages de violences policières lors des mouvements sociaux. Le travail de documentation est minutieux.",
+            "https://www.lemonde.fr/societe/article/2026/12/17/violences-policieres-la-ligue-des-droits-de-l-homme-tente-de-faire-le-difficile-recensement-des-blesses-des-mobilisations-sociales_6822507_3224.html",
+            "Le Monde",
+            "Alimente le débat sur les pratiques policières."
+          ],
+          [
+            "International",
+            "Veto de Trump sur Epstein",
+            "Le président américain bloque l'accès aux dossiers judiciaires non censurés. Les victimes dénoncent une censure politique.",
+            "https://www.lemonde.fr/international/article/2026/12/17/affaire-epstein-donald-trump-met-son-veto-au-dernier-moment-pour-bloquer-une-loi-pour-la-transparence_6822250_3211.html",
+            "Le Monde",
+            "Retarde l'éclatement complet de l'affaire."
+          ]
+        ],
+        "tech": [
+          [
+            "Automobile",
+            "Volkswagen s'inspire de la Chine",
+            "Le directoire adopte l'architecture électronique chinoise pour ses modèles européens tout en conservant Rivian. Un grand écart stratégique.",
+            "https://www.numerama.com/vroom/2402997-volkswagen-va-adapter-son-electronique-chinoise-a-ses-voitures-europeennes-mais-garde-quand-meme-rivian.html",
+            "Numerama",
+            "Reflète la dépendance logicielle automobile."
+          ],
+          [
+            "Insolite",
+            "L'éclipse vide le web français",
+            "Le trafic internet a chuté de 24,3 % le 12 août dernier pendant l'éclipse solaire. Les Français ont préféré lever les yeux.",
+            "https://www.numerama.com/sciences/2402971-le-ciel-reste-plus-captivant-que-le-web-leclipse-solaire-du-12-aout-a-fait-degringoler-le-trafic-internet-de-243-en-france.html",
+            "Numerama",
+            "Montre l'impact des phénomènes naturels sur les réseaux."
+          ],
+          [
+            "Sécurité",
+            "Publication d'une faille critique d'iOS",
+            "Excédé par le silence d'Apple, un chercheur publie le code d'exploitation de 'hotd0g'. Aucun correctif n'est encore disponible.",
+            "https://www.numerama.com/cyberguerre/2402861-excede-par-le-silence-dapple-un-chercheur-lache-hotd0g-dans-la-nature-une-faille-dios-que-personne-na-encore-corrigee.html",
+            "Numerama",
+            "Expose des millions d'utilisateurs d'iPhone."
+          ],
+          [
+            "Hardware",
+            "Tensions sur les stocks de PS5 Pro",
+            "La console revient à la Fnac au prix officiel, tandis que les revendeurs enflamment les prix. La pénurie persiste.",
+            "https://www.numerama.com/tech/2288349-retour-en-stock-de-la-ps5-pro-a-la-fnac-alors-que-les-revendeurs-en-reclament-le-double.html",
+            "Numerama",
+            "Caractérise les difficultés d'approvisionnement."
+          ],
+          [
+            "Objets connectés",
+            "Soldes anticipées pour Samsung",
+            "Amazon ampute la Galaxy Watch 9 de 150 euros. La montre connectée devient une affaire très attractive.",
+            "https://www.numerama.com/tech/2402733-amazon-retire-150-e-a-la-galaxy-watch-9-la-montre-connectee-presentee-cet-ete-par-samsung.html",
+            "Numerama",
+            "Anime le marché de Noël high-tech."
+          ],
+          [
+            "Espace",
+            "L'Europe investit dans le vol habité",
+            "Réunis à Rome, les États membres relancent l'ambition spatiale européenne. Reste à définir la destination exacte.",
+            "https://www.numerama.com/sciences/2402681-ca-y-est-leurope-se-decide-a-investir-dans-le-vol-habite-mais-pour-aller-ou.html",
+            "Numerama",
+            "Redéfinit la souveraineté spatiale du continent."
+          ]
+        ],
+        "ia": [
+          [
+            "Modélisation",
+            "Sandflow lance Dust 9B",
+            "Le laboratoire français dévoile un modèle à poids ouverts générant des objets 3D modifiables par simple écriture de code.",
+            "https://www.actuia.com/actualite/le-modele-dust-9b-de-sandflow-genere-des-objets-3d-modifiables-en-ecrivant-leur-code/",
+            "ActuIA",
+            "Simplifie radicalement la conception 3D."
+          ],
+          [
+            "Optimisation",
+            "Compression extrême pour les LLM",
+            "LookAtMyQuant réussit à faire tenir un modèle de 35 milliards de paramètres dans seulement 12 Go de mémoire vive.",
+            "https://www.actuia.com/actualite/lookatmyquant-fait-tenir-un-modele-de-35-milliards-de-parametres-dans-12-go-de-memoire/",
+            "ActuIA",
+            "Démocratise l'usage des grands modèles locaux."
+          ],
+          [
+            "Agents",
+            "DeepSeek accélère sa version V4.1",
+            "L'API DeepSeek-V4.1-Flash est désormais servie plus rapidement à prix inchangé. La guerre des tarifs continue sur les agents.",
+            "https://www.actuia.com/actualite/deepseek-accelere-les-agents-de-son-modele-v41-flash-a-prix-inchange/",
+            "ActuIA",
+            "Exerce une forte pression sur OpenAI."
+          ],
+          [
+            "Bourse",
+            "Suivi massif pour Anthropic",
+            "Dix-sept des vingt-deux banques introductrices lancent leur couverture boursière à l'achat. La période de silence prend fin.",
+            "https://www.actuia.com/actualite/les-banques-qui-ont-introduit-anthropic-en-bourse-lancent-leur-suivi-du-titre-a-l-achat/",
+            "ActuIA",
+            "Confirme la solidité financière des acteurs IA."
+          ],
+          [
+            "Inférence",
+            "Magnitude repousse les limites de la VRAM",
+            "Le moteur open source Magnitude permet de faire tourner un modèle de 66 Go sur une simple carte graphique de 24 Go.",
+            "https://www.actuia.com/actualite/magnitude-fait-tourner-un-modele-dia-de-66-go-sur-une-carte-graphique-de-24-go/",
+            "ActuIA",
+            "Rend accessibles des modèles très lourds."
+          ],
+          [
+            "Régulation",
+            "PANAME pour tester la mémorisation",
+            "La CNIL, l'ANSSI et Inria publient PANAME pour auditer ce que les IA ont mémorisé. La traçabilité devient une obligation.",
+            "https://www.actuia.com/actualite/la-cnil-et-lanssi-publient-paname-pour-tester-ce-quun-modele-dia-a-memorise/",
+            "ActuIA",
+            "Fixe les nouveaux critères de conformité."
+          ]
+        ],
+        "sciences": [
+          [
+            "Découverte",
+            "La plus grande grotte du Vietnam",
+            "Découverte par hasard en 1990 par un habitant, il a fallu dix-huit ans pour retrouver l'entrée de cette immense cavité.",
+            "https://www.futura-sciences.com/planete/actualites/vietnam-decembre-1990-homme-abrite-orage-jungle-vietnamienne-trouve-entree-grotte-immense-il-lui-faudra-pres-18-ans-retrouver-140011-prf21-140011/#xtor%3DRSS-8",
+            "Futura Sciences",
+            "Révèle les mystères géologiques préservés."
+          ],
+          [
+            "Santé",
+            "Lombalgie et inégalités de genre",
+            "Une étude internationale montre que les femmes subissent un fardeau d'invalidité bien plus lourd face au mal de dos.",
+            "https://www.futura-sciences.com/sante/actualites/mal-dos-lombalgie-femmes-confrontees-fardeau-invalidite-plus-important-chiffres-sont-alarmants-140246/#xtor%3DRSS-8",
+            "Futura Sciences",
+            "Oriente de nouvelles priorités de recherche médicale."
+          ],
+          [
+            "Climat",
+            "Preuve irréfutable d'une tempête solaire",
+            "Des données relevées en Antarctique confirment la tempête solaire géante de 14300 ans déjà repérée sur des arbres de la Durance.",
+            "https://www.futura-sciences.com/planete/actualites/terre-2023-arbres-fossiles-durance-revelent-tempete-solaire-geante-preuve-decisive-vient-etre-retrouvee-antarctique-140210/#xtor%3DRSS-8",
+            "Futura Sciences",
+            "Permet de mieux anticiper les risques solaires."
+          ],
+          [
+            "Allergies",
+            "Erreurs de diagnostic chez les bébés",
+            "Une étude sur 778 nourrissons prouve qu'un tiers des bébés dits allergiques à l'arachide ne le sont pas réellement.",
+            "https://www.futura-sciences.com/sante/actualites/allergies-tiers-bebes-allergiques-arachide-ne-seraient-pas-ce-revele-etude-778-nourrissons-k8p9-140194/#xtor%3DRSS-8",
+            "Futura Sciences",
+            "Modifie les protocoles pédiatriques."
+          ],
+          [
+            "Astronomie",
+            "Nouvelles images de l'astéroïde Dimorpho",
+            "La sonde Hera filme l'ombre en mouvement du premier astéroïde dévié par l'humanité. Le spectacle scientifique est total.",
+            "https://www.futura-sciences.com/sciences/actualites/asteroide-il-disparait-ombre-son-compagnon-avant-lui-faire-ombre-son-tour-voici-nouvelles-images-premier-asteroide-devie-humanite-140243/#xtor%3DRSS-8",
+            "Futura Sciences",
+            "Valide les techniques de défense planétaire."
+          ],
+          [
+            "Consommation",
+            "Forfaits eSIM pour les fêtes",
+            "GoMoWorld propose des forfaits data dès 3,99 euros pour voyager au Maroc à Noël. Une alternative aux frais d'itinérance.",
+            "https://www.futura-sciences.com/conso/bons-plans/guides-telecoms-voyage-maroc-noel-gomoworld-propose-forfaits-esim-399-12173/#xtor%3DRSS-8",
+            "Futura Sciences",
+            "Facilite les déplacements connectés."
+          ]
+        ],
+        "savoirs": [
+          [
+            "Sociologie",
+            "Repenser la domination des adultes",
+            "Un essai interroge la place accordée aux enfants dans notre société et critique la domination adulte persistante.",
+            "https://www.scienceshumaines.com/agenda/qui-peur-des-enfants-en-finir-avec-la-domination-des-adultes-0",
+            "Sciences Humaines",
+            "Nourrit la réflexion éducative contemporaine."
+          ],
+          [
+            "Art",
+            "Hommage à Marie Laurencin",
+            "Focus sur l'œuvre de la peintre et dessinatrice marquante du XXe siècle. Son style unique traverse les époques.",
+            "https://www.scienceshumaines.com/agenda/marie-laurencin",
+            "Sciences Humaines",
+            "Valorise le patrimoine artistique historique."
+          ],
+          [
+            "Médias",
+            "Financement obligatoire pour la BBC",
+            "Le gouvernement britannique étudie l'idée d'imposer le paiement de la redevance à tous les Britanniques, même non-utilisateurs.",
+            "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/royaume-uni-tous-les-britanniques-bientot-obliges-de-financer-la-bbc-2063124",
+            "France Culture",
+            "Questionne le modèle de l'audiovisuel public."
+          ],
+          [
+            "Géopolitique",
+            "Le discours de Yaïr Lapid",
+            "Depuis Jérusalem, le nouveau positionnement d'Israël marque une rupture diplomatique notable. Les réactions internationales affluent.",
+            "https://www.radiofrance.fr/franceculture/podcasts/les-enjeux-internationaux/discours-de-yair-lapid-un-virage-diplomatique-pour-israel-5943272",
+            "France Culture",
+            "Redessient les alliances au Moyen-Orient."
+          ],
+          [
+            "Culture",
+            "La survie des radios associatives",
+            "Face aux coupes budgétaires drastiques, Radio Grenouille à Marseille lance un appel aux dons pour survivre.",
+            "https://www.radiofrance.fr/franceculture/podcasts/l-info-culturelle-reportages-enquetes-analyses/la-survie-des-radios-associatives-dans-le-contexte-de-coupes-budgetaires-7945930",
+            "France Culture",
+            "Met en péril la diversité radiophonique."
+          ],
+          [
+            "Histoire",
+            "Aux origines de la technocratie",
+            "Au XVIe siècle déjà, la monarchie française s'entourait d'experts pour gouverner. L'expertise n'est pas une invention moderne.",
+            "https://www.radiofrance.fr/franceculture/podcasts/les-chantiers-de-la-recherche/aux-origines-de-la-technocratie-comment-la-monarchie-francaise-s-entourait-d-experts-au-16e-siecle-3565864",
+            "France Culture",
+            "Éclaire la genèse de l'État expert."
+          ]
+        ],
+        "jv": [
+          [
+            "GTA 6",
+            "Le mystère de la radio metal de GTA 6",
+            "Une analyse détaillée explique pourquoi la station metal The Chamber 106 déçoit les joueurs depuis la sortie du titre.",
+            "https://www.jeuxvideo.com/news/2120540/gta-6-la-radio-metal-est-ringarde-et-j-ai-trouve-la-raison.htm",
+            "JeuxVideo.com",
+            "Analyse la direction artistique d'un blockbuster."
+          ],
+          [
+            "Bethesda",
+            "Exploit d'un moddeur sur Oblivion",
+            "Un passionné surpasse le studio Bethesda en optimisant les performances de 35% sur le remaster d'Oblivion.",
+            "https://www.jeuxvideo.com/news/2120786/chez-lui-un-simple-moddeur-a-fait-mieux-que-les-developpeurs-de-bethesda-sur-elder-scrolls-35-de-performances.htm",
+            "JeuxVideo.com",
+            "Pointe les lacunes d'optimisation des studios."
+          ],
+          [
+            "Nintendo",
+            "Orelsan se confie sur sa culture jeu vidéo",
+            "Invité du podcast First Person Story, le rappeur dévoile son parcours de joueur et son amour inconditionnel pour Nintendo.",
+            "https://www.jeuxvideo.com/news/2120756/moi-je-suis-team-nintendo-orelsan-nous-devoile-son-parcours-de-joueur.htm",
+            "JeuxVideo.com",
+            "Croise pop culture et souvenirs vidéoludiques."
+          ],
+          [
+            "Pokémon",
+            "Guide des légendaires dans Pokopia",
+            "Toutes les astuces et emplacements pour capturer les pokémons légendaires de Pokémon Pokopia sont désormais répertoriés.",
+            "https://www.jeuxvideo.com/news/2069056/pokemons-legendaires-pokopia-ou-tous-les-trouver.htm",
+            "JeuxVideo.com",
+            "Guide pratique pour les joueurs assidus."
+          ],
+          [
+            "Assassin's Creed",
+            "Améliorations ultimes du Jackdaw",
+            "Le plan complet pour obtenir toutes les upgrades de niveau maximum du navire dans Black Flag Resynced.",
+            "https://www.jeuxvideo.com/news/2093636/plans-d-amelioration-ultime-du-jackdaw-assassin-s-creed-black-flag-resynced-position-et-comment-tous-les-obtenir.htm",
+            "JeuxVideo.com",
+            "Accompagne la progression dans le remake."
+          ],
+          [
+            "GTA 6",
+            "Trouver les véhicules demandés par Randy",
+            "La liste complète des voitures rares à dénicher pour réussir les missions annexes de Randy dans GTA 6.",
+            "https://www.jeuxvideo.com/news/2117518/randy-gta-6-liste-des-vehicules-demandes-et-ou-les-trouver.htm",
+            "JeuxVideo.com",
+            "Aide à l'accomplissement des quêtes annexes."
+          ]
+        ],
+        "musique": [
+          [
+            "Justice",
+            "Rebondissement dans l'affaire Bruel",
+            "Une décision du tribunal de Versailles relance l'enquête suite à la plainte d'une kinésithérapeute pour viol.",
+            "https://www.franceinfo.fr/culture/musique/patrick-bruel/affaire-de-violences-sexuelles/patrick-bruel-une-plainte-pour-viol-relancee_8332584.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo",
+            "Place l'artiste au cœur d'une tourmente judiciaire."
+          ],
+          [
+            "Enquête",
+            "Nouveaux éléments confirmés",
+            "Le dossier judiciaire s'alourdit avec cette décision de justice qui change la donne pour l'instruction en cours.",
+            "https://www.franceinfo.fr/culture/musique/patrick-bruel/affaire-de-violences-sexuelles/ca-change-tout-dans-le-dossier-une-decision-du-tribunal-de-versailles-relance-l-affaire-bruel_8332542.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo",
+            "Relance les investigations de la justice."
+          ],
+          [
+            "Documentaire",
+            "Le retour de Céline Dion à l'écran",
+            "Un nouveau film documentaire intitué 'I Will Go On' retracera les coulisses du retour triomphal de la diva québécoise.",
+            "https://www.franceinfo.fr/culture/musique/celine-dion-i-will-go-on-un-nouveau-documentaire-sur-les-coulisses-du-retour-de-la-diva-bientot-disponible_8332272.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo",
+            "Événement culturel très attendu par les fans."
+          ],
+          [
+            "Politique culturelle",
+            "Tribune d'alarme des musiciens",
+            "Des artistes classiques et contemporains dénoncent le désengagement de l'État sur fond de restrictions budgétaires.",
+            "https://www.franceinfo.fr/culture/musique/des-musiciens-classiques-et-contemporains-s-alarment-dans-une-tribune-d-un-desengagement-de-l-etat_8329932.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo",
+            "Met en lumière la précarité du spectacle vivant."
+          ],
+          [
+            "Chanson",
+            "Vincent Delerm se livre en images",
+            "Le chanteur publie 'Like', un recueil de photographies en mode mineur qui laisse une large part à l'imagination.",
+            "https://www.franceinfo.fr/culture/musique/chanson-francaise/entretien-j-aime-photographier-des-gens-de-dos-que-l-on-puisse-imaginer-comme-en-chanson-je-laisse-une-zone-a-colorier-vincent-delerm-raconte-ses-cliches-en-mode-mineur-dans-like_8321550.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo",
+            "Explore la sensibilité artistique de l'auteur."
+          ],
+          [
+            "Victoires",
+            "Annonce des nommés 2027",
+            "Vianney, Suzane et Bernard Lavilliers figurent parmi les nommés de la 42e édition. Julien Clerc recevra un trophée d'honneur.",
+            "https://www.franceinfo.fr/culture/musique/victoires-de-la-musique/bernard-lavilliers-vianney-suzane-adele-castillon-parmi-les-nommes-de-la-42e-edition-des-victoires-de-la-musique-julien-clerc-recevra-une-victoire-d-honneur_8329191.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo",
+            "Définit les temps forts de l'industrie musicale."
+          ]
+        ],
+        "culture": [
+          [
+            "Société",
+            "La présidentielle s'invite aux repas",
+            "À quelques mois de l'échéance de 2027, la politique s'annonce explosive lors des réveillons de fin d'année en famille.",
+            "https://www.franceinfo.fr/elections/souvent-a-table-on-ne-doit-pas-parler-de-politique-la-presidentielle-va-t-elle-gacher-nos-reveillons_8332626.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo",
+            "Témoigne de la polarisation de la société."
+          ],
+          [
+            "Musée",
+            "Emily in Paris au Grévin",
+            "Les statues de cire d'Emily Cooper et Sylvie Grateau font leur entrée officielle au Musée Grévin à Paris.",
+            "https://www.franceinfo.fr/culture/series/les-stars-d-emily-in-paris-entrent-au-musee-grevin_8332422.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo",
+            "Consacre la pop culture sérielle."
+          ],
+          [
+            "Spectacle",
+            "Dany Boon séduit toujours",
+            "L'humoriste fait un retour remarqué sur scène lors d'une grande soirée caritative pour le public populaire.",
+            "https://www.franceinfo.fr/culture/tres-genereux-tres-sympathique-dany-boon-de-retour-sur-scene-seduit-toujours-autant-le-public_8332230.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo",
+            "Confirme la cote de popularité de l'acteur."
+          ],
+          [
+            "Média",
+            "Appel à la grève à France Télévisions",
+            "Malgré un budget bouclé in extremis, les syndicats appellent à la grève ce jeudi pour protester contre les conditions.",
+            "https://www.lemonde.fr/actualite-medias/article/2026/12/16/france-televisions-malgre-un-budget-boucle-in-extremis-les-personnels-sont-appeles-a-se-mettre-en-greve-jeudi-17-decembre_6822274_3236.html",
+            "Le Monde",
+            "Perturbe la diffusion des programmes publics."
+          ],
+          [
+            "Podcast",
+            "L'intimité explorée sur Arte Radio",
+            "Une série documentaire sonore décrypte les souffrances subies dans l'intimité, des fessées aux morsures consenties.",
+            "https://www.lemonde.fr/culture/article/2026/12/16/je-ne-suis-pas-un-cheval-sur-arte-radio-fessees-gifles-morsures-temoignages-sur-les-souffrances-subies-dans-l-intimite_6822238_3246.html",
+            "Le Monde",
+            "Libère la parole sur les pratiques intimes."
+          ],
+          [
+            "Art contemporain",
+            "Bordeaux se transforme en agora",
+            "Le musée d'art contemporain accueille un projet artistique participatif ouvert à tous, mené par des étudiants.",
+            "https://www.lemonde.fr/culture/article/2026/12/16/les-artistes-thomas-hirschhorn-et-fanny-de-chaille-transforment-le-musee-d-art-contemporain-de-bordeaux-en-une-agora-joyeuse-ouverte-a-tous_6822225_3246.html",
+            "Le Monde",
+            "Renouvelle l'accès du public à l'art."
+          ]
+        ],
+        "retro": [
+          [
+            "Rétro",
+            "1885 — Histoire de Madagascar",
+            "L’histoire de Madagascar désigne l’histoire humaine de ce pays insulaire situé dans la partie occidentale de l'océan Indien, au sud-est de l'Afrique ; pour l’histoire naturelle, voir « géologie de Madagascar », « flore de Madagascar » et « faune de Madagascar ». L'île de Madagascar fait partie du continent africain et la république malgache est donc membre de l'Union africaine. La population de Madagascar est principalement issue d'apports africains, austronésiens et sémitiques.",
+            "https://fr.wikipedia.org/wiki/Histoire_de_Madagascar#:~:text=la%20reine%20de%20Madagascar%20Ranavalona%20III",
+            "Wikipédia",
+            "la reine de Madagascar Ranavalona III signe un traité d'alliance avec la France."
+          ]
+        ]
+      },
+      "footer": "Généré automatiquement le 17/12/2026 à 06:33 UTC."
     }
   ]
 }
