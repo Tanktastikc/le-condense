@@ -17401,6 +17401,780 @@
         ]
       },
       "footer": "Généré automatiquement le 23/12/2026 à 06:38 UTC."
+    },
+    {
+      "id": "2026-12-24",
+      "date": "Édition du 24/12/2026",
+      "une": "L'essentiel de l'actualité du jour",
+      "tonalite": "📡 Mode secours",
+      "concept": {
+        "terme": "Flux RSS",
+        "domaine": "Tech",
+        "definition": "Format de syndication permettant de récupérer automatiquement les titres et résumés publiés par les médias en temps réel."
+      },
+      "citation": {},
+      "a_surveiller": {},
+      "figures": [
+        {
+          "l": "Flux vérifiés",
+          "v": "290",
+          "c": "intl"
+        },
+        {
+          "l": "Rubriques",
+          "v": "10",
+          "c": "tech"
+        },
+        {
+          "l": "Synthèse IA",
+          "v": "Secours",
+          "c": "fin"
+        }
+      ],
+      "top": [
+        [
+          "ia",
+          "Voltalis simule sur la plateforme de NVIDIA des centres d'IA qui ralentissent quand le réseau sature"
+        ],
+        [
+          "tech",
+          "Le premier Cybercab livré à un particulier : un client choisi, un contrat verrouillé et une vidéo virale planifiée"
+        ],
+        [
+          "sciences",
+          "En 1960, un Britannique plante une misère dans une bonbonne de verre : il l'arrose une dernière fois en 1972, et elle pousse toujours des décennies plus tard"
+        ]
+      ],
+      "summary": {
+        "ia": "6 actualités sélectionnées.",
+        "tech": "6 actualités sélectionnées.",
+        "sciences": "6 actualités sélectionnées.",
+        "savoirs": "6 actualités sélectionnées.",
+        "jv": "6 actualités sélectionnées.",
+        "musique": "6 actualités sélectionnées.",
+        "culture": "6 actualités sélectionnées.",
+        "sport": "6 actualités sélectionnées.",
+        "economie": "6 actualités sélectionnées.",
+        "politique": "6 actualités sélectionnées.",
+        "justice": "6 actualités sélectionnées.",
+        "france": "6 actualités sélectionnées.",
+        "geopolitique": "6 actualités sélectionnées.",
+        "monde": "6 actualités sélectionnées.",
+        "retro": "Éphéméride historique."
+      },
+      "items": {
+        "ia": [
+          [
+            "Intelligence Artificielle",
+            "Voltalis simule sur la plateforme de NVIDIA des centres d'IA qui ralentissent quand le réseau sature",
+            "Voltalis a testé en simulation, avec la plateforme DSX de NVIDIA, une chaîne qui transforme les signaux du réseau et des marchés de l'électricité en consignes de ralentissement pour les GPU d'un centre de données d'IA. La réforme européenne de 2024 prévoit d'é",
+            "https://www.actuia.com/actualite/voltalis-simule-sur-la-plateforme-de-nvidia-des-centres-dia-qui-ralentissent-quand-le-reseau-sature/",
+            "ActuIA",
+            ""
+          ],
+          [
+            "Intelligence Artificielle",
+            "Le modèle Dust 9B de Sandflow génère des objets 3D modifiables en écrivant leur code",
+            "Dust 9B, modèle à poids ouverts du laboratoire français Sandflow, réservé aux usages non commerciaux, génère des objets 3D sous forme de programmes Python qu'on modifie en changeant un nombre. Sur 3DCodeBench, une épreuve de reconstruction d'objets d'après qua",
+            "https://www.actuia.com/actualite/le-modele-dust-9b-de-sandflow-genere-des-objets-3d-modifiables-en-ecrivant-leur-code/",
+            "ActuIA",
+            ""
+          ],
+          [
+            "Intelligence Artificielle",
+            "LookAtMyQuant fait tenir un modèle de 35 milliards de paramètres dans 12 Go de mémoire",
+            "LookAtMyQuant mesure ce que la compression coûte à chaque pièce d'un modèle et répartit les bits en conséquence : Qwen4-35B-A3B tient ainsi dans 12 Go de mémoire au lieu de 69 Go, sans réentraînement, pour moins de deux points perdus sur trois épreuves aux mes",
+            "https://www.actuia.com/actualite/lookatmyquant-fait-tenir-un-modele-de-35-milliards-de-parametres-dans-12-go-de-memoire/",
+            "ActuIA",
+            ""
+          ],
+          [
+            "Intelligence Artificielle",
+            "DeepSeek accélère les agents de son modèle V4.1 Flash à prix inchangé",
+            "DeepSeek-V4.1-Flash-1214, servi depuis le 14 décembre sous le nom d'API deepseek-flash au même prix et publié sous licence MIT, lance ses appels d'outils en parallèle et boucle plus vite les tâches d'agents. Artificial Analysis retrouve le progrès sur ses prop",
+            "https://www.actuia.com/actualite/deepseek-accelere-les-agents-de-son-modele-v41-flash-a-prix-inchange/",
+            "ActuIA",
+            ""
+          ],
+          [
+            "Intelligence Artificielle",
+            "Les banques qui ont introduit Anthropic en Bourse lancent leur suivi du titre à l'achat",
+            "À la fin de leur période de silence, le 14 décembre 2026, dix-sept des 22 banques du syndicat d'introduction d'Anthropic ont publié leurs premières analyses, toutes à l'achat ; les vingt maisons qui ont lancé leur suivi ce jour-là visent 140 à 185 dollars, 158",
+            "https://www.actuia.com/actualite/les-banques-qui-ont-introduit-anthropic-en-bourse-lancent-leur-suivi-du-titre-a-lachat/",
+            "ActuIA",
+            ""
+          ],
+          [
+            "Intelligence Artificielle",
+            "Magnitude fait tourner un modèle d'IA de 66 Go sur une carte graphique de 24 Go",
+            "Magnitude, moteur d'inférence open source sous licence Apache 2.0, garde en VRAM les poids les plus sollicités d'un modèle à mélange d'experts, place les suivants en mémoire vive et lit le reste sur le SSD en le préchargeant, ce qui fait tourner un fichier de ",
+            "https://www.actuia.com/actualite/magnitude-fait-tourner-un-modele-dia-de-66-go-sur-une-carte-graphique-de-24-go/",
+            "ActuIA",
+            ""
+          ]
+        ],
+        "tech": [
+          [
+            "Tech",
+            "Le premier Cybercab livré à un particulier : un client choisi, un contrat verrouillé et une vidéo virale planifiée",
+            "Tesla vient de livrer son premier Cybercab à un particulier d'Austin, pour 29&nbsp;990 dollars. Le robotaxi a fait seul le trajet depuis l'usine, huit jours avant la fin du pari entre Elon Musk et le youtubeur Marques Brownlee (MKBHD).",
+            "https://www.numerama.com/vroom/2407779-le-premier-cybercab-livre-a-un-particulier-un-client-choisi-un-contrat-verrouille-et-une-video-virale-planifiee.html",
+            "Numerama",
+            ""
+          ],
+          [
+            "Tech",
+            "« C’est inévitable » : Kevin Feige fait craindre le pire avec l’IA et Marvel",
+            "Alors que l’intelligence artificielle divise Hollywood, et que Denis Villeneuve vient d’assurer que Dune 3 ne contient aucune IA, Kevin Feige se montre plus ouvert. Le président de Marvel Studios estime que l’arrivée de l’IA dans le MCU est inévitable… mais pa",
+            "https://www.numerama.com/pop-culture/2407211-cest-inevitable-kevin-feige-ouvre-la-porte-a-lia-dans-les-prochains-films-marvel.html",
+            "Numerama",
+            ""
+          ],
+          [
+            "Tech",
+            "5 chefs-d’œuvre incontournables de Clint Eastwood à revoir en streaming",
+            "Clint Eastwood est mort ce mardi 22 décembre à l’âge de 96 ans, de causes naturelles, dans sa maison de Carmel, en Californie, a annoncé sa famille. Le grand public a d’abord adoré l’acteur, du poncho des westerns de Sergio Leone au 44 Magnum de l’inspecteur H",
+            "https://www.numerama.com/pop-culture/2407459-5-chefs-doeuvre-incontournables-de-clint-eastwood-a-revoir-en-streaming.html",
+            "Numerama",
+            ""
+          ],
+          [
+            "Tech",
+            "« Disponible aujourd’hui » : l’iPhone Duo est en stock partout en France, la demande a-t-elle faibli ?",
+            "En rupture de stock quelques minutes après l'ouverture des précommandes, l'iPhone Duo est désormais disponible dans les 20 Apple Store français avec une livraison en quelques jours sur Internet. Apple a-t-il réglé ses problèmes de production ou la demande pour",
+            "https://www.numerama.com/tech/2407429-disponible-aujourdhui-liphone-duo-est-en-stock-partout-en-france-la-demande-a-t-elle-faibli.html",
+            "Numerama",
+            ""
+          ],
+          [
+            "Tech",
+            "« Tu es Aragorn » : Gandalf a adoubé Jamie Dornan pendant le tournage de The Hunt for Gollum",
+            "Jamie Dornan, qui reprend le rôle d'Aragorn après Viggo Mortensen dans le film The Hunt for Gollum, a partagé une anecdote de tournage liée à Sir Ian McKellen. L'interprète de Gandalf l'a mis en confiance avec une phrase inoubliable.",
+            "https://www.numerama.com/pop-culture/2406949-tu-es-aragorn-gandalf-a-adoube-jamie-dornan-pendant-le-tournage-de-the-hunt-for-gollum.html",
+            "Numerama",
+            ""
+          ],
+          [
+            "Tech",
+            "« Nous pensons qu’il y a bien pire » : après avoir passé au crible plus de 100 millions de sessions d’IA chez Anthropic, des évaluateurs admettent ne pas savoir si elles sont dignes de confiance",
+            "Pendant deux mois et demi, les évaluateurs de METR ont eu accès aux coulisses d’Anthropic, presque comme des salariés. Ils ont lu ce que les IA se disent entre elles et glissé plus de 1 600 fausses attaques dans le système de surveillance, pour voir si quelqu’",
+            "https://www.numerama.com/tech/2406941-nous-pensons-quil-y-a-bien-pire-apres-avoir-passe-au-crible-plus-de-100-millions-de-sessions-dia-chez-anthropic-des-evaluateurs-admettent-ne-pas-savoir-si-elles-sont-dignes-de-con.html",
+            "Numerama",
+            ""
+          ]
+        ],
+        "sciences": [
+          [
+            "Sciences & Espace",
+            "En 1960, un Britannique plante une misère dans une bonbonne de verre : il l'arrose une dernière fois en 1972, et elle pousse toujours des décennies plus tard",
+            "Il s'appelle David Latimer. En 1960, cet ingénieur électricien britannique a planté une misère dans une bonbonne, l'arrosant pour la dernière fois en 1972. Si l'histoire est spectaculaire, elle repose néanmoins sur son seul témoignage.",
+            "https://www.futura-sciences.com/planete/actualites/plante-1960-britannique-plante-misere-bonbonne-verre-il-arrose-derniere-fois-1972-elle-pousse-toujours-decennies-plus-tard-prf21-140094/#xtor%3DRSS-8",
+            "Les dernières actualités de Futu",
+            ""
+          ],
+          [
+            "Sciences & Espace",
+            "Les feuilles du fraisier ? Une piste préventive et thérapeutique pour contrer Parkinson",
+            "Peut-on transformer un déchet agricole en allié thérapeutique ? Riches en polyphénols antioxydants, les feuilles de fraisiers finissent pourtant chaque année au rebut. Des chercheurs japonais ont testé leur extrait contre le stress oxydatif, facteur contribuan",
+            "https://www.futura-sciences.com/sante/actualites/parkinson-feuilles-fraisier-piste-preventive-therapeutique-contrer-parkinson-140182/#xtor%3DRSS-8",
+            "Les dernières actualités de Futu",
+            ""
+          ],
+          [
+            "Sciences & Espace",
+            "En France, des arbres millénaires poussent à flanc de falaise : le secret de leur longévité intrigue les chercheurs",
+            "Accrochés à des parois rocheuses, et dans des conditions extrêmes, des arbres millénaires continuent de croître, peu perturbés par les activités humaines alors que les forêts primaires ont quasiment disparu d’Europe. Comment ces écosystèmes ont-ils traversé le",
+            "https://www.futura-sciences.com/planete/actualites/arbre-france-arbres-millenaires-poussent-flanc-falaise-secret-leur-longevite-intrigue-chercheurs-139723/#xtor%3DRSS-8",
+            "Les dernières actualités de Futu",
+            ""
+          ],
+          [
+            "Sciences & Espace",
+            "Il y a plus de 2 000 ans, des artisans gaulois construisent une porte monumentale en Ardèche : des ingénieurs tentent aujourd’hui de reproduire leur travail",
+            "Des rideaux des théâtres romains à la courbure du pont du Gard, en passant par une porte monumentale gauloise, certains vestiges antiques sont de véritables énigmes techniques qui soulèvent bien des interrogations. Mécanismes de levage, stabilité des structure",
+            "https://www.futura-sciences.com/sciences/actualites/archeologie-il-y-plus-2-000-ans-artisans-gaulois-construisent-porte-monumentale-ardeche-ingenieurs-tentent-aujourdhui-reproduire-leur-travail-140470/#xtor%3DRSS-8",
+            "Les dernières actualités de Futu",
+            ""
+          ],
+          [
+            "Sciences & Espace",
+            "La supraconductivité approche de 0 °C : cette avancée annonce une révolution énergétique",
+            "Les supraconducteurs découverts il y a un siècle ne le sont qu'à des températures proches du zéro absolu. On en cherche depuis des décennies à des températures et pressions ambiantes, ce qui révolutionnerait la technologie et notre monde, de la médecine à la p",
+            "https://www.futura-sciences.com/sciences/actualites/physique-supraconductivite-approche-0-c-cette-avancee-annonce-revolution-energetique-140401/#xtor%3DRSS-8",
+            "Les dernières actualités de Futu",
+            ""
+          ],
+          [
+            "Sciences & Espace",
+            "Des vagues de plus de 50 mètres dans un lac italien : au Moyen Âge, l'Homme avait préparé le terrain sans le savoir",
+            "Des vagues de plus de 50 mètres dans un lac alpin. Des villages engloutis sans la moindre alerte. Des hommes du Moyen Âge qui, sans le savoir, ont armé la gâchette. Une étude publiée dans Nature Communications révèle comment deux catastrophes lacustres médiéva",
+            "https://www.futura-sciences.com/planete/actualites/tsunami-vagues-plus-50-metres-lac-italien-moyen-age-homme-avait-prepare-terrain-savoir-k8p9-140420/#xtor%3DRSS-8",
+            "Les dernières actualités de Futu",
+            ""
+          ]
+        ],
+        "savoirs": [
+          [
+            "Savoirs & Histoire",
+            "Du Patriarche au papounet",
+            "Du Patriarche au papounet a.lepesme@gmail.com mer 23/12/2026 - 15:32 « La paternité est une danse entre biologie et culture. » Rencontre avec Sarah Blaffer Hrdy&nbsp; Le bestiaire des papas poules, Laurence Serfaty&nbsp; La paternité, quelle histoire ? Aux ori",
+            "https://www.scienceshumaines.com/editions/du-patriarche-au-papounet",
+            "Sciences Humaines - Faisons conn",
+            ""
+          ],
+          [
+            "Savoirs & Histoire",
+            "La bataille de Nancy, tournant de l'histoire européenne",
+            "La bataille de Nancy, tournant de l'histoire européenne renaud.beauval… ven 18/12/2026 - 09:43 L’année 2027 marque les 550 ans de la bataille de Nancy, évènement historique majeur de l’histoire européenne.&nbsp; Conférence en présence de Jean-Baptiste Santamar",
+            "https://www.scienceshumaines.com/agenda/la-bataille-de-nancy-tournant-de-lhistoire-europeenne",
+            "Sciences Humaines - Faisons conn",
+            ""
+          ],
+          [
+            "Savoirs & Histoire",
+            "\"La guerre aux pauvres est en train de prendre la place de la lutte contre la pauvreté\" Olivier de Shutter",
+            "Toute cette semaine France culture vous propose un choix de livres et Bandes dessinées consacrés au secteur social et économique. Aujourd’hui, « la Fabrique de la pauvreté », une BD écrite par Olivier de Shutter, avec Juan Mendez aux dessins.",
+            "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/la-guerre-aux-pauvres-est-en-train-de-prendre-la-place-de-la-lutte-contre-la-pauvrete-olivier-de-shutter-1770848",
+            "France Culture - Actualités",
+            ""
+          ],
+          [
+            "Savoirs & Histoire",
+            "Royaume-Uni : quel avenir pour la Chambre des lords ?",
+            "Le Premier Ministre britannique Andy Burnham a annoncé vouloir réformer d’ici 2030 la Chambre des lords, chambre haute du parlement et institution historique. Quel rôle joue-t-elle réellement dans la démocratie d’outre-Manche ? Et surtout, par quoi Andy Burnha",
+            "https://www.radiofrance.fr/franceculture/podcasts/les-enjeux-internationaux/royaume-uni-quel-avenir-pour-la-chambre-des-lords-7763439",
+            "France Culture - Actualités",
+            ""
+          ],
+          [
+            "Savoirs & Histoire",
+            "Présidentielle : et la culture ? 4/5 : À la Roche-sur-Yon, les coupes de la Région mettent la culture sous pression",
+            "Il y a deux ans, en Vendée, la culture a été victime de coupes budgétaires draconiennes sur décision de la présidente de la Région Pays de la Loire, Christelle Morançais, vice-présidente du parti Horizons. Pour quelles conséquences aujourd'hui ?",
+            "https://www.radiofrance.fr/franceculture/podcasts/le-reportage-de-la-redaction/a-la-roche-sur-yon-les-coupes-de-la-region-mettent-la-culture-sous-pression-5455845",
+            "France Culture - Actualités",
+            ""
+          ],
+          [
+            "Savoirs & Histoire",
+            "Les millions de joueurs de « Borderlands 3 » aident à découvrir de nouvelles bactéries intestinales",
+            "Des scientifiques ont inséré un dispositif de sciences participatives dans le jeu de tir « Borderlands 3 ». Grâce aux 6 millions de participants, ils sont parvenus à identifier deux bactéries impliquées dans les maladies inflammatoires de l'intestin.",
+            "https://www.radiofrance.fr/franceculture/podcasts/avec-sciences/les-millions-de-joueurs-de-borderlands-3-aident-a-decouvrir-de-nouvelles-bacteries-intestinales-9277527",
+            "France Culture - Actualités",
+            ""
+          ]
+        ],
+        "jv": [
+          [
+            "Jeux Vidéo & Pop Culture",
+            "Où est passé le génie de Nintendo ? Voici ce qui me manque cruellement dans les nouveaux jeux Mario de sport",
+            "Longtemps synonymes de fun immédiat et de technicité diabolique, les jeux de sport Mario me donnent l’impression d’avoir perdu leur étincelle. Entre jeux en kit et exigence rabotée au profit du spectacle, le génie de Nintendo n'a probablement pas disparu mais ",
+            "https://www.jeuxvideo.com/news/2121479/ou-est-passe-le-genie-de-nintendo-voici-ce-qui-me-manque-cruellement-dans-les-nouveaux-jeux-mario-de-sport.htm",
+            "JeuxVideo.com",
+            ""
+          ],
+          [
+            "Jeux Vidéo & Pop Culture",
+            "5 IA prennent le contrôle du jeu vidéo aux choix les plus complexes : voici ce qu'elles ont fait",
+            "ChatGPT, Gemini, Claude, Grok et Copilot ont pris la manette sur Detroit : Become Human sans savoir qu'elles jouaient à un jeu vidéo. Confrontées aux dilemmes moraux des personnages du jeu, les 5 intelligences artificielles ont révélé des logiques bien distinc",
+            "https://www.jeuxvideo.com/news/2121601/5-ia-prennent-le-controle-du-jeu-video-aux-choix-les-plus-complexes-voici-ce-qu-elles-ont-fait.htm",
+            "JeuxVideo.com",
+            ""
+          ],
+          [
+            "Jeux Vidéo & Pop Culture",
+            "À 35 ans, la star du rap Travis Scott s'offre Lucia de GTA 6 pour reconstruire le chapitre 1 du jeu dans un clip marquant",
+            "Plus d’un mois après la sortie de GTA 6, Travis Scott illustre le morceau phare de la fin du chapitre 1 dans un clip où apparaît l’actrice de Lucia : Manni L. Perez, de sorte à reconstituer des scènes du jeu en vrai !",
+            "https://www.jeuxvideo.com/news/2121500/a-35-ans-la-star-du-rap-travis-scott-s-offre-lucia-de-gta-6-pour-reconstruire-le-chapitre-1-du-jeu-dans-un-clip-marquant.htm",
+            "JeuxVideo.com",
+            ""
+          ],
+          [
+            "Jeux Vidéo & Pop Culture",
+            "Armure de plates de Malafroid Crimson Desert : où récupérer les 5 pièces de cet ensemble d’armure dont tous les joueurs parlent ?",
+            "Crimson Desert regorge d’armes et d’équipements, sauf que tous ces objets très précieux sont souvent bien cachés dans le monde ouvert de Pywel. Si vous traînez sur les réseaux sociaux, vous avez sûrement aperçu des images de l’armure de plates de Malafroid (Fr",
+            "https://www.jeuxvideo.com/news/2072487/armure-de-plates-de-malafroid-crimson-desert-ou-recuperer-les-5-pieces-de-cet-ensemble-d-armure-dont-tous-les-joueurs-parlent.htm",
+            "JeuxVideo.com",
+            ""
+          ],
+          [
+            "Jeux Vidéo & Pop Culture",
+            "GTA 6 : même si les ventes de Xbox Series explosent, voici pourquoi la PS5 gagnera toujours",
+            "Depuis l'arrivée de GTA 6, le marché des consoles tourne à plein régime et les revendeurs peinent à suivre la cadence. Le jeu de Rockstar provoque un boom massif sur les ventes de machines, si bien que les stocks fondent à vue d'œil un peu partout ! En premièr",
+            "https://www.jeuxvideo.com/news/2121476/gta-6-meme-si-les-ventes-de-xbox-series-explosent-voici-pourquoi-la-ps5-gagnera-toujours.htm",
+            "JeuxVideo.com",
+            ""
+          ],
+          [
+            "Jeux Vidéo & Pop Culture",
+            "Les joueurs PS5 convaincus par les jeux Xbox : c'est la tendance des précommandes 2027",
+            "Forza Horizon 6 et Fable figurent dans le top 5 des précommandes PS5 pour 2027, selon les estimations d'Alinea Analytics. Un signal fort sur l'attente des joueurs PlayStation, qui soulève aussi des questions sur le catalogue exclusif de Sony.",
+            "https://www.jeuxvideo.com/news/2121400/les-joueurs-ps5-convaincus-par-les-jeux-xbox-c-est-la-tendance-des-precommandes-2027.htm",
+            "JeuxVideo.com",
+            ""
+          ]
+        ],
+        "musique": [
+          [
+            "Musique & Sorties",
+            "Peter Gabriel et la créativité : \"Il y a beaucoup d'imaginaire dans mon travail",
+            "L'auteur, compositeur et interprète britannique Peter Gabriel est l'invité exceptionnel, toute cette semaine, du Monde d'Elodie, à l'occasion de la sortie de son dernier album \"O/I\". Épisode 3 : \"Sledgehammer\".",
+            "https://www.franceinfo.fr/replay-radio/le-monde-d-elodie/peter-gabriel-et-la-creativite-il-y-a-beaucoup-d-imaginaire-dans-mon-travail_8314617.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            ""
+          ],
+          [
+            "Musique & Sorties",
+            "\"Il y a des signaux qui font peur cette année\" : le créateur de la comédie musicale \"Black Legends\", Valéry Rodriguez, ne cache pas son inquiétude pour le spectacle vivant",
+            "Une version renouvelée de ce show, hommage euphorisant à la musique noire américaine, revient cet hiver au 13e Art à Paris avant de partir en tournée en régions au printemps.",
+            "https://www.franceinfo.fr/culture/coups-de-coeur-culture/il-y-a-des-signaux-qui-font-peur-cette-annee-le-createur-de-la-comedie-musicale-black-legends-valery-rodriguez-ne-cache-pas-son-inquietude-pour-le-spectacle-vivant_8335002.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            ""
+          ],
+          [
+            "Musique & Sorties",
+            "\"Pump Up the Volume\" ou la première défaite du sampler",
+            "Pendant ces vacances, nous explorons les révolutions technologiques qui ont transformé les musiques populaires. Aujourd'hui, le succès et les problèmes de musiciens qui ont utilisé un échantillonneur pour construire un tube.",
+            "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/pump-up-the-volume-ou-la-premiere-defaite-du-sampler_8314566.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            ""
+          ],
+          [
+            "Musique & Sorties",
+            "Grève à l'Opéra de Paris : une partie du personnel mobilisée, des représentations perturbées",
+            "Onze représentations ont été annulées et quatre réadaptées pour subvenir à la programmation artistique de fin d'année.",
+            "https://www.franceinfo.fr/culture/musique/opera/greve-a-l-opera-de-paris-une-partie-du-personnel-mobilisee-des-representations-perturbees_8339723.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            ""
+          ],
+          [
+            "Musique & Sorties",
+            "Mohamed Mounir, star engagée de la musique égyptienne, est décédé à 72 ans",
+            "Au cours d'une carrière de plus de quatre décennies, \"El King\" a inventé son style, mêlant des mélodies de sa Nubie natale à des influences pop, et de musique arabe contemporaine.",
+            "https://www.franceinfo.fr/culture/musique/mohamed-mounir-star-engagee-de-la-musique-egyptienne-est-decede-a-72-ans_8338655.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            ""
+          ],
+          [
+            "Musique & Sorties",
+            "Willylancien ou la banalité des impostures IA",
+            "Pendant ces vacances, nous explorons les révolutions technologiques qui ont transformé les musiques populaires. Aujourd'hui, un \"artiste\" qui n'existe pas et a pourtant du succès : l'intelligence artificielle permet désormais d'inventer couramment des chanteur",
+            "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/ces-chansons-qui-font-les-fetes-willylancien-ou-la-banalite-des-impostures-ia_8314569.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            ""
+          ]
+        ],
+        "culture": [
+          [
+            "Culture",
+            "REPORTAGE. \"Les gens ici ont envie de faire la fête\" : dans un cabaret près de Strasbourg, la présidentielle est évitée mais les préoccupations bien présentes",
+            "Comment le monde de la culture apprivoise la campagne présidentielle ? Franceinfo s'est rendu au Royal Palace, un cabaret installé au cœur d'un village alsacien, pour recueillir l'avis des professionnels et des clients.",
+            "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-les-gens-ici-ont-envie-de-faire-la-fete-dans-un-cabaret-pres-de-strasbourg-la-presidentielle-est-evitee-mais-les-preoccupations-bien-presentes_8314599.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
+            ""
+          ],
+          [
+            "Culture",
+            "Repas de Noël : plan de table, sujets à éviter… Les astuces pour un réveillon sans dispute",
+            "Alors que plus de huit Français sur dix célèbrent le réveillon de Noël, les repas en famille ne sont pas toujours de tout repos. Entre les longues heures passées à table et les sujets sensibles qui peuvent provoquer des désaccords, voici quelques conseils qui ",
+            "https://www.franceinfo.fr/culture/noel-fetes-de-fin-annees/repas-de-noel-plan-de-table-sujets-a-eviter-les-astuces-pour-un-reveillon-sans-dispute_8341988.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
+            ""
+          ],
+          [
+            "Culture",
+            "A Nice, les Martiniquais Edouard Glissant et Serge Hélénon à l’honneur dans deux expositions à la Villa Arson",
+            "Deux accrochages, l’un consacré aux liens de l’écrivain, poète et philosophe avec des artistes, l’autre au peintre et sculpteur, mettent en lumière les deux artistes.",
+            "https://www.lemonde.fr/culture/article/2026/12/24/a-nice-les-martiniquais-edouard-glissant-et-serge-helenon-a-l-honneur-dans-deux-expositions-a-la-villa-arson_6825046_3246.html",
+            "Culture : Toute l’actualité sur ",
+            ""
+          ],
+          [
+            "Culture",
+            "Depuis la sortie de « GTA VI », le duo français Justice se place en pole position de l’électro internationale",
+            "Xavier de Rosnay et Gaspard Augé, qui ont composé « Grand Theft Auto VI : Original Score », la bande originale du très populaire jeu vidéo, se sont hissés en tête des écoutes des plateformes de musique streaming grâce au single « Flower in a Hurricane ».",
+            "https://www.lemonde.fr/culture/article/2026/12/23/depuis-la-sortie-de-gta-vi-le-duo-francais-justice-se-place-en-pole-position-de-l-electro-internationale_6824919_3246.html",
+            "Culture : Toute l’actualité sur ",
+            ""
+          ],
+          [
+            "Culture",
+            "Le Palais de Tokyo va fermer pour travaux pendant deux ans, à partir de l’été 2027",
+            "Confronté aux dernières canicules à Paris, le musée d’art contemporain va faire l’objet d’une rénovation, alors que sa toiture, ses menuiseries et ses fenêtres datent en « grande partie de 1937 », soit l’année de sa construction.",
+            "https://www.lemonde.fr/culture/article/2026/12/23/le-palais-de-tokyo-va-fermer-pour-travaux-pendant-deux-ans-a-partir-de-l-ete-2027_6824903_3246.html",
+            "Culture : Toute l’actualité sur ",
+            ""
+          ],
+          [
+            "Culture",
+            "« Nourrices », sur France.tv, quand tourne le lait de la tendresse humaine au XIXᵉ siècle",
+            "Inspirée d’un fait historique, l’afflux de jeunes femmes du Morvan à Paris, la série choisit la voie du mélodrame plutôt que celle du naturalisme.",
+            "https://www.lemonde.fr/culture/article/2026/12/23/nourrices-sur-france-tv-quand-tourne-le-lait-de-la-tendresse-humaine-au-xix-siecle_6824900_3246.html",
+            "Culture : Toute l’actualité sur ",
+            ""
+          ]
+        ],
+        "sport": [
+          [
+            "Sport",
+            "Rodri : « Les équipes qui gagnent sont celles avec le meilleur milieu »",
+            "Rodri : « Les équipes qui gagnent sont celles avec le meilleur milieu »",
+            "https://www.lequipe.fr/Football/Video/Liga-rodri-les-equipes-qui-gagnent-sont-celles-avec-le-meilleur-milieu/20248226#at_medium=RSS_feeds",
+            "L'Équipe - L'actualité du sport ",
+            ""
+          ],
+          [
+            "Sport",
+            "Guillaume Restes, gardien de Toulouse récemment appelé chez les Bleus : « Aller en équipe de France par copinage, c'est impossible »",
+            "Auteur d'un début de saison solide qui lui a ouvert la porte des Bleus où il a retrouvé Fabien Barthez, le gardien de Toulouse Guillaume Restes revient pour « L'Équipe » sur ses performances au TFC et sa nouvelle vie d'international.",
+            "https://www.lequipe.fr/Football/Article/Guillaume-restes-gardien-de-toulouse-recemment-appele-chez-les-bleus-aller-en-equipe-de-france-par-copinage-c-est-impossible/1752700#at_medium=RSS_feeds",
+            "L'Équipe - L'actualité du sport ",
+            ""
+          ],
+          [
+            "Sport",
+            "Arsenal pourrait mettre fin au prêt du milieu de terrain Ethan Nwaneri au Borussia Dortmund",
+            "Peu utilisé depuis son arrivée en Allemagne en août, le jeune milieu offensif anglais Ethan Nwaneri pourrait retrouver Arsenal dès janvier avant de rejoindre un autre club pour la deuxième partie de saison, selon « The Times ».",
+            "https://www.lequipe.fr/Football/Actualites/Arsenal-pourrait-mettre-fin-au-pret-du-milieu-de-terrain-ethan-nwaneri-au-borussia-dortmund/1753000#at_medium=RSS_feeds",
+            "L'Équipe - L'actualité du sport ",
+            ""
+          ],
+          [
+            "Sport",
+            "Les Rockets font tomber une pluie de 3-points sur Philadelphie",
+            "NBA – Sans LeBron James ni Joel Embiid, Philadelphie n’a pas existé face à une équipe de Houston insolente à 3-pts (97-124). Le choc allait donc se jouer sans LeBron […]",
+            "https://www.basketusa.com/news/976103/les-rockets-font-pleuvoir-les-3-points-sur-philadelphie/",
+            "Basket USA",
+            ""
+          ],
+          [
+            "Sport",
+            "Les Nuggets « new look » infligent aux Lakers leur plus grosse défaite de la saison",
+            "NBA – Avec 39 points de Jamal Murray et 22 paniers à 3-points, les Nuggets surclassent les Lakers (132-110). Pour ne rien arranger, Luka Doncic est sorti sur blessure. Après […]",
+            "https://www.basketusa.com/news/976099/les-nuggets-new-look-infligent-aux-lakers-leur-plus-grosse-defaite-de-la-saison/",
+            "Basket USA",
+            ""
+          ],
+          [
+            "Sport",
+            "Maladroits mais increvables, les Celtics signent la passe de dix",
+            "NBA – Après une première période noire, les Celtics ont dû s’arracher pour repousser les Blazers (107-104) malgré 35% de réussite sur la soirée. Boston en est à 10 victoires […]",
+            "https://www.basketusa.com/news/976096/maladroits-mais-increvables-les-celtics-signent-la-passe-de-dix/",
+            "Basket USA",
+            ""
+          ]
+        ],
+        "economie": [
+          [
+            "Économie",
+            "Des animaux 100 % créoles menacés d’abandon en Guadeloupe",
+            "En Guadeloupe, des animaux d’élevage créoles sont menacés d’abandon. À cause de la manière dont ils sont élevés, ils ne sont pas assez rentables pour leurs propriétaires. Pourtant, les espèces créoles résistent mieux aux chaleurs extrêmes.",
+            "https://www.franceinfo.fr/economie/emploi/metiers/agriculture/des-animaux-100-creoles-menaces-d-abandon-en-guadeloupe_8341691.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            ""
+          ],
+          [
+            "Économie",
+            "Les virements interbancaires classiques suspendus du 25 au 27 décembre et du 1er au 3 janvier",
+            "Les virements bancaires instantanés et les transferts d'argent par les applications comme Lydia ou Wero, eux, fonctionneront normalement, dans la majorité des cas, pendant cette période.",
+            "https://www.franceinfo.fr/economie/les-virements-interbancaires-classiques-suspendus-du-25-au-27-decembre-et-du-1er-au-3-janvier_8342066.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            ""
+          ],
+          [
+            "Économie",
+            "Samarcande, la cité ouzbèke de la Route de la soie aux mille couleurs",
+            "Le \"20 Heures\" vous emmène ce soir dans une cité légendaire de la Route de la soie : Samarcande, en Ouzbékistan. Avec ses mosquées aux coupoles bleues et ses palais étincelants, la cité est l'une des plus vieilles villes du monde, inscrite au patrimoine mondia",
+            "https://www.franceinfo.fr/economie/tourisme/samarcande-la-cite-ouzbeke-de-la-route-de-la-soie-aux-mille-couleurs_8342084.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            ""
+          ],
+          [
+            "Économie",
+            "\"C'est beaucoup trop cher\" : pourquoi certains automobilistes boudent l'autoroute A69 ?",
+            "Ouverte le 6 novembre, l'autoroute A69 entre Toulouse et Castres divise toujours les automobilistes. Si certains apprécient le temps gagné sur leurs trajets quotidiens, la plupart jugent le péage trop cher et continuent d'emprunter les routes nationales et dép",
+            "https://www.franceinfo.fr/environnement/crise-climatique/chantier-de-l-autoroute-a69/c-est-beaucoup-trop-cher-pourquoi-certains-automobilistes-boudent-l-autoroute-a69_8342060.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            ""
+          ],
+          [
+            "Économie",
+            "Usines à l'arrêt, chômage partiel… Pourquoi Stellantis met-il un coup de frein à sa production ?",
+            "Une action au plus bas, qui a perdu 89% en plus de deux ans, des ventes en berne et des sites à l’arrêt… Comment le constructeur automobile Stellantis en est-il arrivé là ? Et surtout, est-il capable de rebondir ? Les syndicats s’inquiètent fortement du futur ",
+            "https://www.franceinfo.fr/economie/automobile/usines-a-l-arret-chomage-partiel-pourquoi-stellantis-met-il-un-coup-de-frein-a-sa-production_8342051.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            ""
+          ],
+          [
+            "Économie",
+            "\"Cela me met en danger réel\" : pourquoi le vol de données visant la Commission de la carte de presse inquiète de nombreux journalistes",
+            "La CCIJP a été victime d'une cyberattaque et des dizaines de milliers de données, dont des adresses personnelles, ont été mises en ligne par l'auteur du piratage. Un suspect a été interpellé mardi dans le cadre de l'enquête ouverte par la section de lutte cont",
+            "https://www.franceinfo.fr/economie/medias/cela-me-met-en-danger-reel-pourquoi-le-vol-de-donnees-de-la-commission-de-la-carte-de-presse-inquiete-de-nombreux-journalistes_8341526.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            ""
+          ]
+        ],
+        "politique": [
+          [
+            "Politique & Institutions",
+            "Pour passer à la VIᵉ République, Jean-Luc Mélenchon assume de passer outre l’avis du Conseil constitutionnel",
+            "En dehors des « contradictions » pointées par les constitutionnalistes interrogés par « Le Monde », le projet de Jean-Luc Mélenchon porte aussi en lui, comme celui de Marine Le Pen, un passage en force institutionnel. Les deux candidats prônent un référendum v",
+            "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/pour-passer-a-la-vi-republique-jean-luc-melenchon-assume-de-passer-outre-l-avis-du-conseil-constitutionnel_6825048_6205049.html",
+            "Politique : Toute l’actualité su",
+            ""
+          ],
+          [
+            "Politique & Institutions",
+            "« Le vote des vieux n’est pas une opinion qu’on combat, c’est une erreur qu’on corrige » : le cri indigné de trois membres de « TéléVioc »",
+            "Dans une tribune au « Monde », Francis Carrier, le fondateur du média en ligne, et les journalistes Laure Adler et Hélène Mathieu déplorent que « les caricatures servent à faire des vieux un problème à gérer plutôt que des citoyens à entendre ».",
+            "https://www.lemonde.fr/idees/article/2026/12/24/le-vote-des-vieux-n-est-pas-une-opinion-qu-on-combat-c-est-une-erreur-qu-on-corrige-le-cri-indigne-de-trois-membres-de-televioc_6825044_3232.html",
+            "Politique : Toute l’actualité su",
+            ""
+          ],
+          [
+            "Politique & Institutions",
+            "Présidentielle 2027 : à quatre mois de l’élection, les « modérés » cherchent toujours leur candidat",
+            "Alors qu’Edouard Philippe et Gabriel Attal ont, jusqu’à présent, mené campagne à droite, le MoDem et de nombreux macronistes sont persuadés que la clé de l’élection à venir se trouve auprès des électeurs de droite et de gauche captés par Emmanuel Macron en 201",
+            "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/24/presidentielle-2027-a-quatre-mois-de-l-election-les-moderes-cherchent-toujours-leur-candidat_6825038_6205049.html",
+            "Politique : Toute l’actualité su",
+            ""
+          ],
+          [
+            "Politique & Institutions",
+            "Elections dans la fonction publique : derrière le regain de participation, une très forte colère",
+            "Dévoilés mardi soir, les résultats du scrutin, qui s’est tenu du 3 au 10 décembre, montrent que la hiérarchie entre les syndicats demeure inchangée. La CGT conserve la première place.",
+            "https://www.lemonde.fr/politique/article/2026/12/23/elections-dans-la-fonction-publique-derriere-le-regain-de-participation-une-tres-forte-colere_6824911_823448.html",
+            "Politique : Toute l’actualité su",
+            ""
+          ],
+          [
+            "Politique & Institutions",
+            "Sud Liban : pourquoi le retrait de la Finul inquiète-t-il autant ?",
+            "Emmanuel Macron a choisi le sud du Liban pour son dernier repas de Noël aux côtés des soldats français déployés à l’étranger. Un choix symbolique alors que la FINUL doit amorcer son retrait.",
+            "https://www.lemonde.fr/videos/video/2026/12/23/sud-liban-pourquoi-le-retrait-de-la-finul-inquiete-t-il-autant_6824908_1669088.html",
+            "Politique : Toute l’actualité su",
+            ""
+          ],
+          [
+            "Politique & Institutions",
+            "« Avec le chèque éducation, le risque est de passer du libre choix de l’établissement par les parents au libre choix des élèves par l’établissement »",
+            "L’historien de l’éducation Sylvain Charat analyse, dans une tribune au « Monde », la proposition du candidat à l’élection présidentielle David Lisnard d’instaurer un chèque éducation. Il estime que la mise en concurrence n’est pas une priorité de l’éducation n",
+            "https://www.lemonde.fr/idees/article/2026/12/23/avec-le-cheque-education-le-risque-est-de-passer-du-libre-choix-de-l-etablissement-par-les-parents-au-libre-choix-des-eleves-par-l-etablissement_6824899_3232.html",
+            "Politique : Toute l’actualité su",
+            ""
+          ]
+        ],
+        "justice": [
+          [
+            "Justice & Société",
+            "Quand le transporteur de lingots d’or censé livrer en main propre dépose le colis dans la boîte aux lettres",
+            "La cour d’appel d’Amiens condamne Elite Express à rembourser au vendeur la valeur de la marchandise disparue, actualisée en fonction de l’envolée du cours de l’once du précieux métal.",
+            "https://www.lemonde.fr/argent/article/2026/12/24/quand-le-transporteur-de-lingots-d-or-cense-livrer-en-main-propre-depose-le-colis-dans-la-boite-aux-lettres_6825042_1657007.html",
+            "Société : Toute l’actualité sur ",
+            ""
+          ],
+          [
+            "Justice & Société",
+            "Appels aux SAMU, passages aux urgences : les hôpitaux franciliens sous tension avant les fêtes",
+            "Alors que les épidémies de grippe, de Covid-19 et de bronchiolite progressent encore dans l’Hexagone, l’activité se tend dans les établissements d’Ile-de-France, l’une des premières régions passée en phase épidémique pour la grippe. Des « records d’appels » au",
+            "https://www.lemonde.fr/societe/article/2026/12/23/appels-aux-samu-passages-aux-urgences-les-hopitaux-franciliens-sous-tension-avant-les-fetes_6824921_3224.html",
+            "Société : Toute l’actualité sur ",
+            ""
+          ],
+          [
+            "Justice & Société",
+            "« On a trouvé notre manière de lutter, cherchez la vôtre » : deux mois après l’attentat de Trappes, une « marche pour le vivre-ensemble » traverse la France",
+            "Partie du Vieux-Port à Marseille, la marche contre le racisme lancée au lendemain de l’attentat de Trappes doit arriver dans la ville des Yvelines dimanche 27 décembre, après plus de 780 kilomètres parcourus. Elle était mardi soir à Joigny, dans l’Yonne, où le",
+            "https://www.lemonde.fr/societe/article/2026/12/23/on-a-trouve-notre-maniere-de-lutter-cherchez-la-votre-deux-mois-apres-l-attentat-de-trappes-une-marche-pour-le-vivre-ensemble-traverse-la-france_6824891_3224.html",
+            "Société : Toute l’actualité sur ",
+            ""
+          ],
+          [
+            "Justice & Société",
+            "La Ville de Paris met à l’abri près de 200 jeunes personnes migrantes",
+            "Depuis plusieurs semaines, ces personnes dormaient devant une résidence d’artistes non loin de l’Hôtel de ville.",
+            "https://www.lemonde.fr/societe/article/2026/12/23/la-ville-de-paris-met-a-l-abri-pres-de-200-jeunes-personnes-migrantes_6824880_3224.html",
+            "Société : Toute l’actualité sur ",
+            ""
+          ],
+          [
+            "Justice & Société",
+            "Alain Klarsfeld, chercheur : « Certains hommes sont mis en difficulté aiguë, et les politiques publiques d’égalité doivent cesser de l’ignorer »",
+            "Dans les milieux les moins favorisés, les hommes font, eux aussi, face à des obstacles liés à leur genre, en particulier dans l’accès à l’emploi. La Norvège, qui a mis en place des mesures pour combattre ce malaise masculin, montre la voie à suivre, estime le ",
+            "https://www.lemonde.fr/idees/article/2026/12/23/alain-klarsfeld-chercheur-certains-hommes-sont-mis-en-difficulte-aigue-et-les-politiques-publiques-d-egalite-doivent-cesser-de-l-ignorer_6824878_3232.html",
+            "Société : Toute l’actualité sur ",
+            ""
+          ],
+          [
+            "Justice & Société",
+            "Ebola : le Kenya déclare la fin de la première épidémie du virus sur son sol",
+            "Au total, neuf cas ont été confirmés dans le pays, après le retour au pays d’un Kényan qui vivait en RDC, et deux d’entre eux sont morts. Les autorités assurent maintenir une « surveillance renforcée », soulignant que « de nouveaux cas pourraient encore être i",
+            "https://www.lemonde.fr/international/article/2026/12/23/ebola-le-kenya-declare-la-fin-de-la-premiere-epidemie-du-virus-sur-son-sol_6824870_3210.html",
+            "Société : Toute l’actualité sur ",
+            ""
+          ]
+        ],
+        "france": [
+          [
+            "France",
+            "\"Ce n'est pas normal\" : privés d'eau potable, des habitants de la Nièvre se retrouvent sans aide de leurs communes pour acheter des bouteilles",
+            "Boire l'eau du robinet, la faire bouillir ou cuisiner avec… Ces gestes du quotidien sont désormais interdits dans 33 communes du nord-est de la Nièvre. L’eau y est trop chargée en fluor. Les 4 500 habitants concernés se retrouvent à acheter eux-mêmes des boute",
+            "https://www.franceinfo.fr/environnement/pollution/qualite-de-l-eau/ce-n-est-pas-normal-prives-d-eau-potable-des-habitants-de-la-nievre-se-retrouvent-sans-aide-de-leurs-communes-pour-acheter-des-bouteilles_8342075.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ],
+          [
+            "France",
+            "Plus de 46 000 faux parfums saisis : les douanes démantèlent une usine clandestine en Île-de-France",
+            "Le 1er décembre, les enquêteurs de la douane ont découvert une usine clandestine de parfums contrefaits au Blanc-Mesnil, en Seine-Saint-Denis. Plus de 46 000 flacons remplis et 60 000 autres prêts à être étiquetés ont été saisis. Ces produits présentaient des ",
+            "https://www.franceinfo.fr/faits-divers/police/plus-de-46-000-faux-parfums-saisis-les-douanes-demantelent-une-usine-clandestine-en-ile-de-france_8342024.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ],
+          [
+            "France",
+            "L'ambiance de Noël dans la Grotte de la Pierre de Volvic",
+            "Noël approche à grands pas. La magie de cette fête reprend vie dans la Grotte de la Pierre de Volvic, dans le Puy-de-Dôme.",
+            "https://www.franceinfo.fr/decouverte/noel/l-ambiance-de-noel-dans-la-grotte-de-la-pierre-de-volvic_8342036.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ],
+          [
+            "France",
+            "Un homme défenestre les jumelles de 3 mois de son ex-compagne à Pantin, leur pronostic vital engagé",
+            "L'homme, pris à partie par les habitants du quartier et grièvement blessé, a été hospitalisé.",
+            "https://www.franceinfo.fr/faits-divers/un-homme-defenestre-les-jumelles-de-3-mois-de-son-ex-compagne-a-pantin-leur-pronostic-vital-engage_8342003.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ],
+          [
+            "France",
+            "Dans le Morbihan, l'enfant placé de la communauté des gens du voyage sera hébergé chez sa tante à partir de jeudi",
+            "Le garçon avait été placé après avoir dénoncé des violences physiques et des agressions sociales dans sa famille, provoquant la colère des gens du voyage.",
+            "https://www.franceinfo.fr/faits-divers/l-enfant-place-de-la-communaute-des-gens-du-voyage-sera-heberge-chez-sa-tante-a-partir-de-jeudi-dans-le-morbihan_8341982.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ],
+          [
+            "France",
+            "Ce maire présente ses vœux sur du 2Be3",
+            "\"Cormelles toujours, par amour\". Vous allez l'avoir en tête pour la journée ! Le maire de Cormelles-le-Royal, Jean-Marie Guillemin, a décidé de présenter ses voeux le 18 décembre à ses habitants de manière plutôt originale. Il a repris le tube des 2Be3 \"Partir",
+            "https://www.franceinfo.fr/france/normandie/ce-maire-presente-ses-v-ux-sur-du-2be3_8341781.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ]
+        ],
+        "geopolitique": [
+          [
+            "Géopolitique & Défense",
+            "La Suède s’associe à l’Allemagne pour développer et acquérir conjointement le futur missile Taurus NEO",
+            "Ce n’est que très récemment que l’état-major suédois a décidé d’acquérir le missile de croisière air-sol à longue portée KEPD-350 Taurus, développé dans le cadre d’une coopération associant Saab à MBDA Deutschland, au sein de la coentreprise Taurus Systems Gmb",
+            "https://www.opex360.com/2026/12/23/la-suede-sassocie-a-lallemagne-pour-developper-et-acquerir-conjointement-le-futur-missile-taurus-neo/",
+            "Zone Militaire",
+            ""
+          ],
+          [
+            "Géopolitique & Défense",
+            "L’Italie dément tout transfert d’avions de combat Eurofighter F2000 T1 à l’Ukraine",
+            "Aligner plusieurs modèles d’avions de combat n’est sans doute pas pertinent au regard des contraintes en matière de logistique, de maintien en condition opérationnelle et de formation. Pourtant, ayant reçu l’assurance que seize JAS-39 Gripen C/D allaient lui ê",
+            "https://www.opex360.com/2026/12/23/litalie-dement-tout-transfert-davions-de-combat-eurofighter-f2000-t1-a-lukraine/",
+            "Zone Militaire",
+            ""
+          ],
+          [
+            "Géopolitique & Défense",
+            "Pour ses nouvelles missions, la force Sentinelle troque ses Renault Kangoo contre des Dacia Bigster 4×4",
+            "Lancée après les attentats jihadistes commis à Paris en janvier 2015 avec 10 000 soldats, l’opération intérieure [OPINT] Sentinelle n’a cessé d’évoluer. Désormais, elle ne concerne plus seulement la lutte contre le terrorisme étant donné qu’elle est appelée à ",
+            "https://www.opex360.com/2026/12/22/pour-ses-nouvelles-missions-la-force-sentinelle-troque-ses-renault-kangoo-contre-des-dacia-bigster-4x4/",
+            "Zone Militaire",
+            ""
+          ],
+          [
+            "Géopolitique & Défense",
+            "Le Canada est sur le point de commander seize hélicoptères UH-160 Black Hawk américains pour 1,3 milliard de dollars",
+            "Entre provocations diplomatiques et bras de fer commercial, les relations entre Washington et Ottawa sont mises à rude épreuve depuis le retour du président Trump à la Maison Blanche. Cette situation a conduit le Canada à diversifier ses partenariats et ses al",
+            "https://www.opex360.com/2026/12/22/le-canada-est-sur-le-point-de-commander-seize-helicopteres-uh-160-black-hawk-americains-pour-13-milliard-de-dollars/",
+            "Zone Militaire",
+            ""
+          ],
+          [
+            "Géopolitique & Défense",
+            "L’Allemagne confirme la commande de 75 chars Leopard 2A8 supplémentaires auprès de KNDS",
+            "Dans leur rapport sur l’avenir de l’Arme blindée cavalerie, les députés Michel Criaud [Horizons] et Romain Tonussi [RN] ont estimé que les 200 chars Leclerc XLR prévus par la Loi de programmation militaire 2024-30 actualisée sont insuffisants pour que la Franc",
+            "https://www.opex360.com/2026/12/22/lallemagne-confirme-la-commande-de-75-chars-leopard-2a8-supplementaires-aupres-de-knds/",
+            "Zone Militaire",
+            ""
+          ],
+          [
+            "Géopolitique & Défense",
+            "L’armée de l’Air & de l’Espace se dote de simulateurs de manœuvres anti-G",
+            "Lors d’un combat aérien, un pilote de chasse est soumis à de fortes accélérations susceptibles de l’exposer à un risque de voile noir, de voile gris, voire de perte de conscience [G-LOC pour G Loss Of Consciousness et A-LOC pour Almost Lost of Consciousness]. ",
+            "https://www.opex360.com/2026/12/21/larmee-de-lair-de-lespace-se-dote-de-simulateurs-de-manoeuvres-anti-g/",
+            "Zone Militaire",
+            ""
+          ]
+        ],
+        "monde": [
+          [
+            "Monde",
+            "La trêve de Noël entre la Russie et l'Ukraine a débuté après une ultime journée de bombardement",
+            "Les observateurs internationaux européens restent prudents sur la capacité de la Russie à respecter le cessez-le-feu qui doit durer deux jours.",
+            "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/la-treve-de-noel-entre-la-russie-et-l-ukraine-a-debute-apres-une-ultime-journee-de-bombardement_8342099.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            ""
+          ],
+          [
+            "Monde",
+            "La diplomate guyanienne Catherine Pollard nommée secrétaire générale de l'ONU par intérim",
+            "Les grandes puissances disposant d'un droit de véto n'arrivent pas à se mettre d'accord sur la personne qui succédera à Antonio Guterres",
+            "https://www.franceinfo.fr/monde/onu/la-diplomate-guyanienne-catherine-pollard-nommee-secretaire-generale-de-l-onu-par-interim_8342042.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            ""
+          ],
+          [
+            "Monde",
+            "Le stade, espace de lutte féministe en Iran",
+            "🇮🇷En Iran, la présence des femmes dans les stades est très récente : elle date de 2019, après la mort de la \"Blue Girl\", une supportrice iranienne condamnée pour avoir voulu assister à un match de football⚽. Aujourd'hui, les femmes ont accès à la tribune, sous",
+            "https://www.franceinfo.fr/monde/iran/le-stade-espace-de-lutte-feministe-en-iran_8341637.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            ""
+          ],
+          [
+            "Monde",
+            "\"Cela nous fait rire\" : des Russes hissent le drapeau soviétique à la frontière lituanienne avec Kaliningrad",
+            "Le drapeau de l'URSS est visible depuis la plupart des quartiers de Vistytis, ville frontalière avec l'exclave russe. Les habitants lituaniens y répondent avec des drapeaux ukrainiens et de leur pays, explique le média public lituanien LRT.",
+            "https://www.franceinfo.fr/monde/russie/cela-nous-fait-rire-des-russes-hissent-le-drapeau-sovietique-a-la-frontiere-lituanienne-avec-kaliningrad_8341592.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            ""
+          ],
+          [
+            "Monde",
+            "VRAI OU FAUX. Le ministre des Affaires étrangères français, Jean-Noël Barrot, est-il vraiment entré dans Gaza ?",
+            "Le chef de la diplomatie française a annoncé lundi être entré dans ce territoire dévasté par les bombardements israéliens, \"une première\" depuis 2023. Si Jean-Noël Barrot a bien foulé le sol gazaoui d'un point de vue géographique, il n'est cependant pas sorti ",
+            "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-le-ministre-des-affaires-etrangeres-francais-jean-noel-barrot-est-il-vraiment-entre-dans-gaza_8341232.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            ""
+          ],
+          [
+            "Monde",
+            "A Gaza, \"ils ont besoin de tout\" : le cardinal Pierbattista Pizzaballa lance un nouvel appel à la solidarité internationale",
+            "Après avoir passé plusieurs jours dans l'enclave palestinienne, le cardinal a été bouleversé par les conditions de vie des Gazaouis.",
+            "https://www.franceinfo.fr/monde/palestine/gaza/a-gaza-ils-ont-besoin-de-tout-le-cardinal-pierbattista-pizzaballa-lance-un-nouvel-appel-a-la-solidarite-internationale_8341709.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            ""
+          ]
+        ],
+        "retro": [
+          [
+            "Rétro",
+            "1794 — Loi du Maximum général",
+            "La loi du Maximum général est une seconde loi française instituant le maximum décroissant du prix des grains à la suite des réticences des directoires de département à en appliquer une première. Elle est votée le 29 septembre 1793 par la Convention. Une première loi, votée le 4 mai 1793, avait établi la taxation du prix des grains par chaque administration de département pour son ressort en fonction du prix moyen pendant les premiers mois de l'année, le recensement des stocks, avec des visites domiciliaires menées par les municipalités, et un droit de réquisition des districts pour approvisionner les marchés de leur circonscription.",
+            "https://fr.wikipedia.org/wiki/Loi_du_Maximum_g%C3%A9n%C3%A9ral#:~:text=en%20France%20r%C3%A9volutionn%C3%A9e%2C%20abolition%20de%20la",
+            "Wikipédia",
+            "en France révolutionnée, abolition de la loi du maximum général."
+          ]
+        ]
+      },
+      "footer": "Généré automatiquement le 24/12/2026 à 06:39 UTC."
     }
   ]
 }
