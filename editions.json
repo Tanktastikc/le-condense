@@ -21989,6 +21989,780 @@
         ]
       },
       "footer": "Généré automatiquement le 28/12/2026 à 06:49 UTC."
+    },
+    {
+      "id": "2026-12-29",
+      "date": "Édition du 29/12/2026",
+      "une": "L'essentiel de l'actualité du jour",
+      "tonalite": "📡 Mode secours",
+      "concept": {
+        "terme": "Flux RSS",
+        "domaine": "Tech",
+        "definition": "Format de syndication permettant de récupérer automatiquement les titres et résumés publiés par les médias en temps réel."
+      },
+      "citation": {},
+      "a_surveiller": {},
+      "figures": [
+        {
+          "l": "Flux vérifiés",
+          "v": "290",
+          "c": "intl"
+        },
+        {
+          "l": "Rubriques",
+          "v": "10",
+          "c": "tech"
+        },
+        {
+          "l": "Synthèse IA",
+          "v": "Secours",
+          "c": "fin"
+        }
+      ],
+      "top": [
+        [
+          "ia",
+          "Mistral AI prévient des utilisateurs de Vibe d'une intrusion survenue début novembre"
+        ],
+        [
+          "tech",
+          "« Aucune raison d’attendre » : la Suède valide le FSD de Tesla sans attendre la fin du processus de l’UE"
+        ],
+        [
+          "sciences",
+          "Après 20 ans d’observations de Hubble, les astronomes découvrent ce que cache cette étrange planète naine en forme d’œuf aux confins du Système solaire"
+        ]
+      ],
+      "summary": {
+        "ia": "6 actualités sélectionnées.",
+        "tech": "6 actualités sélectionnées.",
+        "sciences": "6 actualités sélectionnées.",
+        "savoirs": "6 actualités sélectionnées.",
+        "jv": "6 actualités sélectionnées.",
+        "musique": "6 actualités sélectionnées.",
+        "culture": "6 actualités sélectionnées.",
+        "sport": "6 actualités sélectionnées.",
+        "economie": "6 actualités sélectionnées.",
+        "politique": "6 actualités sélectionnées.",
+        "justice": "6 actualités sélectionnées.",
+        "france": "6 actualités sélectionnées.",
+        "geopolitique": "6 actualités sélectionnées.",
+        "monde": "6 actualités sélectionnées.",
+        "retro": "Éphéméride historique."
+      },
+      "items": {
+        "ia": [
+          [
+            "Intelligence Artificielle",
+            "Mistral AI prévient des utilisateurs de Vibe d'une intrusion survenue début novembre",
+            "Un tiers non identifié a accédé à un nombre limité de sandboxes de Vibe créées les 3 et 4 novembre 2026, d'après un courriel de Mistral AI daté du 24 décembre et relayé par Fuites Infos et Cyberattaque.org. L'entreprise ne sait pas ce qui a été copié et recomm",
+            "https://www.actuia.com/actualite/mistral-ai-previent-des-utilisateurs-de-vibe-dune-intrusion-survenue-debut-novembre/",
+            "ActuIA",
+            ""
+          ],
+          [
+            "Intelligence Artificielle",
+            "Voltalis simule sur la plateforme de NVIDIA des centres d'IA qui ralentissent quand le réseau sature",
+            "Voltalis a testé en simulation, avec la plateforme DSX de NVIDIA, une chaîne qui transforme les signaux du réseau et des marchés de l'électricité en consignes de ralentissement pour les GPU d'un centre de données d'IA. La réforme européenne de 2024 prévoit d'é",
+            "https://www.actuia.com/actualite/voltalis-simule-sur-la-plateforme-de-nvidia-des-centres-dia-qui-ralentissent-quand-le-reseau-sature/",
+            "ActuIA",
+            ""
+          ],
+          [
+            "Intelligence Artificielle",
+            "Le modèle Dust 9B de Sandflow génère des objets 3D modifiables en écrivant leur code",
+            "Dust 9B, modèle à poids ouverts du laboratoire français Sandflow, réservé aux usages non commerciaux, génère des objets 3D sous forme de programmes Python qu'on modifie en changeant un nombre. Sur 3DCodeBench, une épreuve de reconstruction d'objets d'après qua",
+            "https://www.actuia.com/actualite/le-modele-dust-9b-de-sandflow-genere-des-objets-3d-modifiables-en-ecrivant-leur-code/",
+            "ActuIA",
+            ""
+          ],
+          [
+            "Intelligence Artificielle",
+            "LookAtMyQuant fait tenir un modèle de 35 milliards de paramètres dans 12 Go de mémoire",
+            "LookAtMyQuant mesure ce que la compression coûte à chaque pièce d'un modèle et répartit les bits en conséquence : Qwen4-35B-A3B tient ainsi dans 12 Go de mémoire au lieu de 69 Go, sans réentraînement, pour moins de deux points perdus sur trois épreuves aux mes",
+            "https://www.actuia.com/actualite/lookatmyquant-fait-tenir-un-modele-de-35-milliards-de-parametres-dans-12-go-de-memoire/",
+            "ActuIA",
+            ""
+          ],
+          [
+            "Intelligence Artificielle",
+            "DeepSeek accélère les agents de son modèle V4.1 Flash à prix inchangé",
+            "DeepSeek-V4.1-Flash-1214, servi depuis le 14 décembre sous le nom d'API deepseek-flash au même prix et publié sous licence MIT, lance ses appels d'outils en parallèle et boucle plus vite les tâches d'agents. Artificial Analysis retrouve le progrès sur ses prop",
+            "https://www.actuia.com/actualite/deepseek-accelere-les-agents-de-son-modele-v41-flash-a-prix-inchange/",
+            "ActuIA",
+            ""
+          ],
+          [
+            "Intelligence Artificielle",
+            "Les banques qui ont introduit Anthropic en Bourse lancent leur suivi du titre à l'achat",
+            "À la fin de leur période de silence, le 14 décembre 2026, dix-sept des 22 banques du syndicat d'introduction d'Anthropic ont publié leurs premières analyses, toutes à l'achat ; les vingt maisons qui ont lancé leur suivi ce jour-là visent 140 à 185 dollars, 158",
+            "https://www.actuia.com/actualite/les-banques-qui-ont-introduit-anthropic-en-bourse-lancent-leur-suivi-du-titre-a-lachat/",
+            "ActuIA",
+            ""
+          ]
+        ],
+        "tech": [
+          [
+            "Tech",
+            "« Aucune raison d’attendre » : la Suède valide le FSD de Tesla sans attendre la fin du processus de l’UE",
+            "La Suède vient d'autoriser le FSD supervisé de Tesla (TAD en Europe), sans attendre la décision formelle de la Commission européenne prévue en janvier. Au printemps, l'administration suédoise recommandait pourtant de voter contre.",
+            "https://www.numerama.com/vroom/2409209-aucune-raison-dattendre-la-suede-valide-le-fsd-de-tesla-sans-attendre-la-fin-du-processus-de-lue.html",
+            "Numerama",
+            ""
+          ],
+          [
+            "Tech",
+            "La petite fusée Vega C a profité du couac d’Ariane 6 pour la doubler sur le pas de tir de Kourou",
+            "Une fusée Vega C a placé en orbite six satellites radar italiens Nimbus SAR ce lundi 28 décembre 2026, depuis Kourou, avec cinq jours de retard. Elle a dû attendre à cause d'Ariane 6, qui reste bloquée au sol jusqu'en janvier.",
+            "https://www.numerama.com/sciences/2408879-la-petite-fusee-vega-c-a-profite-du-couac-dariane-6-pour-la-doubler-sur-le-pas-de-tir-de-kourou.html",
+            "Numerama",
+            ""
+          ],
+          [
+            "Tech",
+            "Microsoft le gardait secret depuis 34 ans : le code source de Windows 3.1 fuite sur Internet à cause d’un vieux CD d’IBM",
+            "Le code source de Windows 3.1 a été publié le jour de Noël sur Internet Archive, sans autorisation connue de Microsoft. Il provient d'un CD lié à un système d'exploitation d'IBM, et des passionnés ont déjà réussi à le faire fonctionner.",
+            "https://www.numerama.com/cyberguerre/2408941-deniche-sur-un-vieux-cd-lie-a-ibm-un-anonyme-a-publie-le-code-source-de-windows-3-1-34-ans-apres-sa-sortie.html",
+            "Numerama",
+            ""
+          ],
+          [
+            "Tech",
+            "La Google Pixel Watch 5, l’une des meilleures montres connectées de 2026, est 160 € moins chère sur Amazon",
+            "[Deal du jour] Présentée par Google en août 2026, la Pixel Watch 5 connaît déjà une sérieuse baisse de prix. Amazon affiche la version 41 mm à 259,84 € au lieu de 419 €.",
+            "https://www.numerama.com/tech/2408963-la-google-pixel-watch-5-lune-des-meilleures-montres-connectees-de-2026-est-160-e-moins-chere-sur-amazon.html",
+            "Numerama",
+            ""
+          ],
+          [
+            "Tech",
+            "BYD offre la conduite assistée en ville gratuite à vie sur 3 millions de voitures",
+            "Depuis le 27 décembre 2026, BYD déploie par mise à jour à distance une aide à la conduite en ville sur environ 3 millions de voitures en Chine, avec la promesse qu'elle restera gratuite à vie. Chez Tesla, le FSD ne se vend plus qu'en abonnement.",
+            "https://www.numerama.com/vroom/2408901-byd-offre-la-conduite-assistee-en-ville-gratuite-a-vie-sur-3-millions-de-voitures.html",
+            "Numerama",
+            ""
+          ],
+          [
+            "Tech",
+            "Le Problème à trois corps saison 2 : tout savoir sur la suite de la série Netflix",
+            "La série de science-fiction de Netflix revient le jeudi 14 janvier 2027 avec une saison 2 de six épisodes. Sortie, histoire, casting, bande-annonce... Voici tout ce que vous devez savoir sur la suite du Problème à trois corps, adaptée de la saga de Liu Cixin.",
+            "https://www.numerama.com/pop-culture/1658194-le-probleme-a-3-corps-saison-2-tout-ce-que-lon-sait-sur-la-suite-de-la-serie-netflix.html",
+            "Numerama",
+            ""
+          ]
+        ],
+        "sciences": [
+          [
+            "Sciences & Espace",
+            "Après 20 ans d’observations de Hubble, les astronomes découvrent ce que cache cette étrange planète naine en forme d’œuf aux confins du Système solaire",
+            "Et si un océan d'eau liquide avait jadis existé au cœur de Hauméa ? Vingt ans d'observations de Hubble dévoilent les secrets de cette étrange planète naine en forme d'œuf au-delà de Neptune.",
+            "https://www.futura-sciences.com/sciences/actualites/astronomie-apres-20-ans-observations-hubble-astronomes-decouvrent-ce-cache-cette-etrange-planete-naine-forme-oeuf-confins-systeme-solaire-140553/#xtor%3DRSS-8",
+            "Les dernières actualités de Futu",
+            ""
+          ],
+          [
+            "Sciences & Espace",
+            "Une historienne se plonge dans des livres de cuisine du Moyen Âge : elle y retrouve des gestes et des préparations qui rappellent les recettes de nos grands-mères",
+            "C’est auprès de sa grand-mère qu’elle a appris à cuisiner. Des recettes préparées sans peser ni vraiment mesurer, où l'observation des textures et des transformations guide les gestes. Cette transmission nourrit aujourd’hui sa réflexion d’historienne de l’alim",
+            "https://www.futura-sciences.com/sciences/actualites/moyen-age-historienne-plonge-livres-cuisine-moyen-age-elle-y-retrouve-gestes-preparations-rappellent-recettes-nos-grands-meres-140560/#xtor%3DRSS-8",
+            "Les dernières actualités de Futu",
+            ""
+          ],
+          [
+            "Sciences & Espace",
+            "Alzheimer : les variants génétiques courants pèsent plus qu'estimé, révèle une étude sur 2,8 millions de personnes",
+            "183 620 patients. 2,8 millions d'individus analysés. Une seule étude publiée dans Nature en octobre 2026. Les chercheurs viennent de cartographier 127 régions de l'ADN liées au risque d'Alzheimer, dont 48 complètement inédites. Une avancée qui change la façon ",
+            "https://www.futura-sciences.com/sante/actualites/maladie-alzheimer-alzheimer-variants-genetiques-courants-pesent-plus-questime-revele-etude-28-millions-personnes-k8p9-140468/#xtor%3DRSS-8",
+            "Les dernières actualités de Futu",
+            ""
+          ],
+          [
+            "Sciences & Espace",
+            "Météo du Nouvel An : les dernières prévisions pour le 31 décembre et le 1er janvier risquent de contrarier les projets de nombreux Français",
+            "Après la grande douceur de Noël, l'hiver sera de retour jeudi pile pour le dernier jour de l’année 2026. Froid, neige, fortes pluies, vent violent, et grésil risquent de perturber les festivités du Nouvel An.",
+            "https://www.futura-sciences.com/planete/actualites/meteo-meteo-nouvel-an-dernieres-previsions-31-decembre-1er-janvier-risquent-contrarier-projets-nombreux-francais-140557/#xtor%3DRSS-8",
+            "Les dernières actualités de Futu",
+            ""
+          ],
+          [
+            "Sciences & Espace",
+            "Faire le plein sans passer à la station-service : le pari de ce réservoir mobile VEVOR",
+            "Pourquoi courir à la station-service chaque fois qu'un équipement motorisé tombe à court de carburant ? Avec son réservoir de 60 litres, sa pompe manuelle et ses roues intégrées, VEVOR propose une véritable station de ravitaillement mobile qui simplifie la vie",
+            "https://www.futura-sciences.com/conso/bons-plans/guides-tech-faire-plein-passer-station-service-pari-ce-reservoir-mobile-vevor-12232/#xtor%3DRSS-8",
+            "Les dernières actualités de Futu",
+            ""
+          ],
+          [
+            "Sciences & Espace",
+            "Chauffer une pièce sans assécher l'air ni subir de bruit : ce radiateur à bain d'huile de 2 300 W mise sur 11 éléments et une minuterie",
+            "Lorsque les températures chutent, les chauffages soufflants d'appoint dépannent vite, mais leur bruit constant et la sensation d'air sec finissent souvent par gêner dans une chambre ou un bureau.",
+            "https://www.futura-sciences.com/conso/bons-plans/guides-chauffage-ventilation-chauffer-piece-assecher-air-ni-subir-bruit-ce-radiateur-bain-huile-2-300-w-mise-11-elements-minuterie-12230/#xtor%3DRSS-8",
+            "Les dernières actualités de Futu",
+            ""
+          ]
+        ],
+        "savoirs": [
+          [
+            "Savoirs & Histoire",
+            "Du Patriarche au papounet",
+            "Du Patriarche au papounet a.lepesme@gmail.com mer 23/12/2026 - 15:32 « La paternité est une danse entre biologie et culture. » Rencontre avec Sarah Blaffer Hrdy&nbsp; Le bestiaire des papas poules, Laurence Serfaty&nbsp; La paternité, quelle histoire ? Aux ori",
+            "https://www.scienceshumaines.com/editions/du-patriarche-au-papounet",
+            "Sciences Humaines - Faisons conn",
+            ""
+          ],
+          [
+            "Savoirs & Histoire",
+            "La bataille de Nancy, tournant de l'histoire européenne",
+            "La bataille de Nancy, tournant de l'histoire européenne renaud.beauval… ven 18/12/2026 - 09:43 L’année 2027 marque les 550 ans de la bataille de Nancy, évènement historique majeur de l’histoire européenne.&nbsp; Conférence en présence de Jean-Baptiste Santamar",
+            "https://www.scienceshumaines.com/agenda/la-bataille-de-nancy-tournant-de-lhistoire-europeenne",
+            "Sciences Humaines - Faisons conn",
+            ""
+          ],
+          [
+            "Savoirs & Histoire",
+            "La revue de presse internationale, émission du mardi 29 décembre 2026",
+            "La revue de presse internationale, émission du mardi 29 décembre 2026",
+            "https://www.radiofrance.fr/franceculture/podcasts/la-revue-de-presse-internationale/la-revue-de-presse-internationale-emission-du-mardi-29-decembre-2026-4863731",
+            "France Culture - Actualités",
+            ""
+          ],
+          [
+            "Savoirs & Histoire",
+            "\"La population baisserait de 20% d'ici 2050, si nous stoppions l'immigration\" François Héran",
+            "Cette semaine nous vous proposons des entretiens sur les grandes questions liées à l'actualité sociale et économiques du moment. Ce matin Ouafia Kheniche s'est entretenue avec le démographe François Héran, professeur honoraire au Collège de France sur la chair",
+            "https://www.radiofrance.fr/franceculture/podcasts/le-journal-de-l-eco/la-population-baisserait-de-20-d-ici-2050-si-nous-stoppions-l-immigration-francois-heran-3428481",
+            "France Culture - Actualités",
+            ""
+          ],
+          [
+            "Savoirs & Histoire",
+            "Au Bangladesh, le spectre d’un retour de Sheikh Hasina ravive les violences politiques",
+            "L'ancienne Première ministre Sheikh Hasina a tenté lundi 28 décembre, de rentrer au Bangladesh, malgré la peine de mort qui l'y attend. Réfugiée en Inde depuis la chute de son régime, elle avait été condamnée par contumace à la peine de mort pour crime contre ",
+            "https://www.radiofrance.fr/franceculture/podcasts/les-enjeux-internationaux/au-bangladesh-le-spectre-d-un-retour-de-sheikh-hasina-ravive-les-violences-politiques-8843835",
+            "France Culture - Actualités",
+            ""
+          ],
+          [
+            "Savoirs & Histoire",
+            "Au Sénégal, les traces de la Seconde Guerre mondiale dans la mémoire culturelle",
+            "Des chants de femmes aux poèmes de Léopold Sédar Senghor, la Seconde Guerre mondiale a profondément marqué le patrimoine culturel sénégalais. Début décembre, à Dakar, chercheurs et artistes français et sénégalais se sont réunis pour explorer cet héritage mécon",
+            "https://www.radiofrance.fr/franceculture/podcasts/le-reportage-de-la-redaction/au-senegal-les-traces-de-la-seconde-guerre-mondiale-dans-la-memoire-culturelle-5657549",
+            "France Culture - Actualités",
+            ""
+          ]
+        ],
+        "jv": [
+          [
+            "Jeux Vidéo & Pop Culture",
+            "Ne jetez pas la boite de votre PS5, contrairement à ce que vous dit PlayStation",
+            "Au lendemain de Noël, PlayStation UK a invité les joueurs à jeter le carton de leur PS5 fraîchement déballée. Un conseil léger sur le papier, mais qui entre directement en collision avec les propres règles de Sony...",
+            "https://www.jeuxvideo.com/news/2121825/ne-jetez-pas-la-boite-de-votre-ps5-contrairement-a-ce-que-vous-dit-playstation.htm",
+            "JeuxVideo.com",
+            ""
+          ],
+          [
+            "Jeux Vidéo & Pop Culture",
+            "GTA 6 : « Ce n’est pas un jeu », 38 000 urgentistes réclament la censure des scènes de violence dans les hôpitaux du jeu",
+            "L’American College of Emergency Physicians (ACEP), qui représente 38 000 urgentistes américains, a adressé une lettre ouverte à Rockstar Games le 15 décembre 2026. L’organisation réclame la suppression des scènes de violence dans les hôpitaux de GTA 6.",
+            "https://www.jeuxvideo.com/news/2121769/gta-6-ce-n-est-pas-un-jeu-38-000-urgentistes-reclament-la-censure-des-scenes-de-violence-dans-les-hopitaux-du-jeu.htm",
+            "JeuxVideo.com",
+            ""
+          ],
+          [
+            "Jeux Vidéo & Pop Culture",
+            "Cette invasion de virus créés par IA dans ce jeu vidéo oblige Steam a suspendre d'urgence la boutique communautaire",
+            "Le 23 décembre 2026, Valve a gelé en urgence les nouveaux ajouts sur le Steam Workshop de l'un des jeux vidéo indépendants les plus appréciés de la communauté. En cause : une vague massive de mods malveillants générés par intelligence artificielle, menaçant di",
+            "https://www.jeuxvideo.com/news/2121698/cette-invasion-de-virus-crees-par-ia-dans-ce-jeu-video-oblige-steam-a-suspendre-d-urgence-la-boutique-communautaire.htm",
+            "JeuxVideo.com",
+            ""
+          ],
+          [
+            "Jeux Vidéo & Pop Culture",
+            "Pfister Astron GTA 6 : Où trouver la Porsche Macan facilement ?",
+            "On vous révèle l'emplacement d'une super voiture de GTA VI à enregistrer dans l'un de vos garages : la Pfister Astron, un SUV basé sur un modèle de Porsche. Si vous pouvez en trouver un peu partout, voici un spot facile et garanti.",
+            "https://www.jeuxvideo.com/news/2121809/pfister-astron-gta-6-ou-trouver-la-porsche-macan-facilement.htm",
+            "JeuxVideo.com",
+            ""
+          ],
+          [
+            "Jeux Vidéo & Pop Culture",
+            "Baldur's Gate 3 et Star Wars KOTOR ont un point commun indéniable, mais le remake prend une voie totalement différente !",
+            "Le remake de Star Wars : Knights of the Old Republic a refait surface début décembre lors des Game Awards. Mais avant de se laisser séduire par le côté obscur de cette nouvelle version, il convient de se rappeler que le jeu d'origine repose sur un système bien",
+            "https://www.jeuxvideo.com/news/2121680/baldur-s-gate-3-et-star-wars-kotor-ont-un-point-commun-indeniable-mais-le-remake-prend-une-voie-totalement-differente.htm",
+            "JeuxVideo.com",
+            ""
+          ],
+          [
+            "Jeux Vidéo & Pop Culture",
+            "Les animations de ce jeu noté 18/20 sont ratées, mais les développeurs ont une bonne excuse",
+            "Créer un jeu vidéo, c’est une sorte de miracle, entend-on souvent. Il est vrai que le média qui nous intéresse tant unit beaucoup de catégories et de spécialités pour qu’une idée se transforme en quelque chose de beau et de jouable. Le problème, c’est que parf",
+            "https://www.jeuxvideo.com/news/2121686/les-animations-de-ce-jeu-note-18-20-sont-ratees-mais-les-developpeurs-ont-une-bonne-excuse.htm",
+            "JeuxVideo.com",
+            ""
+          ]
+        ],
+        "musique": [
+          [
+            "Musique & Sorties",
+            "Musique concrète : la fabrique du quotidien sonore d'aujourd'hui",
+            "Pendant ces vacances, nous explorons les révolutions technologiques qui ont transformé les musiques populaires. Aujourd'hui, les jerks électroniques de Pierre Henry et Michel Colombier en 1967, début d'une transformation radicale de l'environnement sonore des ",
+            "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/musique-concrete-la-fabrique-du-quotidien-sonore-d-aujourd-hui_8314764.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            ""
+          ],
+          [
+            "Musique & Sorties",
+            "Bousculade mortelle avant le concert de Tiakola : ce que l'on sait du drame",
+            "Une affluence supérieure à la capacité du stade, une possible billetterie parallèle et des tensions autour des accès... De nouvelles pistes sont étudiées par les autorités après la bousculade m0rtelle survenue avant un concert du rappeur français Tiakola, same",
+            "https://www.franceinfo.fr/monde/afrique/cameroun/bousculade-mortelle-avant-le-concert-de-tiakola-ce-que-l-on-sait-du-drame_8347496.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            ""
+          ],
+          [
+            "Musique & Sorties",
+            "La capture de Nicolas Maduro, les incendies dans le Sud-Ouest, les concerts de Céline Dion, le choc du 17 octobre… Les 26 événements marquants de 2026 en images",
+            "L'année écoulée a été marquée par de nombreux événements politiques, climatiques, religieux, culturels et sportifs. Rétrospective.",
+            "https://www.franceinfo.fr/monde/la-capture-de-nicolas-maduro-les-incendies-dans-le-sud-ouest-les-concerts-de-celine-dion-le-choc-du-17-octobre-les-26-evenements-marquants-de-2026-en-images_8339969.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            ""
+          ],
+          [
+            "Musique & Sorties",
+            "Ces chansons qui font les fêtes : Comment faire composer les morts",
+            "Pendant ces vacances, nous explorons les révolutions technologiques qui ont transformé les musiques populaires. Aujourd'hui, le rêve d'ajouter encore du Mozart à Mozart ou du Bach à Bach, du pastiche à l'IA.",
+            "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/ces-chansons-qui-font-les-fetes-comment-faire-composer-les-morts_8305254.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            ""
+          ],
+          [
+            "Musique & Sorties",
+            "Francis Huster : \"Comme Edmond Dantes, je ne cède jamais quand je suis passionné\"",
+            "\"La légende de Monte-Cristo\" revient à Paris. C'est une comédie musicale où Philippine Lavrey et Gjon's Tears interprètent le couple Edmond Dantes et Mercedes, et dont Francis Huster est le narrateur.",
+            "https://www.franceinfo.fr/replay-radio/l-invite-culture/francis-huster-comme-edmond-dantes-je-ne-cede-jamais-quand-je-suis-passionne_8305233.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            ""
+          ],
+          [
+            "Musique & Sorties",
+            "Retour sur la carrière de Stéphane Vilar à la créativité foisonnante avec des enregistrements inédits",
+            "Stéphane Vilar a connu une carrière artistique entre musique et cinéma qui n'a pas forcément rencontré le grand public avec la même notoriété que son père Jean Vilar. Après son décès en 2022, ses proches ont retrouvé des enregistrements inédits et ont sorti un",
+            "https://www.franceinfo.fr/culture/musique/rock/retour-sur-la-carriere-de-stephane-vilar-a-la-creativite-foisonnante-avec-des-enregistrements-inedits_8333820.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            ""
+          ]
+        ],
+        "culture": [
+          [
+            "Culture",
+            "REPORTAGE. \"On doit tester 5 000 téléphones par jour\" : dans les coulisses d'un atelier de reconditionnement de smartphones",
+            "Plus économiques et plus écologiques que le neuf, les smartphones reconditionnés séduisent. A Levallois-Perret dans l'atelier de Pixmania, les réparateurs s'activent pour donner une seconde vie à des milliers d'appareils chaque jour.",
+            "https://www.franceinfo.fr/internet/objets-connectes/reportage-on-doit-tester-5-000-telephones-par-jour-dans-les-coulisses-d-un-atelier-de-reconditionnement-de-smartphones_8347523.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
+            ""
+          ],
+          [
+            "Culture",
+            "La cuisine allemande a (aussi) de quoi faire rêver",
+            "En Italie, en France ou au Japon, les spécialités culinaires y sont considérées comme des attractions à part entière. Mais en Allemagne, la gastronomie ne se prête pas à un voyage touristique en soi. Pourtant, le pays compte davantage de restaurants étoilés qu",
+            "https://www.franceinfo.fr/monde/europe/allemagne/la-cuisine-allemande-a-aussi-de-quoi-faire-rever_8347505.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
+            ""
+          ],
+          [
+            "Culture",
+            "\"Un monde entre nous\" : une histoire d'amitié enfantine aux images éblouissantes",
+            "Primé dans plusieurs festivals, le premier long-métrage animé du japonais Kohei Kadowaki met en place un récit multiple qui se perd parfois en route.",
+            "https://www.franceinfo.fr/culture/cinema/un-monde-entre-nous-une-histoire-d-amitie-enfantine-aux-images-eblouissantes_8346902.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
+            ""
+          ],
+          [
+            "Culture",
+            "\"You Can See Everything\" : le documentaire vertigineux de Nathan Fielder et Lance Oppenheim sur Elizabeth Holmes, ex-icône de la Silicon Valley",
+            "En s'immergeant dans le quotidien de cette personnalité romanesque, les deux réalisateurs tentent de percer une vérité bien difficile à saisir.",
+            "https://www.franceinfo.fr/culture/cinema/sorties-de-films/you-can-see-everything-le-documentaire-vertigineux-de-nathan-fielder-et-lance-oppenheim-sur-elizabeth-holmes-ex-icone-de-la-silicon-valley_8312970.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
+            ""
+          ],
+          [
+            "Culture",
+            "La Boisserie, demeure du général de Gaulle, classée au titre des Monuments historiques",
+            "La Boisserie, ancienne demeure de Charles de Gaulle à Colombey-les-Deux-Églises (Haute-Marne), vient d’être classée au titre des monuments historiques, avec son parc et ses murs d’enceinte. Une reconnaissance qui doit faciliter sa conservation et sa restaurati",
+            "https://www.franceinfo.fr/culture/patrimoine/la-boisserie-demeure-appartenant-au-general-de-gaulle-classee-au-titre-des-monuments-historiques_8347649.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
+            ""
+          ],
+          [
+            "Culture",
+            "\"L'homme qui s'envola\" : Charlotte Gainsbourg, Yvan Attal et Pierre Deladonchamps dans un thriller à tiroirs autour d'une disparition énigmatique",
+            "Entre suspense et drame familial, le troisième film d'Olivier Ducray est librement adapté du roman d'Antoine Bello. Une réflexion sur le deuil, le manque et l'incertitude.",
+            "https://www.franceinfo.fr/culture/cinema/l-homme-qui-s-envola-charlotte-gainsbourg-yvan-attal-et-pierre-deladonchamps-dans-un-thriller-a-tiroirs-autour-d-une-disparition-enigmatique_8322087.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
+            ""
+          ]
+        ],
+        "sport": [
+          [
+            "Sport",
+            "Tradition british et collection de pin's : au Shay, la fête du football anglais d'en bas",
+            "Pendant que les premières divisions dérogent à l'enchaînement des matches tous les deux jours pendant le Boxing Day, la National League perpétue la tradition. Nous nous sommes rendus ce lundi au Shay, le stade d'Halifax, ville d'environ 90 000 habitants située",
+            "https://www.lequipe.fr/Football/Article/-from-north-to-south-instantanes-d-angleterre-du-nord-au-sud-tradition-british-et-collection-de-pin-s-au-shay-la-fete-du-football-anglais-d-en-bas/1753605#at_medium=RSS_feeds",
+            "L'Équipe - L'actualité du sport ",
+            ""
+          ],
+          [
+            "Sport",
+            "Mamadou Sarr revient sur le penalty manqué de Brahim Diaz en finale de la CAN : « Il lui a fait une passe »",
+            "Dans un entretien accordé à Canal+ Afrique, l'international sénégalais Mamadou Sarr est revenu en profondeur sur la finale de la Coupe d'Afrique des nations 2025, remportée par son équipe face au Maroc (1-0, a.p.). Il a livré son analyse sur la panenka manquée",
+            "https://www.lequipe.fr/Football/Actualites/Mamadou-sarr-revient-sur-le-penalty-manque-de-brahim-diaz-en-finale-de-la-can-il-lui-a-fait-une-passe/1753637#at_medium=RSS_feeds",
+            "L'Équipe - L'actualité du sport ",
+            ""
+          ],
+          [
+            "Sport",
+            "Mercato : Angers met à l'essai Faitout Maouassa, libre de tout contrat",
+            "Sans club depuis son départ de Nancy cet été, Faitout Maouassa pourrait retrouver un club et cette fois-ci en Ligue 1. L'ancien Rennais est en effet mis à l'essai par Angers.",
+            "https://www.lequipe.fr/Football/Actualites/Mercato-angers-met-a-l-essai-faitout-maouassa-libre-de-tout-contrat/1753626#at_medium=RSS_feeds",
+            "L'Équipe - L'actualité du sport ",
+            ""
+          ],
+          [
+            "Sport",
+            "Avec un immense Rudy Gobert, les Wolves donnent la leçon aux Nuggets !",
+            "NBA – Avec 17 points, 20 rebonds et 6 passes de Rudy Gobert, et 25 points de Jaden McDaniels, les Wolves s’imposent à Denver (113-101) pour mettre fin à la […]",
+            "https://www.basketusa.com/news/982850/avec-un-immense-rudy-gobert-les-wolves-donnent-la-lecon-aux-nuggets/",
+            "Basket USA",
+            ""
+          ],
+          [
+            "Sport",
+            "Payton Pritchard en feu, Boston mate les Cavs pour un 12e succès de rang",
+            "NBA – Le remplaçant des Celtics a terminé meilleur marqueur du match (28 points) dans la victoire de la meilleure équipe de l’Est, et la plus en forme du championnat, […]",
+            "https://www.basketusa.com/news/982832/payton-pritchard-en-feu-boston-mate-les-cavs-pour-un-12e-succes-de-rang/",
+            "Basket USA",
+            ""
+          ],
+          [
+            "Sport",
+            "Devin Booker n’avait pas de temps à perdre face aux jeunes Warriors",
+            "NBA – Pourtant très diminués, les Warriors ont réussi à tenir tête aux Suns grâce aux 34 points de Brandon Williams en sortie de banc, mais ont fini par s’incliner […]",
+            "https://www.basketusa.com/news/982783/devin-booker-navait-pas-de-temps-a-perdre-face-aux-jeunes-warriors/",
+            "Basket USA",
+            ""
+          ]
+        ],
+        "economie": [
+          [
+            "Économie",
+            "Après les frappes américaines à Cuba, quels enjeux pour Pernod Ricard et son rhum Havana Club ?",
+            "Présent à Cuba depuis les années 90, le groupe français Pernod Ricard commercialise le rhum Havana Club dans le monde entier. Une marque emblématique, au cœur d’une bataille commerciale et juridique avec son concurrent Bacardi depuis plus de trente ans.",
+            "https://www.franceinfo.fr/replay-radio/le-brief-eco/apres-les-frappes-americaines-a-cuba-quels-enjeux-pour-pernod-ricard-et-son-rhum-havana-club_8319726.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            ""
+          ],
+          [
+            "Économie",
+            "\"On reconnaît nos poissons à l'œil nu\" : le saumon fumé français, un gage de qualité ?",
+            "Et si vous choisissiez du saumon fumé français pour votre dîner du 31 décembre ? France Télévisions explore les coulisses de sa production, dans les eaux de la rade de Cherbourg.",
+            "https://www.franceinfo.fr/sante/alimentation/on-reconnait-nos-poissons-a-l-il-nu-le-saumon-fume-francais-un-gage-de-qualite_8347604.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            ""
+          ],
+          [
+            "Économie",
+            "Logement social : le gouvernement allège les sanctions contre les communes hors des quotas",
+            "Le gouvernement a décidé d’alléger les pénalités financières imposées aux communes qui ne respectent pas les quotas de logements sociaux fixés par la loi SRU. Une mesure destinée à privilégier le dialogue avec les élus, mais qui suscite la colère des maires re",
+            "https://www.franceinfo.fr/economie/pouvoir-achat/logement/logement-social-le-gouvernement-allege-les-sanctions-contre-les-communes-hors-des-quotas_8347628.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            ""
+          ],
+          [
+            "Économie",
+            "Avec l'adoption du budget, 173 000 étudiants vont devoir choisir entre les aides au logement ou un avantage fiscal pour leurs parents à la rentrée 2027",
+            "Cette mesure concerne les foyers où les parents gagnent au moins 30 000 euros de revenu par part, et représenterait environ 60 millions d'euros d'économie selon le gouvernement.",
+            "https://www.franceinfo.fr/societe/education/avec-l-adoption-du-budget-173-000-etudiants-vont-devoir-choisir-entre-les-aides-au-logement-ou-un-avantage-fiscal-pour-leurs-parents-a-la-rentree-2027_8347499.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            ""
+          ],
+          [
+            "Économie",
+            "Suppression de postes à France Travail : les salariés en colère",
+            "Le budget 2027 prévoit de supprimer 900 postes d’agents à France Travail. Et ce, alors qu’il y a de plus en plus de demandeurs d’emploi. Pour les syndicalistes et les conseillers d’emploi, l’annonce passe mal.",
+            "https://www.franceinfo.fr/economie/emploi/pole-emploi/suppression-de-postes-a-france-travail-les-salaries-en-colere_8347163.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            ""
+          ],
+          [
+            "Économie",
+            "\"On passait nos samedis à l'intérieur\" : quel avenir pour les BHV en régions ?",
+            "Au lendemain de la fermeture du Bazar de l'Hôtel de ville à Paris, l'inquiétude gagne les régions. Que vont devenir les sept autres BHV ouverts en France…? Eléments de réponse.",
+            "https://www.franceinfo.fr/economie/commerce/on-passait-nos-samedis-a-l-interieur-quel-avenir-pour-les-bhv-en-regions_8347214.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            ""
+          ]
+        ],
+        "politique": [
+          [
+            "Politique & Institutions",
+            "Après l’attentat de Trappes, l’antiracisme divise plus qu’il ne rassemble à gauche",
+            "Longtemps facteur de rassemblement, la lutte contre le racisme oppose aujourd’hui deux conceptions irréconciliables : l’une « morale », issue des années 1980-1990 et défendue par le Parti socialiste ; l’autre « systémique », portée par La France insoumise et u",
+            "https://www.lemonde.fr/politique/article/2026/12/29/apres-l-attentat-de-trappes-l-antiracisme-divise-plus-qu-il-ne-rassemble-a-gauche_6826197_823448.html",
+            "Politique : Toute l’actualité su",
+            ""
+          ],
+          [
+            "Politique & Institutions",
+            "Présidentielle 2027 : « La violence politique est un poison pour la démocratie »",
+            "A quelques mois du scrutin présidentiel de 2027, dont les dates ont été modifiées le 23 décembre, Françoise Fressoz, éditorialiste au « Monde », analyse, dans sa chronique, l’atmosphère explosive qui a traversé le mandat d’Emmanuel Macron.",
+            "https://www.lemonde.fr/idees/article/2026/12/29/presidentielle-2027-la-violence-politique-est-un-poison-pour-la-democratie_6826198_3232.html",
+            "Politique : Toute l’actualité su",
+            ""
+          ],
+          [
+            "Politique & Institutions",
+            "La France à l’heure du déclassement : trouver « l’équilibre entre les jeunes et les vieux », un défi pour maintenir notre modèle social",
+            "« La peur du déclassement français » (3/10). Depuis 2025, le nombre de décès est supérieur à celui des naissances. Couplé au vieillissement de la population, il fait peser une menace existentielle sur le financement de la protection sociale et notre système de",
+            "https://www.lemonde.fr/societe/article/2026/12/29/la-france-a-l-heure-du-declassement-trouver-l-equilibre-entre-les-jeunes-et-les-vieux-un-defi-pour-maintenir-notre-modele-social_6826194_3224.html",
+            "Politique : Toute l’actualité su",
+            ""
+          ],
+          [
+            "Politique & Institutions",
+            "Parité : le président du conseil départemental de l’Eure, mis à l’amende pour avoir nommé trop de femmes, dénonce une décision contraire à « l’esprit de la loi »",
+            "Une loi de 2012, remaniée en 2019, pose des conditions de parité entre hommes et femmes dans les nominations aux postes d’encadrement et de direction. Alexandre Rassaërt espère obtenir l’exonération de la pénalité financière de 90 000 euros.",
+            "https://www.lemonde.fr/politique/article/2026/12/28/parite-le-president-du-conseil-departemental-de-l-eure-mis-a-l-amende-pour-avoir-nomme-trop-de-femmes-denonce-une-decision-contraire-a-l-esprit-de-la-loi_6826076_823448.html",
+            "Politique : Toute l’actualité su",
+            ""
+          ],
+          [
+            "Politique & Institutions",
+            "Présidentielle 2027 : « Je vais devoir prendre part à ce match », affirme François Hollande sans pour autant annoncer sa candidature",
+            "« Je suis, d’une certaine manière, en réserve de la République », a encore affirmé l’ancien chef de l’Etat dans un podcast de « Paris Match », disant toutefois qu’il ne savait pas « encore quelle forme prendra » son engagement dans la présidentielle.",
+            "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-je-vais-devoir-prendre-part-a-ce-match-affirme-francois-hollande-sans-pour-autant-annoncer-sa-candidature_6826061_6205049.html",
+            "Politique : Toute l’actualité su",
+            ""
+          ],
+          [
+            "Politique & Institutions",
+            "« Les binationaux sont tissés dans l’histoire nationale, de Charles Aznavour à Gisèle Halimi, de Leïla Slimani à Zinedine Zidane »",
+            "Avec la campagne présidentielle resurgit le thème de la déchéance de nationalité pour les binationaux qui ne se montreraient pas « loyaux » à la République, ce qui reviendrait à instituer deux catégories de Français : ceux dont la nationalité est irrévocable e",
+            "https://www.lemonde.fr/idees/article/2026/12/28/les-binationaux-sont-tisses-dans-l-histoire-nationale-de-charles-aznavour-a-gisele-halimi-de-leila-slimani-a-zinedine-zidane_6826055_3232.html",
+            "Politique : Toute l’actualité su",
+            ""
+          ]
+        ],
+        "justice": [
+          [
+            "Justice & Société",
+            "Cannabis à usage médical : « Nous refusons qu’une loi votée demeure lettre morte au détriment des malades »",
+            "Près de trois ans après le vote de la loi prévoyant un accès pérenne aux médicaments à base de cannabis, les textes d’application ne sont toujours pas publiés, dénonce, dans une tribune au « Monde », un collectif d’élus, d’associations de patients et de profes",
+            "https://www.lemonde.fr/idees/article/2026/12/29/cannabis-a-usage-medical-nous-refusons-qu-une-loi-votee-demeure-lettre-morte-au-detriment-des-malades_6826189_3232.html",
+            "Société : Toute l’actualité sur ",
+            ""
+          ],
+          [
+            "Justice & Société",
+            "L’enseignement supérieur a accueilli 32 000 étudiants supplémentaires en 2025-2026",
+            "Le secteur privé enregistre un recul inédit depuis dix ans, en lien avec les restrictions de prise en charge financière de l’apprentissage, selon une note statistique publiée par le ministère de l’enseignement supérieur.",
+            "https://www.lemonde.fr/campus/article/2026/12/28/l-enseignement-superieur-a-accueilli-32-000-etudiants-supplementaires-en-2025-2026_6826085_4401467.html",
+            "Société : Toute l’actualité sur ",
+            ""
+          ],
+          [
+            "Justice & Société",
+            "« Où serons-nous en sécurité ? » : le regard de deux familles françaises, l’une de confession juive, l’autre musulmane, sur l’antisémitisme et le racisme",
+            "Trois générations racontent leurs craintes pour l’avenir de leurs proches dans une France où les actes contre les juifs et les musulmans se maintiennent à un niveau historiquement haut.",
+            "https://www.lemonde.fr/societe/article/2026/12/28/ou-serons-nous-en-securite-le-regard-de-deux-familles-francaises-l-une-de-confession-juive-l-autre-musulmane-sur-l-antisemitisme-et-le-racisme_6826067_3224.html",
+            "Société : Toute l’actualité sur ",
+            ""
+          ],
+          [
+            "Justice & Société",
+            "Disparition de Joy Valentin : le corps retrouvé dans un canal est « très probablement » celui de l’adolescente, annonce le parquet de Nancy, qui privilégie la thèse de l’accident",
+            "La jeune fille avait disparu, dans la nuit du 23 au 24 décembre, de son domicile de Bauzemont, un village proche de Nancy.",
+            "https://www.lemonde.fr/societe/article/2026/12/28/disparition-de-joy-valentin-le-corps-retrouve-dans-un-canal-est-tres-probablement-celui-de-l-adolescente-annonce-le-parquet-de-nancy-qui-privilegie-la-these-de-l-accident_6826048_3225.html",
+            "Société : Toute l’actualité sur ",
+            ""
+          ],
+          [
+            "Justice & Société",
+            "Matthias Brunn, psychiatre : « Il faudrait pouvoir mesurer les effets d’une politique du logement sur la santé mentale »",
+            "Les liens entre troubles dépressifs et difficultés de logement sont connus. Pourtant, trop peu de candidats à l’élection présidentielle abordent la santé mentale comme une question sociale, estime le médecin et chercheur en sciences politiques, dans une tribun",
+            "https://www.lemonde.fr/idees/article/2026/12/28/matthias-brunn-psychiatre-il-faudrait-pouvoir-mesurer-les-effets-d-une-politique-du-logement-sur-la-sante-mentale_6826042_3232.html",
+            "Société : Toute l’actualité sur ",
+            ""
+          ],
+          [
+            "Justice & Société",
+            "Guillaume Letourneur, politiste : « Dans sa composition sociale, le RN ne reflète pas complètement la diversité de la France rurale »",
+            "Pour son livre « A la conquête de la “France des oubliés” », le chercheur a enquêté sur le fonctionnement interne du Rassemblement national dans le département de l’Yonne. Dans un entretien au « Monde », il révèle que les postes à responsabilité y sont raremen",
+            "https://www.lemonde.fr/idees/article/2026/12/28/guillaume-letourneur-politiste-dans-sa-composition-sociale-le-rn-ne-reflete-pas-completement-la-diversite-de-la-france-rurale_6826032_3232.html",
+            "Société : Toute l’actualité sur ",
+            ""
+          ]
+        ],
+        "france": [
+          [
+            "France",
+            "Un drapeau américain brûlé lors d'un rassemblement à Paris en soutien à Cuba",
+            "Un drapeau des États-Unis a été mis à feu par des manifestants lors d'un rassemblement organisé place de la République à Paris, lundi 28 décembre au soir. Dans la nuit, Washington avait mené des frappes sur le port de la Havane, la capitale cubaine.",
+            "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/un-drapeau-americain-brule-lors-d-un-rassemblement-a-paris-en-soutien-a-cuba_8347685.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ],
+          [
+            "France",
+            "\"Les roseaux sont tellement hauts, on ne voyait plus\" : une retraitée sauvée de la noyade par un militaire",
+            "Emilienne Poirot a vécu un cauchemar, il y a dix jours : après une sortie de route, elle s’est retrouvée prisonnière de sa voiture qui sombrait dans les eaux du canal du Midi. La sexagénaire a été secourue par un mystérieux inconnu, qu’elle a cherché pendant d",
+            "https://www.franceinfo.fr/france/occitanie/aude/les-roseaux-sont-tellement-hauts-on-ne-voyait-plus-une-retraitee-sauvee-de-la-noyade-par-un-militaire_8347610.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ],
+          [
+            "France",
+            "Côtes-d'Armor : Tréguier, le village touristique récompensé par l'ONU",
+            "Avec ses ruelles pavées, ses maisons à colombages et son patrimoine médiéval, Tréguier a séduit l’ONU Tourisme, qui distingue les villages les plus remarquables du monde. Une reconnaissance internationale dont la petite cité bretonne espère tirer profit, sans ",
+            "https://www.franceinfo.fr/decouverte/treguier-le-village-touristique-recompense-par-l-onu_8347268.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ],
+          [
+            "France",
+            "\"Aujourd'hui, les milieux ruraux sont aussi des endroits où beaucoup de drogue circule\" : un laboratoire de stupéfiants démantelé dans un bourg en Eure-et-Loir",
+            "Début décembre, des gendarmes appelés pour une enquête de voisinage à Nogent-le-Roi sont tombés nez à nez avec un laboratoire clandestin de drogue. Au total, 420 kilos de cannabis et d'héroïne ont été saisis lors de l'intervention.",
+            "https://www.franceinfo.fr/france/centre-val-de-loire/eure-et-loir/aujourd-hui-les-milieux-ruraux-sont-aussi-des-endroits-ou-beaucoup-de-drogue-circule-un-laboratoire-de-stupefiants-demantele-dans-un-bourg-en-eure-et-loir_8347199.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ],
+          [
+            "France",
+            "Un accident de manège meurtrier à La Grande-Motte, les habitants sous le choc",
+            "Une petite fille de 7 ans, est décédée, dimanche 27 décembre, après être tombée d'un manège pour enfants dans une fête foraine de La Grande-Motte (Hérault). Une enquête pour homicide involontaire est ouverte.",
+            "https://www.franceinfo.fr/faits-divers/accident/un-accident-de-manege-meurtrier-a-la-grande-motte-les-habitants-sous-le-choc_8347190.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ],
+          [
+            "France",
+            "Paracétamol fabriqué en France : \"des retombées économiques et sociales, avec de l'emploi\", attendues par le maire de la ville d'Isère où est produit le médicament",
+            "Robert Duranton, maire de Roussillon, en Isère, a salué \"une très bonne nouvelle, importante\" pour sa commune et tout le territoire.",
+            "https://www.franceinfo.fr/sante/medicament/paracetamol-fabrique-en-france-des-retombees-economiques-et-sociales-avec-de-l-emploi-attendues-par-le-maire-de-la-ville-d-isere-ou-est-produit-le-medicament_8347115.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            ""
+          ]
+        ],
+        "geopolitique": [
+          [
+            "Géopolitique & Défense",
+            "Le Bangladesh commande vingt avions de combat J-10CE auprès de la Chine, aux dépens de l’Eurofighter",
+            "Encore récemment, le Bangladesh envisageait de se procurer des avions de combat de facture européenne pour remplacer la trentaine de Chengdu J-7 [variante chinoise du MiG-21 soviétique, ndlr] et les quelques MiG-29 Fulcrum de conception russe en service au sei",
+            "https://www.opex360.com/2026/12/28/le-bangladesh-commande-vingt-avions-de-combat-j-10ce-aupres-de-la-chine-aux-depens-de-leurofighter/",
+            "Zone Militaire",
+            ""
+          ],
+          [
+            "Géopolitique & Défense",
+            "Allemagne : La Bavière veut autoriser les entreprises «stratégiques» à abattre les drones indésirables",
+            "En 2025, confrontée à des survols toujours de plus en plus nombreux de ses infrastructures critiques et de ses sites militaires par des drones d’origine inconnue, l’Allemagne a revu sa loi sur la sécurité aérienne afin de prendre cette situation en compte. Ain",
+            "https://www.opex360.com/2026/12/28/allemagne-la-baviere-veut-autoriser-les-entreprises-strategiques-a-abattre-les-drones-indesirables/",
+            "Zone Militaire",
+            ""
+          ],
+          [
+            "Géopolitique & Défense",
+            "Des chasseurs-bombardiers américains F-35 ont visé des installations militaires à La Havane",
+            "Les premiers signes sérieux d’une possible action militaire des États-Unis contre Cuba apparurent au mois de mai, quand le site d’information Axios s’était fait l’écho d’une note confidentielle du renseignement américain affirmant que les forces cubaines aurai",
+            "https://www.opex360.com/2026/12/28/des-chasseurs-bombardiers-americains-f-35-ont-vise-des-installations-militaires-a-la-havane/",
+            "Zone Militaire",
+            ""
+          ],
+          [
+            "Géopolitique & Défense",
+            "La France et les Pays-Bas développent VitalsIQ, un système numérique dédié au suivi médical des combattants blessés",
+            "Lors d’une opération dite de «basse intensité», l’évacuation d’un combattant gravement blessé vers un hôpital militaire [rôle 4] en France est assez rapide. Mais il en va tout autrement dans un conflit de haute intensité. En effet, comme cela est souligné dans",
+            "https://www.opex360.com/2026/12/27/la-france-et-les-pays-bas-developpent-vitalsiq-un-systeme-numerique-dedie-au-suivi-medical-des-combattants-blesses/",
+            "Zone Militaire",
+            ""
+          ],
+          [
+            "Géopolitique & Défense",
+            "Le Royaume-Uni a envisagé d’acquérir des Rafale Marine en 2006",
+            "En 1999, la France proposa au Royaume-Uni de nouer une coopération pour construire trois porte-avions, dont un pour la Marine nationale, afin de réduire les coûts dans un contexte déjà marqué par les contraintes budgétaires. Et cela alors que les Britanniques ",
+            "https://www.opex360.com/2026/12/27/le-royaume-uni-a-envisage-dacquerir-des-rafale-marine-en-2006/",
+            "Zone Militaire",
+            ""
+          ],
+          [
+            "Géopolitique & Défense",
+            "L’Agence de l’innovation de défense va tester un drone intercepteur pouvant être lancé «depuis une arme du fantassin»",
+            "En septembre, l’armée de Terre a fait savoir qu’elle venait de recevoir 400 M4 AI Drone Guardian, c’est-à-dire des fusils de chasse de calibre 12 optimisés par l’armurier italien Benelli pour la lutte antidrone. Plus précisément, cette arme est dotée du systèm",
+            "https://www.opex360.com/2026/12/26/lagence-de-linnovation-de-defense-va-tester-un-drone-intercepteur-pouvant-etre-lance-depuis-une-arme-du-fantassin/",
+            "Zone Militaire",
+            ""
+          ]
+        ],
+        "monde": [
+          [
+            "Monde",
+            "L'Ukraine et la Russie annoncent un échange de 700 prisonniers fin décembre",
+            "Les messages publiés sur Telegram par les deux parties ne détaillent ni les modalités de l'échange, ni les identités des personnes concernées.",
+            "https://www.franceinfo.fr/monde/europe/manifestations-en-ukraine/l-ukraine-et-la-russie-annoncent-un-echange-de-700-prisonniers-fin-decembre_8348213.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            ""
+          ],
+          [
+            "Monde",
+            "À Rome, laisser son chien uriner dans la rue peut désormais coûter cher",
+            "À Rome (Italie), les propriétaires de chiens doivent désormais se munir d’une bouteille d’eau pour nettoyer les endroits où leur animal urine dans la rue. Une nouvelle règle imposée par la municipalité au nom de l’hygiène publique, sous peine d’une amende pouv",
+            "https://www.franceinfo.fr/monde/italie/a-rome-laisser-son-chien-uriner-dans-la-rue-peut-desormais-couter-cher_8347679.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            ""
+          ],
+          [
+            "Monde",
+            "Au Brésil, le départ de la course de la Saint-Sylvestre de Sao Paulo avancé à cause de la chaleur associée au phénomène El Niño",
+            "El Niño, provoqué par le réchauffement de l'océan Pacifique, \"contribue\" à cette situation de chaleur extrême. La température devrait atteindre 32°C jeudi pour cette course traditionnelle, selon les prévisions météorologiques.",
+            "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/vagues-de-chaleur-canicules/au-bresil-le-depart-de-la-course-de-la-saint-sylvestre-de-sao-paulo-avance-a-cause-de-la-chaleur-associee-au-phenomene-el-nino_8347664.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            ""
+          ],
+          [
+            "Monde",
+            "EN DIRECT, Cuba : une réunion d’urgence du Conseil de sécurité des Nations unies se tiendra mardi à 16 heures",
+            "« Le 29 décembre, à 10 heures, heure de New York, le Conseil de sécurité de l’ONU tiendra une réunion d’urgence demandée par la Russie et la Chine en lien avec l’usage illégal de la force par les Etats-Unis contre Cuba », a annoncé la mission russe auprès des ",
+            "https://www.lemonde.fr/international/live/2026/12/29/en-direct-cuba-une-reunion-d-urgence-du-conseil-de-securite-des-nations-unies-se-tiendra-mardi-a-16-heures_6826037_3210.html",
+            "International : Toute l’actualit",
+            ""
+          ],
+          [
+            "Monde",
+            "« Même en prison, nous avions plus de droits qu’ici… » : comment la Russie a envoyé des détenues au front",
+            "Le média russe indépendant « Viorstka » révèle que, dès 2024, l’armée russe a expérimenté un programme de recrutement de femmes dans les colonies pénitentiaires. Envoyées près de la première ligne de combat, ces ex-prisonnières sont confrontées aux violences s",
+            "https://www.lemonde.fr/international/article/2026/12/29/meme-en-prison-nous-avions-plus-de-droits-qu-ici-comment-la-russie-a-envoye-des-detenues-au-front_6826220_3210.html",
+            "International : Toute l’actualit",
+            ""
+          ],
+          [
+            "Monde",
+            "A La Havane, les Cubains partagés entre crainte d’une escalade et espoir de changement",
+            "Quelques heures après l’attaque américaine, intervenue dans la nuit de dimanche à lundi, plusieurs milliers de personnes ont répondu à l’appel du président Miguel Diaz-Canel à manifester contre les frappes. D’autres Havanais, épuisés par des années de privatio",
+            "https://www.lemonde.fr/international/article/2026/12/29/a-la-havane-les-cubains-partages-entre-crainte-d-une-escalade-et-espoir-de-changement_6826201_3210.html",
+            "International : Toute l’actualit",
+            ""
+          ]
+        ],
+        "retro": [
+          [
+            "Rétro",
+            "875 — Charles II le Chauve",
+            "Charles II dit « le Chauve », né le 13 juin 823 à Francfort-sur-le-Main et mort le 6 octobre 877 à Avrieux, est un des petits-fils de Charlemagne qui se partagent l'Empire carolingien en 843. Duc d'Alémanie (829-832), puis roi d'Aquitaine durant le règne de son père Louis le Pieux, il est roi de Francie occidentale de 843 à 877, roi de Lotharingie occidentale à partir de 869, et est couronné roi de Provence, d'Italie et empereur d'Occident en 875.",
+            "https://fr.wikipedia.org/wiki/Charles_II_le_Chauve#:~:text=le%20roi%20franc%20Charles%20%22le%20Chauve%22",
+            "Wikipédia",
+            "le roi franc Charles \"le Chauve\", l'un des petits-fils de Charlemagne et fils de Louis Ier le Pieux, est à son tour couronné Empereur d'Occident par le pape Jean VIII, sous le quantième de Charles II."
+          ]
+        ]
+      },
+      "footer": "Généré automatiquement le 29/12/2026 à 06:58 UTC."
     }
   ]
 }
