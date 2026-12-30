@@ -22763,6 +22763,787 @@
         ]
       },
       "footer": "Généré automatiquement le 29/12/2026 à 06:58 UTC."
+    },
+    {
+      "id": "2026-12-30",
+      "date": "Édition du 30/12/2026",
+      "une": "Frappes américaines sur Cuba : Washington embrase les Caraïbes",
+      "tonalite": "⚡ Haute tension",
+      "concept": {
+        "terme": "Modèle à poids ouverts",
+        "domaine": "Tech",
+        "definition": "Architecture d'intelligence artificielle dont les paramètres internes sont partagés publiquement pour encourager l'innovation et l'adaptation locale. Cette approche démocratise l'accès aux technologies de pointe face aux géants aux codes propriétaires."
+      },
+      "citation": {
+        "texte": "Le peuple cubain mérite de pouvoir déterminer qui le dirige et quelle direction son pays peut prendre",
+        "auteur": "Marco Rubio, secrétaire d'État américain",
+        "contexte": "Intervention militaire américaine à Cuba"
+      },
+      "a_surveiller": {
+        "titre": "La paralysie de l'éditeur scientifique Springer Nature depuis Noël",
+        "detail": "Plus de 3 000 revues restent inaccessibles, menaçant la chaîne de validation mondiale des publications de recherche. Une telle panne prolongée fragilise durablement l'intégrité de la communication scientifique internationale à l'horizon du premier semestre."
+      },
+      "figures": [
+        {
+          "l": "Aide volée en crypto",
+          "v": "7 milliards $",
+          "c": "intl"
+        },
+        {
+          "l": "Silex taillés à Néandertal",
+          "v": "100 000",
+          "c": "fin"
+        },
+        {
+          "l": "Paramètres IA compressés",
+          "v": "35 milliards",
+          "c": "tech"
+        }
+      ],
+      "top": [
+        [
+          "monde",
+          "Washington bombarde La Havane et enflamme le Conseil de sécurité de l'ONU."
+        ],
+        [
+          "economie",
+          "L'inflation réglementaire et les nouvelles taxes locales bousculent le pouvoir d'achat en janvier."
+        ],
+        [
+          "sport",
+          "Luka Doncic signe un retour fracassant en NBA avec 40 points face aux Rockets."
+        ]
+      ],
+      "summary": {
+        "ia": "Intrusions chez Mistral AI et accélération des agents DeepSeek V4.1 sur le marché.",
+        "tech": "MKBHD décortique le Tesla Cybercab tandis que Springer Nature subit une cyberattaque totale.",
+        "sciences": "Découverte d'une immense forêt marine tropicale au large du Brésil et d'un site néandertalien majeur.",
+        "savoirs": "Les chercheurs publient de nouvelles analyses sur la sociologie alpine et la structure cellulaire végétale.",
+        "jv": "Des développeurs indépendants sacrifient leurs biens face aux bugs de Steam, en attendant GTA 6.",
+        "musique": "Drame mortel au Cameroun avant un concert et débats sur l'usage de l'autotune par Jul.",
+        "culture": "Christian Clavier revient avec une comédie géopolitique et John Turturro brille au cinéma.",
+        "sport": "L'OL cherche son second souffle, le PSG prépare un hiver chargé et Doncic cartonne.",
+        "economie": "Disparition de l'économiste Paul Jorion et entrée en vigueur des nouvelles taxes locales en janvier.",
+        "politique": "La campagne présidentielle de 2027 s'accélère sous contrainte logistique et sécuritaire.",
+        "justice": "Arrestation d'un suspect après l'assassinat de José Menconi en plein cœur de Cannes.",
+        "france": "Toulouse devient la capitale des homicides sur fond de trafic de stupéfiants.",
+        "geopolitique": "L'Allemagne autorise la neutralisation des drones et le Bangladesh achète des chasseurs chinois.",
+        "monde": "Les États-Unis frappent militairement Cuba et justifient l'opération à l'ONU.",
+        "retro": "Éphéméride historique."
+      },
+      "items": {
+        "ia": [
+          [
+            "Sécurité",
+            "Mistral AI avertit ses utilisateurs",
+            "Un tiers non identifié a accédé à des sandboxes de l'application Vibe début novembre. La firme a prévenu les clients concernés par fausse manipulation de données.",
+            "https://www.actuia.com/actualite/mistral-ai-previent-des-utilisateurs-de-vibe-dune-intrusion-survenue-debut-novembre/",
+            "ActuIA",
+            "La sécurité des environnements de développement IA reste vulnérable face aux intrusions ciblées."
+          ],
+          [
+            "Simulation",
+            "Voltalis teste des centres d'IA régulés",
+            "La plateforme DSX de NVIDIA a servi à simuler des centres de données ralentissant en cas de saturation du réseau. Cette innovation prévient les pannes électriques massives.",
+            "https://www.actuia.com/actualite/voltalis-simule-sur-la-plateforme-de-nvidia-des-centres-dia-qui-ralentissent-quand-le-reseau-sature/",
+            "ActuIA",
+            "Le mariage entre gestion énergétique et IA devient indispensable pour stabiliser les réseaux."
+          ],
+          [
+            "Génération 3D",
+            "Sandflow lance Dust 9B",
+            "Le laboratoire français publie son modèle à poids ouverts permettant de créer des objets 3D directement par le code. L'outil est pour l'instant réservé à des usages spécifiques.",
+            "https://www.actuia.com/actualite/le-modele-dust-9b-de-sandflow-genere-des-objets-3d-modifiables-en-ecrivant-leur-code/",
+            "ActuIA",
+            "La modélisation 3D automatisée par IA accélère la production graphique industrielle."
+          ],
+          [
+            "Optimisation",
+            "LookAtMyQuant compresse les modèles",
+            "La technique mesure le coût de la compression pour faire tenir 35 milliards de paramètres dans seulement 12 Go de mémoire. Cette prouesse réduit drastiquement les coûts matériels.",
+            "https://www.actuia.com/actualite/lookatmyquant-fait-tenir-un-modele-de-35-milliards-de-parametres-dans-12-go-de-memoire/",
+            "ActuIA",
+            "L'optimisation agressive du hardware démocratise l'hébergement local des grands modèles."
+          ],
+          [
+            "Performance",
+            "DeepSeek accélère ses agents",
+            "Le modèle V4.1 Flash est accessible via API depuis le 14 décembre à un tarif inchangé. Les développeurs profitent d'une exécution nettement plus rapide.",
+            "https://www.actuia.com/actualite/deepseek-accelere-les-agents-de-son-model-v41-flash-a-prix-inchange/",
+            "ActuIA",
+            "La guerre des prix et des performances sur les puces d'inférence continue de s'intensifier."
+          ],
+          [
+            "Bourse",
+            "Anthropic recommandé à l'achat",
+            "Dix-sept des vingt-deux banques introduisant Anthropic en Bourse lancent leur suivi avec une opinion favorable. La période de silence réglementaire vient de s'achever.",
+            "https://www.actuia.com/actualite/les-banques-qui-ont-introduit-anthropic-en-bourse-lancent-leur-suivi-du-titre-a-lachat/",
+            "ActuIA",
+            "La santé financière des géants de l'IA cotés rassure les marchés institutionnels."
+          ]
+        ],
+        "tech": [
+          [
+            "Essai",
+            "MKBHD teste le Tesla Cybercab",
+            "Le vidéaste pointe les limites du véhicule autonome sans autoroute face au froid et à la pluie. L'expérimentation à Austin montre le chemin qui reste à parcourir.",
+            "https://www.numerama.com/vroom/2409989-pas-dautoroute-ni-de-pluie-ou-de-grand-froid-mkbhd-teste-son-tesla-cybercab-et-pointe-ses-limites.html",
+            "Numerama",
+            "La promesse du tout-autonome se heurte encore à des conditions météorologiques basiques."
+          ],
+          [
+            "Matériel",
+            "Bambu Lab baisse ses prix",
+            "L'imprimante 3D P1S en version Combo avec l'AMS 2 Pro passe sous la barre des 500 euros. Une réduction tarifaire notable pour un équipement de référence.",
+            "https://www.numerama.com/tech/2409847-bambu-lab-p1s-lexcellente-imprimante-3d-dans-sa-version-combo-avec-lams-2-pro-est-a-moins-de-500-e.html",
+            "Numerama",
+            "L'impression 3D grand public s'impose durablement sous le seuil des 500 euros."
+          ],
+          [
+            "Marché",
+            "Douze alternatives à Tesla en 2026",
+            "L'offre de voitures électriques s'est diversifiée face aux modèles phares de la marque d'Elon Musk. Les acheteurs disposent désormais d'un choix conséquent sur tous les segments.",
+            "https://www.numerama.com/vroom/1978089-quelles-sont-les-meilleures-alternatives-a-tesla-en-2026-nos-selections-pour-chaque-modele.html",
+            "Numerama",
+            "La fin du monopole de Tesla redessine le marché automobile électrique mondial."
+          ],
+          [
+            "Pop Culture",
+            "Dave Filoni adapte Star Wars",
+            "Le réalisateur mise sur la formule originale de 1977 pour bâtir l'avenir de la saga spatiale. Un retour aux sources assumé pour raviver la flamme des fans.",
+            "https://www.numerama.com/pop-culture/2409681-for-batir-lavenir-de-la-saga-star-wars-dave-filoni-parie-sur-la-formule-de-1977.html",
+            "Numerama",
+            "Les franchises cultes cherchent leur salut dans la nostalgie de leurs débuts."
+          ],
+          [
+            "Cyberattaques",
+            "Springer Nature paralysé",
+            "Depuis le 24 décembre, plus de 3 000 revues scientifiques restent inaccessibles en ligne suite à une cyberattaque. La communauté universitaire est directement pénalisée.",
+            "https://www.numerama.com/tech/2409401-springer-nature-paralyse-depuis-noel-plus-de-3-000-revues-scientifiques-toujours-inaccessibles.html",
+            "Numerama",
+            "La sécurisation des plateformes académiques devient un enjeu critique pour la recherche."
+          ],
+          [
+            "Fuite de données",
+            "Canal+ alerte ses abonnés",
+            "Un incident de sécurité chez le sous-traitant Isoskèle a compromis des données personnelles d'abonnés. L'opérateur communique les consignes de sécurité à suivre.",
+            "https://www.numerama.com/cyberguerre/2409831-mauvaise-nouvelle-pour-les-abonnes-canal-leurs-donnees-ont-pu-fuiter-voici-ce-que-lon-sait.html",
+            "Numerama",
+            "La sous-traitance informatique reste le maillon faible de la protection des données clients."
+          ]
+        ],
+        "sciences": [
+          [
+            "Archéologie",
+            "Néandertal fidèle au Pas-de-Calais",
+            "Près de 100 000 silex ont été mis au jour sur un unique site fréquenté pendant 170 000 ans. Ces populations revenaient régulièrement tailler la pierre au même endroit.",
+            "https://www.futura-sciences.com/sciences/actualites/homme-pres-100-000-silex-seul-site-pas-calais-pendant-170-000-ans-neandertaliens-sont-revenus-tailler-meme-endroit-prf21-140326/#xtor=RSS-8",
+            "Les dernières actualités de Futu",
+            "Ces découvertes modifient notre compréhension de la transmission culturelle chez Néandertal."
+          ],
+          [
+            "Psychologie",
+            "La retraite n'isole pas les seniors",
+            "Une vaste étude menée sur 7 434 personnes pendant vingt ans contredit l'idée d'un isolement systématique lié à l'âge. Seuls 17,5 % des retraités australiens souffrent de solitude intense.",
+            "https://www.futura-sciences.com/sante/actualites/psychologie-on-pensait-retraite-isolait-seniors-etude-7-434-personnes-suivies-pres-20-ans-dement-k8p9-140496/#xtor=RSS-8",
+            "Les dernières actualités de Futu",
+            "L'adaptation des politiques publiques aux seniors doit s'appuyer sur des données sociologiques réelles."
+          ],
+          [
+            "Innovation",
+            "Protéines issues de déchets plastiques",
+            "Des chercheurs du MIT ont synthétisé des barres protéinées à partir de composants de plastique recyclé. Cette percée ouvre la voie à une valorisation inédite des déchets.",
+            "https://www.futura-sciences.com/sciences/actualites/chimie-chercheurs-mit-ont-fabrique-barres-proteinees-ingredients-issus-dechets-plastiques-140563/#xtor=RSS-8",
+            "Les dernières actualités de Futu",
+            "La chimie de recyclage pourrait transformer radicalement nos filières agroalimentaires futures."
+          ],
+          [
+            "Climatologie",
+            "Un volcan à l'origine d'un mini-âge glaciaire",
+            "Une éruption survenue il y a 12 900 ans a déclenché une réaction en chaîne plongeant l'Europe dans douze siècles de froid. L'Atlantique a été bouleversé par cet événement géologique.",
+            "https://www.futura-sciences.com/planete/actualites/amoc-il-y-12-900-ans-tout-serait-parti-volcan-reaction-chaine-aurait-bouleverse-atlantique-plonge-europe-12-siecles-froid-140573/#xtor=RSS-8",
+            "Les dernières actualités de Futu",
+            "Comprendre les bascules climatiques passées aide à anticiper les chocs océaniques actuels."
+          ],
+          [
+            "Consommation",
+            "Le chauffage intelligent VEVOR",
+            "Un système de chauffage de stationnement se pilote désormais directement via une application mobile. Cet accessoire évite les conditions polaires dans les véhicules utilitaires.",
+            "https://www.futura-sciences.com/conso/bons-plans/guides-chauffage-ventilation-ce-chauffage-stationnement-vevor-votre-smartphone-devient-thermostat-12236/#xtor=RSS-8",
+            "Les dernières actualités de Futu",
+            "L'internet des objets s'invite dans l'équipement de la route et du transport de marchandises."
+          ],
+          [
+            "Écologie",
+            "Une gigantesque forêt marine au Brésil",
+            "Une zone de 14 500 km² d'algues a été cartographiée au large des côtes brésiliennes après dix ans d'enquête. Cette forêt tropicale sous-marine dépasse la superficie de l'Île-de-France.",
+            "https://www.futura-sciences.com/planete/actualites/bresil-chercheurs-cartographient-foret-algues-14-500-km2-cest-plus-grande-foret-marine-tropicale-monde-plus-vaste-ile-france-prf21-140225/#xtor=RSS-8",
+            "Les dernières actualités de Futu",
+            "La préservation des puits de carbone marins est un impératif pour la biodiversité planétaire."
+          ]
+        ],
+        "savoirs": [
+          [
+            "Sociologie",
+            "Du patriarche au papounet",
+            "L'évolution des figures paternelles dans la société contemporaine interroge les mutations de l'autorité familiale. Les repères traditionnels cèdent la place à des relations plus horizontales.",
+            "https://www.scienceshumaines.com/editions/du-patriarche-au-papounet",
+            "Sciences Humaines - Faisons conn",
+            "La transformation de la cellule familiale redéfinit les attentes sociales et politiques."
+          ],
+          [
+            "Histoire",
+            "La bataille de Nancy analysée",
+            "Cet affrontement historique majeur a scellé le destin de l'Europe et redessiné les frontières territoriales. Les historiens rappellent son rôle charnière dans la géopolitique du XVe siècle.",
+            "https://www.scienceshumaines.com/agenda/la-bataille-de-nancy-tournant-de-lhistoire-europeenne",
+            "Sciences Humaines - Faisons conn",
+            "L'étude des conflits fondateurs éclaire la construction des États-nations modernes."
+          ],
+          [
+            "Médias",
+            "Revue de presse internationale",
+            "Le panorama des grands quotidiens mondiaux met en lumière les tensions géopolitiques de fin d'année. L'analyse croisée des rédactions décrypte les urgences planétaires.",
+            "https://www.franceculture.fr/podcasts/la-revue-de-presse-internationale/la-revue-de-presse-internationale-emission-du-mercredi-30-decembre-2026-8753233",
+            "France Culture - Actualités",
+            "La confrontation des points de vue médiatiques est essentielle pour saisir les crises globales."
+          ],
+          [
+            "Économie",
+            "Objectifs durables en grande surface",
+            "Des propositions visent à imposer des quotas de produits sains et durables dans les rayons alimentaires. La grande distribution est sommée de transformer son offre commerciale.",
+            "https://www.franceculture.fr/podcasts/le-journal-de-l-eco/alimentation-saine-et-durable-donner-des-objectifs-a-la-grande-distribution-8444739",
+            "France Culture - Actualités",
+            "La transition alimentaire passe par une régulation stricte des grands acteurs de la distribution."
+          ],
+          [
+            "Anthropologie",
+            "Bergers de l'Himalaya",
+            "L'anthropologue Théophile Johnson étudie les cosmopolitiques des communautés pastorales isolées en altitude. Leurs modes de vie dialoguent directement avec les bouleversements écologiques.",
+            "https://www.franceculture.fr/podcasts/les-enjeux-internationaux/au-coeur-de-l-himalaya-cosmopolitiques-des-bergers-3728911",
+            "France Culture - Actualités",
+            "L'étude des savoirs traditionnels offre des clés d'adaptation face aux crises environnementales."
+          ],
+          [
+            "Biologie",
+            "Nouvelle structure végétale découverte",
+            "Une équipe française a mis en évidence les « phytopodia », une structure inédite nichée au cœur des cellules végétales. Cette avancée enrichit la connaissance fondamentale du vivant.",
+            "https://www.franceculture.fr/podcasts/avec-sciences/phytopodia-une-structure-decouverte-dans-les-cellules-vegetales-6125575",
+            "France Culture - Actualités",
+            "La recherche fondamentale continue de révéler l'extraordinaire complexité de la cellule végétale."
+          ]
+        ],
+        "jv": [
+          [
+            "Développement",
+            "Un créateur vend sa maison",
+            "Après un bug de Steam lors du lancement de Food Devils, un studio indépendant frôle la faillite. Le fondateur cède son bien immobilier pour verser les salaires dus à ses équipes.",
+            "https://www.jeuxvideo.com/news/2121902/ce-developpeur-independant-vend-sa-maison-pour-payer-ses-salaries-apres-une-erreur-de-steam.htm",
+            "JeuxVideo.com",
+            "La précarité des studios indépendants face aux plateformes de distribution numérique reste alarmante."
+          ],
+          [
+            "Guide",
+            "Trouver le cuivre dans Pokopia",
+            "Les joueurs en quête de ressources pour fabriquer des objets d'artisanat doivent explorer des zones spécifiques du titre. L'emplacement exact de ce minerai est désormais cartographié.",
+            "https://www.jeuxvideo.com/news/2070212/cuivre-pokopia-ou-trouver-cette-ressource-de-fabrication.htm",
+            "JeuxVideo.com",
+            "L'optimisation des ressources dans les jeux de survie passionne les communautés de joueurs."
+          ],
+          [
+            "Industrie",
+            "GTA 6 et le selfie interdit",
+            "Un acteur ayant tourné dans le jeu a vu son unique cliché pris en cachette censuré par Rockstar en cinq minutes. Le secret entourant la production reste total.",
+            "https://www.jeuxvideo.com/news/2121832/gta-6-en-6-ans-cet-acteur-n-a-pris-qu-un-seul-selfie-rockstar-l-a-force-a-le-supprimer-5-minutes.htm",
+            "JeuxVideo.com",
+            "La politique de communication ultra-verrouillée des éditeurs majeurs confine à la censure."
+          ],
+          [
+            "Astuce",
+            "Réparer le four dans Crimson Desert",
+            "L'activation du vieux générateur au chapitre 4 demande de suivre une suite précise d'actions dans l'atelier de l'Antre ardente. Ce passage bloque de nombreux joueurs.",
+            "https://www.jeuxvideo.com/news/2072219/reparation-de-four-a-l-atelier-de-l-antre-ardente-crimson-desert-comment-activer-le-vieux-generateur.htm",
+            "JeuxVideo.com",
+            "Les solutions de quêtes restent l'un des contenus les plus consultés sur le web vidéoludique."
+          ],
+          [
+            "Secrets",
+            "Les fresques 1010 de GTA 6",
+            "L'emplacement de toutes les peintures murales disséminées dans Vice City permet de débloquer des véhicules exclusifs. Un garage gratuit est offert aux explorateurs du chapitre 3.",
+            "https://www.jeuxvideo.com/news/2122003/fresques-1010-gta-6-ou-les-trouver-pour-obtenir-la-cheetah-et-le-garage-gratuit-du-chapitre-3.htm",
+            "JeuxVideo.com",
+            "La chasse aux secrets cachés prolonge artificiellement la durée de vie des blockbusters."
+          ],
+          [
+            "Sortie",
+            "Intergalactic The Heretic Prophet sur PS5",
+            "La nouvelle licence de Naughty Dog, révélée aux Game Awards, s'apprête à débarquer sur console dans quelques mois. C'est l'un des rendez-vous majeurs de l'année 2027.",
+            "https://www.jeuxvideo.com/news/2121839/ps5-l-un-des-plus-gros-jeu-de-2027-intergalactic-the-heretic-prophet-doit-sortir-dans-quelques-mois.htm",
+            "JeuxVideo.com",
+            "Le calendrier des sorties de 2027 s'annonce décisif pour la santé commerciale de Sony."
+          ]
+        ],
+        "musique": [
+          [
+            "Histoire",
+            "Let It Snow et canicule",
+            "Le tube hivernal par excellence cache des origines surprenantes écrites sous une forte chaleur estivale. L'ironie de sa composition amuse toujours les mélomanes.",
+            "https://www.franceinfo.fr/replay-jt/france-2/20-heures/let-it-snow-l-histoire-d-une-chanson-d-hiver-caniculaire_8349101.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            "Les grands classiques de la chanson populaire traversent les époques sans une ride."
+          ],
+          [
+            "Technologie",
+            "Jul et l'autotune",
+            "L'analyse des techniques de correction vocale montre comment le rappeur marseillais a révolutionné la production musicale. L'autotune est devenu un instrument à part entière.",
+            "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/ces-chansons-qui-font-les-fetes-comment-jul-utilise-l-autotune-8314860.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            "La démocratisation des outils audionumériques redéfinit les codes de la composition moderne."
+          ],
+          [
+            "Portrait",
+            "Angélique Kidjo en questionnement",
+            "La chanteuse béninoise confie ses doutes perpétuels sur la qualité de ses prestations malgré une carrière internationale immense. L'exigence artistique reste son moteur principal.",
+            "https://www.franceinfo.fr/replay-radio/le-monde-d-elodie/angelique-kidjo-je-suis-toujours-en-train-de-me-demander-si-j-ai-fait-un-bon-concert_8314728.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            "La sincérité des grands artistes s'entretient par le doute et le travail permanent."
+          ],
+          [
+            "Conflit",
+            "Alerte sur un concert en Birmanie",
+            "La star de la K-pop Rain est appelée à annuler sa représentation prévue pour le Nouvel An dans un pays en guerre civile. La pression monte sur ses agents artistiques.",
+            "https://www.franceinfo.fr/culture/musique/une-star-de-la-k-pop-appelee-a-annuler-un-concert-du-nouvel-an-en-birmanie_8348396.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            "La neutralité des artistes face aux régimes autoritaires est de plus en plus contestée."
+          ],
+          [
+            "Création",
+            "La musique concrète au quotidien",
+            "Les bruits de la vie de tous les jours inspirent la fabrication sonore contemporaine à travers les innovations technologiques. Le paysage acoustique urbain devient une partition.",
+            "https://www.franceinfo.fr/replay-radio/ces-chansons-qui-font-l-actu/musique-concrete-la-fabrique-du-quotidien-sonore-d-aujourd-hui-8314764.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            "L'expérimentation sonore continue d'alimenter les avant-gardes musicales."
+          ],
+          [
+            "Drame",
+            "Bousculade mortelle au concert de Tiakola",
+            "Une affluence excessive et une billetterie parallèle ont provoqué un mouvement de foule meurtrier au Cameroun. Les autorités enquêtent sur les défaillances de sécurité.",
+            "https://www.franceinfo.fr/monde/afrique/cameroun/bousculade-mortelle-avant-le-concert-de-tiakola-ce-que-l-on-sait-du-drame_8347496.html#xtor=RSS-3-%5Bculture%2Fmusique%5D",
+            "franceinfo- Musique",
+            "Le laxisme des organisateurs dans la gestion des foules en Afrique subsaharienne tue."
+          ]
+        ],
+        "culture": [
+          [
+            "Série",
+            "Double regard sur Elizabeth Holmes",
+            "La confrontation entre la série The Dropout et le nouveau documentaire You Can See Everything éclaire la fascination pour l'escroc de la Silicon Valley.",
+            "https://www.franceinfo.fr/culture/series/re-voir-la-serie-the-dropout-avant-ou-apres-you-can-see-everything-deux-elizabeth-holmes-qui-n-ont-rien-a-voir_8347460.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
+            "Le traitement médiatique des scandales financiers nourrit l'industrie du divertissement."
+          ],
+          [
+            "Cinéma",
+            "Christian Clavier dans Avis de tempête",
+            "L'acteur comique tente de faire rire autour du vol de La Joconde et d'une crise diplomatique majeure. Un cocktail d'humour et de géopolitique fantaisiste.",
+            "https://www.franceinfo.fr/culture/cinema/sorties-de-films/avis-de-tempete-christian-clavier-fait-le-pari-de-faire-rire-avec-la-joconde-et-une-crise-diplomatique_8348519.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
+            "Le cinéma populaire français persiste dans la comédie de situation géopolitique."
+          ],
+          [
+            "Gastronomie",
+            "Les crêpes bretonnes s'exportent",
+            "Au Cap, en Afrique du Sud, les galettes bretonnes rencontrent un succès foudroyant auprès d'une clientèle locale conquise. Le patrimoine culinaire hexagonal séduit l'hémisphère Sud.",
+            "https://www.franceinfo.fr/culture/cuisine-et-gastronomie/les-crepes-bretonnes-a-la-conquete-du-cap_8348702.html#xtor=RSS-3-%5Bculture%2D",
+            "franceinfo- Culture",
+            "L'exportation du savoir-faire culinaire français reste un vecteur de rayonnement culturel puissant."
+          ],
+          [
+            "Film",
+            "John Turturro dans The Last Pickpocket",
+            "L'acteur incarne un détrousseur de génie new-yorkais dans un long-métrage profondément nostalgique. Une déclaration d'amour cinématographique à la ville de New York.",
+            "https://www.franceinfo.fr/culture/cinema/sorties-de-films/the-last-pickpocket-in-new-york-john-turturro-bouleversant-en-detrousseur-de-genie-embringue-dans-une-sale-affaire_8347466.html#xtor=RSS-3-%5Bculture%5D",
+            "franceinfo- Culture",
+            "Les drames intimistes urbains confirment la vitalité du cinéma d'auteur américain."
+          ],
+          [
+            "Sélection",
+            "Dix œuvres pour finir l'année",
+            "Une liste de films et de podcasts dédiés au climat et à la biodiversité est proposée pour nourrir les réflexions écolos de fin d'année. L'art s'engage pour la planète.",
+            "https://www.lemonde.fr/planete/article/2026/12/30/climat-et-biodiversite-10-films-et-podcasts-a-savourer-sous-la-couette_6826561_3244.html",
+            "Culture : Toute l’actualité sur ",
+            "La culture environnementale s'affirme comme un genre incontournable de la création actuelle."
+          ],
+          [
+            "Sorties",
+            "Les films de la semaine",
+            "La critique du Monde décrypte 9 temples vers le ciel et Les Cœurs affamés sur les écrans français. Les propositions artistiques du mercredi renouvellent l'affiche.",
+            "https://www.lemonde.fr/culture/article/2026/12/30/les-films-a-l-affiche-9-temples-vers-le-ciel-you-can-see-everything-les-c-urs-affames_6826487_3246.html",
+            "Culture : Toute l’actualité sur ",
+            "La diversité des propositions cinématographiques garantit la bonne santé des salles obscures."
+          ]
+        ],
+        "sport": [
+          [
+            "🔥 Sujet majeur • Football",
+            "L'OL attend l'effet Vicens",
+            "Le départ de Fonseca a compliqué la dynamique lyonnaise avant la reprise de l'entraînement. Les supporters oscilles entre patience et optimisme pour la fin de saison.",
+            "https://www.lequipe.fr/Football/Article/-le-depart-de-fonseca-a-complique-les-choses-entre-patience-et-optimisme-pour-la-fin-de-saison-les-supporters-de-l-ol-attendent-encore-l-effet-vicens/1753757#at_medium=RSS_feeds",
+            "L'Équipe - L'actualité du sport ",
+            "L'instabilité chronique sur le banc des entraineurs plombe les ambitions sportives des clubs historiques."
+          ],
+          [
+            "Football",
+            "Un hiver particulier pour le PSG",
+            "Le club parisien entame l'année 2027 avec quatre déplacements d'affilée et un calendrier resserré. Sept matches sont programmés en seulement 28 jours.",
+            "https://www.lequipe.fr/Football/Actualites/Quatre-deplacements-d-affilee-pour-debuter-2027-sept-matches-en-28-jours-le-psg-reprend-l-entrainement-pour-un-hiver-qui-s-annonce-particulier/1753745#at_medium=RSS_feeds",
+            "L'Équipe - L'actualité du sport ",
+            "La surcharge des calendriers européens met les organismes des footballeurs professionnels à rude épreuve."
+          ],
+          [
+            "Football",
+            "Immersion dans le Yorkshire",
+            "Un reportage croise les paysages du nord de l'Angleterre entre Leeds et Hull avec la Normandie. Les traditions du football anglais se livrent de plain-pied.",
+            "https://www.lequipe.fr/Football/Actualites/-from-north-to-south-instantanes-d-angleterre-du-nord-au-sud-entre-leeds-et-hull-un-yorkshire-qui-ressemble-a-s-y-meprendre-a-la-normandie/1753734#at_medium=RSS_feeds",
+            "L'Équipe - L'actualité du sport ",
+            "Le football reste ancré dans les traditions paysagères et populaires de ses territoires d'origine."
+          ],
+          [
+            "Basketball",
+            "Luka Doncic corrige les Rockets",
+            "Pour son retour après deux matches d'absence, le Slovène plante 40 points et délivre 10 passes décisives. Sa prestation flamboyante balaye la défense adverse en NBA.",
+            "https://www.basketusa.com/news/983058/pour-son-retour-luka-doncic-samuse-avec-les-rockets/",
+            "Basket USA",
+            "Les superstars de la NBA dictent le rythme absolu de la saison régulière américaine."
+          ],
+          [
+            "Rugby",
+            "Bilan chiffré de mi-saison en Pro D2",
+            "Oyonnax domine outrageusement le championnat tandis que Grenoble accumule les cartons jaunes et que Narbonne tremble. Les statistiques révèlent les forces en présence.",
+            "https://www.rugbyrama.fr/2026/12/30/pro-d2-oyonnax-survole-grenoble-voit-jaune-narbonne-febrile-le-bilan-de-mi-saison-en-chiffres-13723892.php",
+            "Rugby en direct : Actualité, Mat",
+            "La hiérarchie de la Pro D2 s'établit solidement à l'approche de la phase retour du championnat."
+          ],
+          [
+            "Autre sport",
+            "La Chine s'empare des sports d'hiver",
+            "Le ski connaît un essor fulgurant en République populaire avec déjà 748 stations opérationnelles. Pékin assoit sa nouvelle hégémonie sur les disciplines alpines.",
+            "https://www.franceinfo.fr/monde/chine/la-chine-part-a-la-conquete-des-sports-d-hiver_8349077.html#xtor=RSS-3-%5Bsports%5D",
+            "franceinfo- Sports",
+            "L'investissement massif des puissances asiatiques rebat les cartes du sport mondial de neige."
+          ]
+        ],
+        "economie": [
+          [
+            "Mesures",
+            "Les changements de janvier",
+            "Thermostat obligatoire dans le neuf, hausse du gaz et revalorisation des retraites marquent le début d'année. Le pouvoir d'achat subit de nouvelles variations réglementaires.",
+            "https://www.franceinfo.fr/economie/pouvoir-achat/thermostat-obligatoire-dans-les-logements-neufs-hausse-du-prix-du-gaz-revalorisation-des-pensions-de-retraite-ce-qui-change-en-janvier_8338436.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            "L'empilement des nouvelles normes énergétiques pèse lourdement sur les budgets des ménages."
+          ],
+          [
+            "Disparition",
+            "Mort de l'économiste Paul Jorion",
+            "Le précurseur de la crise des subprimes de 2008 s'est éteint. Ses alertes visionnaires sur les dérives du capitalisme financier avaient marqué la décennie.",
+            "https://www.franceinfo.fr/economie/l-economiste-paul-j-orion-qui-avait-anticipe-la-crise-de-2008-est-mort_8349059.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            "La pensée critique en économie perd l'une de ses figures les plus clairvoyantes."
+          ],
+          [
+            "Immobilier",
+            "Deauville taxe les résidences vides",
+            "Le conseil municipal vote une surtaxe pour lutter contre la vacance des logements secondaires. La mesure vise à redynamiser le marché immobilier local.",
+            "https://www.franceinfo.fr/economie/immobilier/deauville-vote-en-faveur-d-une-taxe-sur-les-residences-secondaires-vides_8349098.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            "Les municipalités balnéaires usent de nouveaux leviers fiscaux pour réguler l'accès au logement."
+          ],
+          [
+            "Paiement",
+            "La fin progressive des chèques",
+            "L'usage du chéquier recule inexorablement face à la numérisation des transactions bancaires. Les Français délaissent ce mode de paiement historique.",
+            "https://www.franceinfo.fr/replay-jt/france-2/20-heures/moyens-de-paiement-les-francais-utilisent-ils-encore-les-cheques_8349062.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            "L'obsolescence programmée des chèques bancaires redessine nos habitudes de paiement quotidiennes."
+          ],
+          [
+            "Transport",
+            "Huit heures de retard sur un TGV",
+            "Les 450 passagers de la liaison Paris-Toulon ont mis douze heures pour arriver à destination. La colère gronde face à la récurrence des pannes ferroviaires.",
+            "https://www.franceinfo.fr/replay-jt/france-2/20-heures/on-commencait-a-avoir-tres-chaud-le-temoignage-des-passagers-du-tgv-paris-toulon-retarde-de-heures_8348984.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            "La dégradation du service public ferroviaire alimente la grogne des usagers en période de grands flux."
+          ],
+          [
+            "Justice",
+            "Le patron du BHV jugé en 2027",
+            "Karl-Stéphane Cottendin sera jugé pour travail dissimulé après la fermeture définitive du grand magasin. L'enquête cible l'emploi illégal de plusieurs salariés.",
+            "https://www.franceinfo.fr/economie/entreprises/apres-la-fermeture-definitive-du-bhv-son-president-sera-juge-en-2027-pour-travail-dissimule_8348888.html#xtor=RSS-3-%5Beconomie%5D",
+            "franceinfo- Éco / Conso",
+            "La chute des grandes enseignes commerciales s'accompagne souvent de lourds volets prudhommaux."
+          ]
+        ],
+        "politique": [
+          [
+            "Élections",
+            "Présidentielle 2027 sous contrainte",
+            "L'avancement d'une semaine des dates du scrutin perturbe la logistique des partis politiques. Les candidats doivent réajuster leurs calendriers de campagne.",
+            "https://www.lemonde.fr/politique/article/2026/12/30/presidentielle-2027-les-contraintes-que-creent-les-nouvelles-dates-du-scrutin_6826549_823448.html",
+            "Politique : Toute l’actualité su",
+            "La modification du calendrier électoral bouleverse la stratégie des états-majors politiques."
+          ],
+          [
+            "Société",
+            "La crise du logement en France",
+            "Le coût de la construction et les taux d'intérêt alimentent un profond sentiment de déclassement social. Le toit familial devient le réceptacle de la colère.",
+            "https://www.lemonde.fr/societe/article/2026/12/30/la-france-a-l-heure-du-declassement-le-logement-pierre-angulaire-du-sentiment-de-relegation_6826485_3224.html",
+            "Politique : Toute l’actualité su",
+            "La fracture résidentielle est le premier carburant du mécontentement politique dans l'Hexagone."
+          ],
+          [
+            "International",
+            "Grâce présidentielle au Congo",
+            "Denis Sassou Nguesso libère les opposants Jean-Marie Michel Mokoko et André Okombi Salissa. Les deux figures historiques étaient emprisonnées depuis des années.",
+            "https://www.lemonde.fr/international/article/2026/12/30/congo-brazzaville-liberation-de-jean-marie-michel-mokoko-et-andre-okombi-salissa-figures-de-l-opposition-graciees-par-le-president-denis-sassou-nguesso_6826384_3211.html",
+            "Politique : Toute l’actualité su",
+            "Les libérations politiques en Afrique centrale esquissent de timides ouvertures démocratiques."
+          ],
+          [
+            "Collectivités",
+            "Tensions culturelles à Clermont-Ferrand",
+            "La fermeture annoncée du Lieu-Dit le 31 décembre cristallise l'opposition contre la politique socioculturelle de la droite. Le milieu associatif monte au créneau.",
+            "https://www.lemonde.fr/politique/article/2026/12/29/a-clermont-ferrand-la-politique-socioculturelle-menee-par-la-droite-inquiete-l-opposition-et-le-milieu-associatif_6826269_823448.html",
+            "Politique : Toute l’actualité su",
+            "La coupe budgétaire dans les structures associatives locales provoque des levées de boucliers."
+          ],
+          [
+            "Débat",
+            "La violence politique en question",
+            "À l'approche de la présidentielle, des éditorialistes rappellent que la violence verbale et physique menace la démocratie. Le climat civique se dégrade.",
+            "https://www.lemonde.fr/idees/article/2026/12/29/presidentielle-2027-la-violence-politique-est-un-poison-pour-la-democratie_6826198_3232.html",
+            "Politique : Toute l’actualité su",
+            "L'apaisement du débat public est une condition sine qua non de la sérénité du scrutin."
+          ],
+          [
+            "Gauche",
+            "L'antiracisme divise la gauche",
+            "Depuis l'attentat de Trappes, la lutte contre le racisme ne fait plus consensus au sein des partis progressistes. Les lignes idéologiques se fracturent durablement.",
+            "https://www.lemonde.fr/politique/article/2026/12/29/apres-l-attentat-de-trappes-l-antiracisme-divise-plus-qu-il-ne-rassemble-a-gauche_6826197_823448.html",
+            "Politique : Toute l’actualité su",
+            "Les tragédies sécuritaires recomposent violemment les alliances au sein de l'échiquier de gauche."
+          ]
+        ],
+        "justice": [
+          [
+            "Grand banditisme",
+            "Assassinat de José Menconi à Cannes",
+            "Une figure historique du banditisme et roi de l'évasion a été abattue en plein centre-ville. Un suspect a immédiatement été interpellé par les forces de l'ordre.",
+            "https://www.lemonde.fr/disparitions/article/2026/12/30/jose-menconi-figure-du-banditisme-et-roi-de-l-evasion-abattu-dans-le-centre-de-cannes-un-suspect-interpelle_6826483_3382.html",
+            "Société : Toute l’actualité sur ",
+            "Le règlement de comptes en plein jour confirme la vitalité violente du milieu criminel méditerranéen."
+          ],
+          [
+            "Drame",
+            "Mise en examen après un accident",
+            "Trois personnes, dont la gérante et son conjoint, sont poursuivies pour homicide involontaire après la mort d'une fillette sur un manège. Le drame s'est produit à La Grande-Motte.",
+            "https://www.lemonde.fr/societe/article/2026/12/29/mort-d-une-fillette-sur-un-manege-a-la-grande-motte-trois-personnes-mises-en-examen-pour-homicide-involontaire_6826294_3224.html",
+            "Société : Toute l’actualité sur ",
+            "La responsabilité des exploitants d'attractions foraines est strictement engagée en cas de défaillance."
+          ],
+          [
+            "Témoignage",
+            "La transition d'Arthur vécue par le tissu",
+            "Le récit intime d'un jeune homme qui s'effondre de joie en sentant son nouveau corps habillé d'un simple t-shirt. Les bonheurs discrets bouleversent l'ordinaire.",
+            "https://www.lemonde.fr/intimites/article/2026/12/29/j-enfile-un-tee-shirt-je-sens-le-contact-du-tissu-sur-mon-nouveau-corps-et-je-m-effondre-le-jour-ou-arthur-a-pleure-de-joie_6826283_6190330.html",
+            "Société : Toute l’actualité sur ",
+            "Les parcours de transition intime trouvent dans l'écriture un espace de réconciliation sensible."
+          ],
+          [
+            "Santé",
+            "Le dispositif M'T dents boudé",
+            "La nouvelle formule du programme de prévention dentaire pour les jeunes peine à recruter son public. Les familles ne s'emparent pas massivement de l'aide publique.",
+            "https://www.lemonde.fr/societe/article/2026/12/29/m-t-dents-tous-les-ans-le-programme-bucco-dentaire-pour-les-jeunes-peine-encore-a-trouver-son-public_6826275_3224.html",
+            "Société : Toute l’actualité sur ",
+            "La prévention en santé bucco-dentaire souffre d'un déficit chronique de communication auprès des jeunes."
+          ],
+          [
+            "Précarité",
+            "Le surendettement frappe les femmes",
+            "Plus de la moitié des dossiers déposés concernent des femmes, victimes de monoparentalité et de carrières précaires. La fragilité financière est genrée.",
+            "https://www.lemonde.fr/economie/article/2026/12/29/le-surendettement-des-femmes-reflet-de-la-monoparentalite-et-de-trajectoires-professionnelles-plus-fragiles_6826271_3234.html",
+            "Société : Toute l’actualité sur ",
+            "Les inégalités professionnelles et familiales se traduisent par une surreprésentation féminine dans la précarité."
+          ],
+          [
+            "Fugitif",
+            "Mandat d'arrêt contre Mouez Kattoursi",
+            "Un important narcotrafiquant est en fuite après avoir été libéré par erreur sous bracelet électronique. La justice recherche activement le suspect en cavale.",
+            "https://www.lemonde.fr/societe/article/2026/12/29/remis-en-liberte-a-la-suite-d-une-erreur-des-juges-mouez-kattoursi-un-narcotrafiquant-d-envergure-est-considere-comme-en-fuite_6826267_3224.html",
+            "Société : Toute l’actualité sur ",
+            "Les bévues procédurales de l'appareil judiciaire discréditent l'action de lutte contre le crime organisé."
+          ]
+        ],
+        "france": [
+          [
+            "Catastrophes",
+            "La Réole sous les eaux",
+            "Dix mois après les crues dévastatrices en Gironde, la commune tente de panser ses plaies. Les habitants vivent toujours dans l'angoisse des intempéries.",
+            "https://www.franceinfo.fr/environnement/evenements-meteorologiques-extremes/inondations-et-crues/la-reole-une-commune-plombee-par-les-inondations_8349038.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            "La récurrence des inondations fragilise durablement l'économie des petites communes rurales."
+          ],
+          [
+            "Sécurité",
+            "Toulouse capitale des homicides",
+            "La Haute-Garonne subit une recrudescence sanglante des fusillades sur fond de trafic de stupéfiants. La violence armée s'enracine durablement dans la ville rose.",
+            "https://www.franceinfo.fr/france/occitanie/haute-garonne/toulouse/toulouse-capitale-francaise-des-homicides-lies-a-la-drogue_8349008.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            "Le narco-trafic provincial impose une loi martiale officieuse dans certains quartiers sensibles."
+          ],
+          [
+            "Faits divers",
+            "Plainte de La Clusaz",
+            "La station alpine saisit la justice après la diffusion d'une fausse vidéo virale annonçant un accident mortel sur ses pistes. La désinformation nuit gravement à son activité.",
+            "https://www.franceinfo.fr/replay-jt/france-2/8-heures/la-clusaz-porte-plainte-apres-la-diffusion-d-une-fausse-video-annoncant-un-accident-mortel_8348330.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            "Les infox touristiques menacent directement l'économie hivernale des stations de montagne."
+          ],
+          [
+            "Disparition",
+            "Mort de Madeleine Dellamonica",
+            "La doyenne connue des Français et célèbre égyptologue s'est éteinte à l'âge de 114 ans. Née en 1912, elle traversa un siècle entier d'histoire.",
+            "https://www.franceinfo.fr/societe/la-doyenne-connue-des-francais-madeleine-dellamonica-est-morte-a-114-ans_8348306.html#xtor=RSS-3-%5Bfrance%5D",
+            "franceinfo- France",
+            "La disparition des témoins centenaires efface les derniers liens directs avec la Belle Époque."
+          ],
+          [
+            "Diplomatie",
+            "Marco Rubio vise Cuba",
+            "Depuis la résidence de Donald Trump en Floride, le chef de la diplomatie américaine réclame un changement de régime à La Havane. Washington accentue sa pression frontale.",
+            "https://www.lefigaro.fr/international/en-direct-cuba-le-peuple-cubain-merite-de-pouvoir-determiner-qui-le-dirige-et-quelle-direction-son-pays-peut-prendre-affirme-marco-rubio-20261230",
+            "Le Figaro - Actualité en direct ",
+            "La diplomatie américaine renoue avec ses réflexes les plus interventionnistes dans sa zone d'influence."
+          ],
+          [
+            "Défense",
+            "Les cibles cubaines dans le viseur",
+            "Les équipements militaires de l'île étant vétustes, les experts recensent les stations d'écoute et bases aériennes menacées. Washington prépare ses prochaines actions.",
+            "https://www.lefigaro.fr/international/stations-d-ecoute-drones-bases-aeriennes-ces-possibles-prochaines-cibles-a-cuba-dans-le-viseur-de-washington-20261229",
+            "Le Figaro - Actualité en direct",
+            "L'asymétrie militaire garantit à Washington un contrôle total des opérations dans la région caribéenne."
+          ]
+        ],
+        "geopolitique": [
+          [
+            "Marine",
+            "Le destroyer canadien trop lourd",
+            "Le système AEGIS et le radar SPY-7 prévus pour les futurs navires dépassent la portance de la coque. La conception navale canadienne fait face à une impasse technique.",
+            "https://www.opex360.com/2026/12/29/le-systeme-aegis-et-le-radar-spy-7-du-futur-destroyer-canadien-seraient-trop-lourds-pour-sa-coque/",
+            "Zone Militaire",
+            "Les surcoûts technologiques plombent régulièrement les grands programmes de construction militaire."
+          ],
+          [
+            "Artillerie",
+            "Le CAESAr MK2 évalué par l'Armée",
+            "La Section technique de l'armée de Terre a validé les essais du canon automoteur de nouvelle génération. Ses performances doivent moderniser l'artillerie française.",
+            "https://www.opex360.com/2026/12/29/artillerie-la-section-technique-de-larmee-de-terre-a-finalise-levaluation-du-caesar-mk2/",
+            "Zone Militaire",
+            "L'artillerie mobile française confirme son attractivité opérationnelle sur les théâtres d'opérations."
+          ],
+          [
+            "Aéronautique",
+            "Offre de Saab à la Grèce",
+            "Le constructeur suédois propose d'échanger les avions de détection EMB-145H grecs contre trois nouveaux GlobalEye. Une transaction d'envergure européenne.",
+            "https://www.opex360.com/2026/12/29/saab-aurait-propose-a-la-grece-dechanger-ses-avions-de-detection-aeroportee-emb-145h-contre-trois-globaleye/",
+            "Zone Militaire",
+            "Le marché des avions de surveillance aérienne se restructure autour d'offres de reprise de flotte."
+          ],
+          [
+            "Exportation",
+            "Le Bangladesh choisit la Chine",
+            "Dacca commande vingt avions de combat J-10CE au détriment de l'Eurofighter européen. Pékin marque un point décisif en Asie du Sud.",
+            "https://www.opex360.com/2026/12/28/le-bangladesh-commande-vingt-avions-de-combat-j-10ce-aupres-de-la-chine-aux-depens-de-leurofighter/",
+            "Zone Militaire",
+            "L'industrie aéronautique chinoise grignote les parts de marché des constructeurs occidentaux."
+          ],
+          [
+            "Sécurité",
+            "La Bavière vise les drones",
+            "Le gouvernement bavarois souhaite autoriser les entreprises stratégiques à abattre les appareils sans pilote intrus. La multiplication des survols inquiète Berlin.",
+            "https://www.opex360.com/2026/12/28/allemagne-la-baviere-veut-autoriser-les-entreprises-strategiques-a-abattre-les-drones-indesirables/",
+            "Zone Militaire",
+            "La protection anti-drone civile devient une urgence pour les infrastructures industrielles sensibles."
+          ],
+          [
+            "Frappes",
+            "Chasseurs F-35 sur La Havane",
+            "Des bombardiers américains ont ciblé des installations militaires dans la capitale cubaine. Une escalade militaire majeure secoue les Caraïbes.",
+            "https://www.opex360.com/2026/12/28/des-chasseurs-bombardiers-americains-f-35-ont-vise-des-installations-militaires-a-la-havane/",
+            "Zone Militaire",
+            "Le recours direct à la force aérienne américaine en Amérique latine ravive les tensions de la Guerre froide."
+          ]
+        ],
+        "monde": [
+          [
+            "Environnement",
+            "Éruption spectaculaire à Hawaï",
+            "Le volcan Kilauea libère des flots de lave impressionnants sur la Grande-Île. Les autorités surveillent de près l'activité sismique locale.",
+            "https://www.franceinfo.fr/environnement/catastrophes-naturelles/eruptions-volcaniques/les-images-spectaculaires-de-la-derniere-eruption-du-volcan-kilauea-a-hawai_8349110.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            "L'activité volcanique permanente à Hawaï maintient les services de secours en alerte constante."
+          ],
+          [
+            "Société",
+            "Le succès des résolutions de janvier",
+            "Contrairement aux idées reçues, une étude montre que six personnes sur dix parviennent à tenir leurs engagements du Nouvel An. La volonté collective résiste aux scepticismes.",
+            "https://www.franceinfo.fr/monde/nouvel-an-2026/les-resolutions-du-nouvel-an-marchent-plus-souvent-qu-on-ne-le-croit-selon-une-etude_8348936.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            "Les rituels de transition calendaire conservent un impact psychologique fort sur les individus."
+          ],
+          [
+            "Caraïbes",
+            "La Havane tourne au ralenti",
+            "Après les frappes américaines, les rues de la capitale cubaine sont désertes et la population retient son souffle. Le pays est plongé dans une stupeur géopolitique.",
+            "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/apres-les-frappes-americaines-cuba-tourne-au-ralenti_8349014.html#xtor=RSS-3-%5Bmonde%5D",
+            "franceinfo- Monde",
+            "L'asphyxie économique et militaire de Cuba fait basculer la région dans l'incertitude."
+          ],
+          [
+            "Cybercriminalité",
+            "Pillage record en cryptomonnaie",
+            "La Corée du Sud accuse Pyongyang d'avoir dérobé 7 milliards de dollars en actifs numériques en 2026. Le piratage de Binance illustre la puissance des hackers nord-coréens.",
+            "https://www.lemonde.fr/pixels/article/2026/12/30/la-coree-du-sud-accuse-la-coree-du-nord-d-avoir-vole-7-milliards-de-dollars-en-cryptomonnaies-en-2026-un-record_6826560_4408996.html",
+            "International : Toute l’actualit",
+            "Le financement occulte des régimes par le piratage crypto dépasse désormais le PIB de certains États."
+          ],
+          [
+            "Médias",
+            "Mada Masr menacé en Égypte",
+            "Le dernier site d'information indépendant du pays lutte pour sa survie face à la pression constante du pouvoir d'Al-Sissi. La liberté de la presse est suspendue à un fil.",
+            "https://www.lemonde.fr/afrique/article/2026/12/30/en-egypte-l-heure-de-verite-pour-le-site-d-information-mada-masr-epine-dans-le-pied-du-regime-al-sissi_6826558_3212.html",
+            "International : Toute l’actualit",
+            "L'éradication des derniers îlots de journalisme libre en Égypte s'achève sous le silence international."
+          ],
+          [
+            "ONU",
+            "affrontement verbal à New York",
+            "Lors d'une réunion d'urgence du Conseil de sécurité, Washington rejoue la crise des missiles de 1962 pour justifier ses frappes. La Chine et Cuba dénoncent une agression illégale.",
+            "https://www.lemonde.fr/international/article/2026/12/30/bombardements-americains-a-cuba-au-conseil-de-securite-de-l-onu-les-etats-unis-rejouent-de-maniere-peu-credible-la-crise-des-missiles-de-1962_6826556_3210.html",
+            "International : Toute l’actualit",
+            "La paralysie de l'ONU face aux interventions unilatérales confirme l'obsolescence du multilatéralisme."
+          ]
+        ],
+        "retro": [
+          [
+            "Rétro",
+            "1947 — Michel Ier (roi de Roumanie)",
+            "Michel Ier, né le 25 octobre 1921 à Sinaia (Roumanie) et mort le 5 décembre 2017 à Aubonne (Suisse), est le roi de Roumanie du 20 juillet 1927 au 8 juin 1930 puis du 6 septembre 1940 jusqu'à son abdication le 30 décembre 1947.",
+            "https://fr.wikipedia.org/wiki/Michel_Ier_(roi_de_Roumanie)#:~:text=Abdication%20du%20roi%20Michel%20de%20Roumanie",
+            "Wikipédia",
+            "Abdication du roi Michel de Roumanie, et proclamation de la république populaire de Roumanie."
+          ]
+        ]
+      },
+      "footer": "Généré automatiquement le 30/12/2026 à 06:42 UTC."
     }
   ]
 }
